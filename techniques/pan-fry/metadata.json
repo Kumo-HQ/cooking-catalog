@@ -8,5 +8,7 @@
   },
   "description": "Cook food in a shallow layer of hot oil in a frying pan.",
   "metadataVersion": "1.0",
-  "images": {}
+  "images": {
+    "cute-cel": "techniques/pan-fry/images/cute-cel.webp"
+  }
 }

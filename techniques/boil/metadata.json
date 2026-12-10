@@ -8,5 +8,7 @@
   },
   "description": "Cook in liquid at a rolling boil.",
   "metadataVersion": "1.0",
-  "images": {}
+  "images": {
+    "cute-cel": "techniques/boil/images/cute-cel.webp"
+  }
 }
