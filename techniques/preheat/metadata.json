@@ -1,0 +1,22 @@
+{
+  "id": "preheat",
+  "name": "Preheat",
+  "category": "heat",
+  "translations": {
+    "zh-Hant": "預熱",
+    "zh-Hans": "预热"
+  },
+  "description": "Warm cookware to the recipe's specified heat before adding food. Avoid overheating empty nonstick pans.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=sE70J79wqCU",
+      "title": "Easy Breakfast Recipe - How to Make French Toast",
+      "creator": "Better Homes and Gardens",
+      "language": "en"
+    }
+  ]
+}

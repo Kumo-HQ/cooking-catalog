@@ -1,0 +1,22 @@
+{
+  "id": "dice",
+  "name": "Dice",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "切粒",
+    "zh-Hans": "切丁"
+  },
+  "description": "Cut into even slices, then strips, then small cubes.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=CwRttSfnfcc",
+      "title": "Dicing an Onion by Chef Jean Pierre",
+      "creator": "Chef Jean-Pierre",
+      "language": "en"
+    }
+  ]
+}

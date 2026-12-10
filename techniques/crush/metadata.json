@@ -1,0 +1,22 @@
+{
+  "id": "crush",
+  "name": "Crush",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "壓碎",
+    "zh-Hans": "压碎"
+  },
+  "description": "Press food with a flat utensil or mortar until broken to the desired texture.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=UYCKIroDVBY",
+      "title": "chop garlic in literally 3 seconds",
+      "creator": "Chinese Cooking Demystified",
+      "language": "en"
+    }
+  ]
+}

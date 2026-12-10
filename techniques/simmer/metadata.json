@@ -1,0 +1,12 @@
+{
+  "id": "simmer",
+  "name": "Simmer",
+  "category": "heat",
+  "translations": {
+    "zh-Hant": "慢煮",
+    "zh-Hans": "小火慢煮"
+  },
+  "description": "Reduce heat until small bubbles gently rise; adjust heat to maintain a gentle simmer.",
+  "metadataVersion": "1.0",
+  "images": {}
+}

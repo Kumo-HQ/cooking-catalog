@@ -1,0 +1,22 @@
+{
+  "id": "cut",
+  "name": "Cut",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "切件",
+    "zh-Hans": "切块"
+  },
+  "description": "Use a stable cutting board and sharp knife to divide food into evenly sized pieces.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=-l3TxkEldPs",
+      "title": "How to Cut Chicken Breasts into Cubes & Pieces",
+      "creator": "MOMables",
+      "language": "en"
+    }
+  ]
+}

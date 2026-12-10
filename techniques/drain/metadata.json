@@ -1,0 +1,22 @@
+{
+  "id": "drain",
+  "name": "Drain",
+  "category": "finish",
+  "translations": {
+    "zh-Hant": "瀝乾",
+    "zh-Hans": "沥干"
+  },
+  "description": "Separate food from cooking liquid using a colander or strainer.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=L8A_G04vb1Q",
+      "title": "Cooking technique: cooking mushrooms",
+      "creator": "L'atelier des Chefs",
+      "language": "en"
+    }
+  ]
+}

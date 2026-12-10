@@ -806,6 +806,362 @@
           "language": "en"
         }
       ]
+    },
+    {
+      "id": "crush",
+      "name": "Crush",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "壓碎",
+        "zh-Hans": "压碎"
+      },
+      "description": "Press food with a flat utensil or mortar until broken to the desired texture.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=UYCKIroDVBY",
+          "title": "chop garlic in literally 3 seconds",
+          "creator": "Chinese Cooking Demystified",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "dice",
+      "name": "Dice",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "切粒",
+        "zh-Hans": "切丁"
+      },
+      "description": "Cut into even slices, then strips, then small cubes.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=CwRttSfnfcc",
+          "title": "Dicing an Onion by Chef Jean Pierre",
+          "creator": "Chef Jean-Pierre",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "cut",
+      "name": "Cut",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "切件",
+        "zh-Hans": "切块"
+      },
+      "description": "Use a stable cutting board and sharp knife to divide food into evenly sized pieces.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=-l3TxkEldPs",
+          "title": "How to Cut Chicken Breasts into Cubes & Pieces",
+          "creator": "MOMables",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "whisk",
+      "name": "Whisk",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "打發／拌勻",
+        "zh-Hans": "打发／搅匀"
+      },
+      "description": "Move a whisk rapidly through the mixture until evenly combined.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=GUFgJ1LuMRo",
+          "title": "HOW TO MAKE FRENCH TOAST!",
+          "creator": "CookWithApril",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "soak",
+      "name": "Soak",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "浸泡",
+        "zh-Hans": "浸泡"
+      },
+      "description": "Immerse food in the specified liquid until it absorbs enough moisture.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=GUFgJ1LuMRo",
+          "title": "HOW TO MAKE FRENCH TOAST!",
+          "creator": "CookWithApril",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "coat",
+      "name": "Coat",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "裹粉",
+        "zh-Hans": "裹粉"
+      },
+      "description": "Cover the food evenly with the specified coating and shake off excess.",
+      "metadataVersion": "1.0",
+      "images": {}
+    },
+    {
+      "id": "rehydrate",
+      "name": "Rehydrate",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "浸發",
+        "zh-Hans": "泡发"
+      },
+      "description": "Soak dried food until softened; drain and cook as directed.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=HzI5HPXJy3A",
+          "title": "Using dried mushroom rehydration water",
+          "creator": "Maison Borde",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "grease",
+      "name": "Grease",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "抹油",
+        "zh-Hans": "抹油"
+      },
+      "description": "Spread a thin, even layer of oil or butter over the cooking surface.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=sE70J79wqCU",
+          "title": "Easy Breakfast Recipe - How to Make French Toast",
+          "creator": "Better Homes and Gardens",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "preheat",
+      "name": "Preheat",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "預熱",
+        "zh-Hans": "预热"
+      },
+      "description": "Warm cookware to the recipe's specified heat before adding food. Avoid overheating empty nonstick pans.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=sE70J79wqCU",
+          "title": "Easy Breakfast Recipe - How to Make French Toast",
+          "creator": "Better Homes and Gardens",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "simmer",
+      "name": "Simmer",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "慢煮",
+        "zh-Hans": "小火慢煮"
+      },
+      "description": "Reduce heat until small bubbles gently rise; adjust heat to maintain a gentle simmer.",
+      "metadataVersion": "1.0",
+      "images": {}
+    },
+    {
+      "id": "saute",
+      "name": "Sauté",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "炒香",
+        "zh-Hans": "煸炒"
+      },
+      "description": "Cook small pieces in a little hot fat, stirring or turning until tender.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=L8A_G04vb1Q",
+          "title": "Cooking technique: cooking mushrooms",
+          "creator": "L'atelier des Chefs",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "brown",
+      "name": "Brown",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "煎至金黃",
+        "zh-Hans": "煎至金黄"
+      },
+      "description": "Cook the surface until browned, avoiding crowding and burning. Continue cooking as required for doneness.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=L8A_G04vb1Q",
+          "title": "Cooking technique: cooking mushrooms",
+          "creator": "L'atelier des Chefs",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "drain",
+      "name": "Drain",
+      "category": "finish",
+      "translations": {
+        "zh-Hant": "瀝乾",
+        "zh-Hans": "沥干"
+      },
+      "description": "Separate food from cooking liquid using a colander or strainer.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=L8A_G04vb1Q",
+          "title": "Cooking technique: cooking mushrooms",
+          "creator": "L'atelier des Chefs",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "toss",
+      "name": "Toss",
+      "category": "finish",
+      "translations": {
+        "zh-Hant": "拌勻",
+        "zh-Hans": "拌匀"
+      },
+      "description": "Lift and turn food gently with utensils until evenly coated.",
+      "metadataVersion": "1.0",
+      "images": {}
+    },
+    {
+      "id": "stir",
+      "name": "Stir",
+      "category": "finish",
+      "translations": {
+        "zh-Hant": "攪拌",
+        "zh-Hans": "搅拌"
+      },
+      "description": "Move a spoon through the mixture, reaching the bottom and sides to distribute ingredients.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=sE70J79wqCU",
+          "title": "Easy Breakfast Recipe - How to Make French Toast",
+          "creator": "Better Homes and Gardens",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "season",
+      "name": "Season",
+      "category": "finish",
+      "translations": {
+        "zh-Hant": "調味",
+        "zh-Hans": "调味"
+      },
+      "description": "Add seasoning gradually and taste when safe to do so.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=L8A_G04vb1Q",
+          "title": "Cooking technique: cooking mushrooms",
+          "creator": "L'atelier des Chefs",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "cover",
+      "name": "Cover",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "蓋上鍋蓋",
+        "zh-Hans": "盖上锅盖"
+      },
+      "description": "Place a suitable lid over the cookware and adjust heat to avoid boiling over.",
+      "metadataVersion": "1.0",
+      "images": {}
+    },
+    {
+      "id": "serve",
+      "name": "Serve",
+      "category": "finish",
+      "translations": {
+        "zh-Hant": "上碟",
+        "zh-Hans": "装盘"
+      },
+      "description": "Transfer finished food to serving dishes and serve at the appropriate temperature.",
+      "metadataVersion": "1.0",
+      "images": {},
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=sE70J79wqCU",
+          "title": "Easy Breakfast Recipe - How to Make French Toast",
+          "creator": "Better Homes and Gardens",
+          "language": "en"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "id": "cover",
+  "name": "Cover",
+  "category": "heat",
+  "translations": {
+    "zh-Hant": "蓋上鍋蓋",
+    "zh-Hans": "盖上锅盖"
+  },
+  "description": "Place a suitable lid over the cookware and adjust heat to avoid boiling over.",
+  "metadataVersion": "1.0",
+  "images": {}
+}

@@ -1,0 +1,12 @@
+{
+  "id": "toss",
+  "name": "Toss",
+  "category": "finish",
+  "translations": {
+    "zh-Hant": "拌勻",
+    "zh-Hans": "拌匀"
+  },
+  "description": "Lift and turn food gently with utensils until evenly coated.",
+  "metadataVersion": "1.0",
+  "images": {}
+}

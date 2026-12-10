@@ -1,0 +1,22 @@
+{
+  "id": "brown",
+  "name": "Brown",
+  "category": "heat",
+  "translations": {
+    "zh-Hant": "煎至金黃",
+    "zh-Hans": "煎至金黄"
+  },
+  "description": "Cook the surface until browned, avoiding crowding and burning. Continue cooking as required for doneness.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=L8A_G04vb1Q",
+      "title": "Cooking technique: cooking mushrooms",
+      "creator": "L'atelier des Chefs",
+      "language": "en"
+    }
+  ]
+}

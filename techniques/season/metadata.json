@@ -1,0 +1,22 @@
+{
+  "id": "season",
+  "name": "Season",
+  "category": "finish",
+  "translations": {
+    "zh-Hant": "調味",
+    "zh-Hans": "调味"
+  },
+  "description": "Add seasoning gradually and taste when safe to do so.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=L8A_G04vb1Q",
+      "title": "Cooking technique: cooking mushrooms",
+      "creator": "L'atelier des Chefs",
+      "language": "en"
+    }
+  ]
+}

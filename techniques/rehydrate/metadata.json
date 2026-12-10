@@ -1,0 +1,22 @@
+{
+  "id": "rehydrate",
+  "name": "Rehydrate",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "浸發",
+    "zh-Hans": "泡发"
+  },
+  "description": "Soak dried food until softened; drain and cook as directed.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=HzI5HPXJy3A",
+      "title": "Using dried mushroom rehydration water",
+      "creator": "Maison Borde",
+      "language": "en"
+    }
+  ]
+}

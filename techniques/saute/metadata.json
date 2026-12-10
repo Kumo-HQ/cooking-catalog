@@ -1,0 +1,22 @@
+{
+  "id": "saute",
+  "name": "Sauté",
+  "category": "heat",
+  "translations": {
+    "zh-Hant": "炒香",
+    "zh-Hans": "煸炒"
+  },
+  "description": "Cook small pieces in a little hot fat, stirring or turning until tender.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=L8A_G04vb1Q",
+      "title": "Cooking technique: cooking mushrooms",
+      "creator": "L'atelier des Chefs",
+      "language": "en"
+    }
+  ]
+}

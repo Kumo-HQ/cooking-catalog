@@ -1,0 +1,22 @@
+{
+  "id": "grease",
+  "name": "Grease",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "抹油",
+    "zh-Hans": "抹油"
+  },
+  "description": "Spread a thin, even layer of oil or butter over the cooking surface.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=sE70J79wqCU",
+      "title": "Easy Breakfast Recipe - How to Make French Toast",
+      "creator": "Better Homes and Gardens",
+      "language": "en"
+    }
+  ]
+}

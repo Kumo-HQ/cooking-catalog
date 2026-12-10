@@ -1,0 +1,22 @@
+{
+  "id": "soak",
+  "name": "Soak",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "浸泡",
+    "zh-Hans": "浸泡"
+  },
+  "description": "Immerse food in the specified liquid until it absorbs enough moisture.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=GUFgJ1LuMRo",
+      "title": "HOW TO MAKE FRENCH TOAST!",
+      "creator": "CookWithApril",
+      "language": "en"
+    }
+  ]
+}

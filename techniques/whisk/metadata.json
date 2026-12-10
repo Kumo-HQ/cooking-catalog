@@ -1,0 +1,22 @@
+{
+  "id": "whisk",
+  "name": "Whisk",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "打發／拌勻",
+    "zh-Hans": "打发／搅匀"
+  },
+  "description": "Move a whisk rapidly through the mixture until evenly combined.",
+  "metadataVersion": "1.0",
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=GUFgJ1LuMRo",
+      "title": "HOW TO MAKE FRENCH TOAST!",
+      "creator": "CookWithApril",
+      "language": "en"
+    }
+  ]
+}
