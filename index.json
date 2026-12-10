@@ -757,5 +757,31 @@
         "zh-Hans": "整鸡"
       }
     }
+  ],
+  "techniques": [
+    {
+      "id": "boil",
+      "name": "Boil",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "煮沸",
+        "zh-Hans": "煮沸"
+      },
+      "description": "Cook in liquid at a rolling boil.",
+      "metadataVersion": "1.0",
+      "images": {}
+    },
+    {
+      "id": "pan-fry",
+      "name": "Pan-fry",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "煎",
+        "zh-Hans": "煎"
+      },
+      "description": "Cook food in a shallow layer of hot oil in a frying pan.",
+      "metadataVersion": "1.0",
+      "images": {}
+    }
   ]
 }
