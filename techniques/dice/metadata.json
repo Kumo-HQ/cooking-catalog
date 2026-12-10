@@ -8,7 +8,9 @@
   },
   "description": "Cut into even slices, then strips, then small cubes.",
   "metadataVersion": "1.0",
-  "images": {},
+  "images": {
+    "cute-cel": "techniques/dice/images/cute-cel.webp"
+  },
   "media": [
     {
       "type": "video",

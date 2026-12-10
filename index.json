@@ -817,7 +817,9 @@
       },
       "description": "Press food with a flat utensil or mortar until broken to the desired texture.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/crush/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -839,7 +841,9 @@
       },
       "description": "Cut into even slices, then strips, then small cubes.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/dice/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -861,7 +865,9 @@
       },
       "description": "Use a stable cutting board and sharp knife to divide food into evenly sized pieces.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/cut/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -883,7 +889,9 @@
       },
       "description": "Move a whisk rapidly through the mixture until evenly combined.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/whisk/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -905,7 +913,9 @@
       },
       "description": "Immerse food in the specified liquid until it absorbs enough moisture.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/soak/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -927,7 +937,9 @@
       },
       "description": "Cover the food evenly with the specified coating and shake off excess.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/coat/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
