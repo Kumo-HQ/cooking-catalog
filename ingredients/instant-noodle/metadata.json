@@ -1,0 +1,13 @@
+{
+  "id": "instant-noodle",
+  "name": "Instant noodles",
+  "category": "grain",
+  "aliases": [
+    "instant ramen",
+    "即食麵"
+  ],
+  "images": {
+    "cute-cel": "ingredients/instant-noodle/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

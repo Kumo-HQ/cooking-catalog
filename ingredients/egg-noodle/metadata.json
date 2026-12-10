@@ -1,0 +1,12 @@
+{
+  "id": "egg-noodle",
+  "name": "Egg noodles",
+  "category": "grain",
+  "aliases": [
+    "蛋麵"
+  ],
+  "images": {
+    "cute-cel": "ingredients/egg-noodle/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "glass-noodle",
+  "name": "Glass noodles",
+  "category": "grain",
+  "aliases": [
+    "cellophane noodles",
+    "粉絲"
+  ],
+  "images": {
+    "cute-cel": "ingredients/glass-noodle/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

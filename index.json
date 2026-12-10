@@ -7,7 +7,9 @@
       "category": "dairy",
       "emoji": "🧈",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/butter/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -16,7 +18,9 @@
       "category": "produce",
       "emoji": "🥕",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/carrot/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -24,7 +28,9 @@
       "name": "Chicken",
       "category": "meat",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/chicken/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -33,7 +39,9 @@
       "category": "meat",
       "emoji": "🍗",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/chicken-drumstick/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -41,7 +49,9 @@
       "name": "Cordyceps flowers",
       "category": "fungi",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/cordyceps-flower/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -49,7 +59,9 @@
       "name": "Curry roux",
       "category": "seasoning",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/curry-roux/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -58,7 +70,34 @@
       "category": "egg",
       "emoji": "🥚",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/egg/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "egg-noodle",
+      "name": "Egg noodles",
+      "category": "grain",
+      "aliases": [
+        "蛋麵"
+      ],
+      "images": {
+        "cute-cel": "ingredients/egg-noodle/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "flat-rice-noodle",
+      "name": "Flat rice noodles",
+      "category": "grain",
+      "aliases": [
+        "ho fun",
+        "河粉"
+      ],
+      "images": {
+        "cute-cel": "ingredients/flat-rice-noodle/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -67,7 +106,9 @@
       "category": "produce",
       "emoji": "🧄",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/garlic/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -76,7 +117,22 @@
       "category": "produce",
       "emoji": "🫚",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/ginger/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "glass-noodle",
+      "name": "Glass noodles",
+      "category": "grain",
+      "aliases": [
+        "cellophane noodles",
+        "粉絲"
+      ],
+      "images": {
+        "cute-cel": "ingredients/glass-noodle/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -84,7 +140,22 @@
       "name": "Goji berries",
       "category": "produce",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/goji-berry/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "instant-noodle",
+      "name": "Instant noodles",
+      "category": "grain",
+      "aliases": [
+        "instant ramen",
+        "即食麵"
+      ],
+      "images": {
+        "cute-cel": "ingredients/instant-noodle/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -92,7 +163,9 @@
       "name": "Oil",
       "category": "fat",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/oil/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -101,7 +174,9 @@
       "category": "produce",
       "emoji": "🧅",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/onion/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -110,7 +185,9 @@
       "category": "dairy",
       "emoji": "🧀",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/parmesan/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -119,7 +196,9 @@
       "category": "grain",
       "emoji": "🍝",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/pasta/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -128,7 +207,9 @@
       "category": "produce",
       "emoji": "🥔",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/potato/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -136,7 +217,9 @@
       "name": "Red dates",
       "category": "produce",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/red-date/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -145,7 +228,9 @@
       "category": "grain",
       "emoji": "🍚",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/rice/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -153,7 +238,9 @@
       "name": "Rice noodles",
       "category": "grain",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/rice-noodle/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -161,7 +248,9 @@
       "name": "Rock sugar",
       "category": "sweetener",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/rock-sugar/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -170,7 +259,9 @@
       "category": "seasoning",
       "emoji": "🧂",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/salt/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -178,7 +269,47 @@
       "name": "Shaoxing wine",
       "category": "liquid",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/shaoxing-wine/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "soba",
+      "name": "Soba",
+      "category": "grain",
+      "aliases": [
+        "buckwheat noodles",
+        "蕎麥麵"
+      ],
+      "images": {
+        "cute-cel": "ingredients/soba/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "somen",
+      "name": "Sōmen",
+      "category": "grain",
+      "aliases": [
+        "somen",
+        "素麵"
+      ],
+      "images": {
+        "cute-cel": "ingredients/somen/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "spaghetti",
+      "name": "Spaghetti",
+      "category": "grain",
+      "aliases": [
+        "意粉"
+      ],
+      "images": {
+        "cute-cel": "ingredients/spaghetti/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -186,7 +317,9 @@
       "name": "Sugar",
       "category": "sweetener",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/sugar/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -195,7 +328,21 @@
       "category": "produce",
       "emoji": "🍅",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/tomato/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "udon",
+      "name": "Udon",
+      "category": "grain",
+      "aliases": [
+        "烏冬"
+      ],
+      "images": {
+        "cute-cel": "ingredients/udon/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     },
     {
@@ -204,7 +351,29 @@
       "category": "liquid",
       "emoji": "💧",
       "aliases": [],
-      "images": {},
+      "images": {
+        "cute-cel": "ingredients/water/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "wheat-noodle",
+      "name": "Wheat noodles",
+      "category": "grain",
+      "aliases": [],
+      "images": {
+        "cute-cel": "ingredients/wheat-noodle/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0"
+    },
+    {
+      "id": "whole-chicken",
+      "name": "Whole chicken",
+      "category": "meat",
+      "aliases": [],
+      "images": {
+        "cute-cel": "ingredients/whole-chicken/images/cute-cel.webp"
+      },
       "metadataVersion": "1.0"
     }
   ]

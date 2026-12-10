@@ -1,0 +1,10 @@
+{
+  "id": "wheat-noodle",
+  "name": "Wheat noodles",
+  "category": "grain",
+  "aliases": [],
+  "images": {
+    "cute-cel": "ingredients/wheat-noodle/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

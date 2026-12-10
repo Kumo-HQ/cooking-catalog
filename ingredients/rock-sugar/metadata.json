@@ -3,6 +3,8 @@
   "name": "Rock sugar",
   "category": "sweetener",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/rock-sugar/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

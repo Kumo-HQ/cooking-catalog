@@ -3,6 +3,8 @@
   "name": "Sugar",
   "category": "sweetener",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/sugar/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

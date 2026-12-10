@@ -3,6 +3,8 @@
   "name": "Chicken",
   "category": "meat",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/chicken/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

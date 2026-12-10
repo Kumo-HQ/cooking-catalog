@@ -1,0 +1,12 @@
+{
+  "id": "udon",
+  "name": "Udon",
+  "category": "grain",
+  "aliases": [
+    "烏冬"
+  ],
+  "images": {
+    "cute-cel": "ingredients/udon/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

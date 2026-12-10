@@ -1,0 +1,10 @@
+{
+  "id": "whole-chicken",
+  "name": "Whole chicken",
+  "category": "meat",
+  "aliases": [],
+  "images": {
+    "cute-cel": "ingredients/whole-chicken/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

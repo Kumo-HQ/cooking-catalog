@@ -4,6 +4,8 @@
   "category": "seasoning",
   "emoji": "🧂",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/salt/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

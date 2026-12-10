@@ -3,6 +3,8 @@
   "name": "Shaoxing wine",
   "category": "liquid",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/shaoxing-wine/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

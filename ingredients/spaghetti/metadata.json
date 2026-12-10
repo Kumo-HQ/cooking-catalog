@@ -1,0 +1,12 @@
+{
+  "id": "spaghetti",
+  "name": "Spaghetti",
+  "category": "grain",
+  "aliases": [
+    "意粉"
+  ],
+  "images": {
+    "cute-cel": "ingredients/spaghetti/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

@@ -3,6 +3,8 @@
   "name": "Oil",
   "category": "fat",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/oil/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

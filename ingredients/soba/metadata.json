@@ -1,0 +1,13 @@
+{
+  "id": "soba",
+  "name": "Soba",
+  "category": "grain",
+  "aliases": [
+    "buckwheat noodles",
+    "蕎麥麵"
+  ],
+  "images": {
+    "cute-cel": "ingredients/soba/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

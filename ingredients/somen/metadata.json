@@ -1,0 +1,13 @@
+{
+  "id": "somen",
+  "name": "Sōmen",
+  "category": "grain",
+  "aliases": [
+    "somen",
+    "素麵"
+  ],
+  "images": {
+    "cute-cel": "ingredients/somen/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

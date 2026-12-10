@@ -1,0 +1,13 @@
+{
+  "id": "flat-rice-noodle",
+  "name": "Flat rice noodles",
+  "category": "grain",
+  "aliases": [
+    "ho fun",
+    "河粉"
+  ],
+  "images": {
+    "cute-cel": "ingredients/flat-rice-noodle/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0"
+}

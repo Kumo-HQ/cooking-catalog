@@ -4,6 +4,8 @@
   "category": "produce",
   "emoji": "🍅",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/tomato/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

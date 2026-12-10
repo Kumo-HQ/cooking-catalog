@@ -3,6 +3,8 @@
   "name": "Curry roux",
   "category": "seasoning",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/curry-roux/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

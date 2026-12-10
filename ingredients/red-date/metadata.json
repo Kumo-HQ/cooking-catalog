@@ -3,6 +3,8 @@
   "name": "Red dates",
   "category": "produce",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/red-date/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

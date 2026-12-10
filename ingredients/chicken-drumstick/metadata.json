@@ -4,6 +4,8 @@
   "category": "meat",
   "emoji": "🍗",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/chicken-drumstick/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }

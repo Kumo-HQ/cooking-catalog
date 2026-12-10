@@ -3,6 +3,8 @@
   "name": "Goji berries",
   "category": "produce",
   "aliases": [],
-  "images": {},
+  "images": {
+    "cute-cel": "ingredients/goji-berry/images/cute-cel.webp"
+  },
   "metadataVersion": "1.0"
 }
