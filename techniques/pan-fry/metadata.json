@@ -1,0 +1,12 @@
+{
+  "id": "pan-fry",
+  "name": "Pan-fry",
+  "category": "heat",
+  "translations": {
+    "zh-Hant": "煎",
+    "zh-Hans": "煎"
+  },
+  "description": "Cook food in a shallow layer of hot oil in a frying pan.",
+  "metadataVersion": "1.0",
+  "images": {}
+}
