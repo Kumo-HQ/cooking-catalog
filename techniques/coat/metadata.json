@@ -8,5 +8,15 @@
   },
   "description": "Cover the food evenly with the specified coating and shake off excess.",
   "metadataVersion": "1.0",
-  "images": {}
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=aaPAXqRTvFs",
+      "title": "How to Dredge | Yummy Ph",
+      "creator": "YUMMY Ph",
+      "language": "en"
+    }
+  ]
 }

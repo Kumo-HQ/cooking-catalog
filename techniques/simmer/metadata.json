@@ -8,5 +8,15 @@
   },
   "description": "Reduce heat until small bubbles gently rise; adjust heat to maintain a gentle simmer.",
   "metadataVersion": "1.0",
-  "images": {}
+  "images": {},
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=l0_uHaVLFYo",
+      "title": "The Technique of Simmering Explained: How It Works",
+      "creator": "Khalil Omar",
+      "language": "en"
+    }
+  ]
 }
