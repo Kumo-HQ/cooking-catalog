@@ -6,5 +6,9 @@
   "images": {
     "cute-cel": "ingredients/red-date/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "紅棗",
+    "zh-Hans": "红枣"
+  }
 }

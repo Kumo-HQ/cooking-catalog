@@ -7,5 +7,9 @@
   "images": {
     "cute-cel": "ingredients/rice/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "米",
+    "zh-Hans": "大米"
+  }
 }

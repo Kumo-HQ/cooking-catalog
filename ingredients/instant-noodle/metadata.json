@@ -9,5 +9,9 @@
   "images": {
     "cute-cel": "ingredients/instant-noodle/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "即食麵",
+    "zh-Hans": "方便面"
+  }
 }

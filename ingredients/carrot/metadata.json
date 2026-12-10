@@ -7,5 +7,9 @@
   "images": {
     "cute-cel": "ingredients/carrot/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "紅蘿蔔",
+    "zh-Hans": "胡萝卜"
+  }
 }

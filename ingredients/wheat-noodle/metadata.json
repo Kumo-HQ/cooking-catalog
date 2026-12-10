@@ -6,5 +6,9 @@
   "images": {
     "cute-cel": "ingredients/wheat-noodle/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "小麥麵條",
+    "zh-Hans": "小麦面条"
+  }
 }

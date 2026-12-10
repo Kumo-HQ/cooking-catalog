@@ -7,5 +7,9 @@
   "images": {
     "cute-cel": "ingredients/egg/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "雞蛋",
+    "zh-Hans": "鸡蛋"
+  }
 }

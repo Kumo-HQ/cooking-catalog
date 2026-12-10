@@ -7,5 +7,9 @@
   "images": {
     "cute-cel": "ingredients/water/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "水",
+    "zh-Hans": "水"
+  }
 }

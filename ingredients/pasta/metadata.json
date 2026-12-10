@@ -7,5 +7,9 @@
   "images": {
     "cute-cel": "ingredients/pasta/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "意大利麵",
+    "zh-Hans": "意大利面"
+  }
 }

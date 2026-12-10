@@ -6,5 +6,9 @@
   "images": {
     "cute-cel": "ingredients/whole-chicken/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "全雞",
+    "zh-Hans": "整鸡"
+  }
 }

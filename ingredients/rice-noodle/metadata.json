@@ -6,5 +6,9 @@
   "images": {
     "cute-cel": "ingredients/rice-noodle/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "米線",
+    "zh-Hans": "米线"
+  }
 }

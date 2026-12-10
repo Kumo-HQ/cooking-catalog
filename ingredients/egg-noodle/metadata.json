@@ -8,5 +8,9 @@
   "images": {
     "cute-cel": "ingredients/egg-noodle/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "蛋麵",
+    "zh-Hans": "鸡蛋面"
+  }
 }

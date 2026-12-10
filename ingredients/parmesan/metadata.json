@@ -7,5 +7,9 @@
   "images": {
     "cute-cel": "ingredients/parmesan/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "帕馬森芝士",
+    "zh-Hans": "帕尔马干酪"
+  }
 }

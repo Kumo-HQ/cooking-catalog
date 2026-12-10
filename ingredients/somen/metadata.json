@@ -9,5 +9,9 @@
   "images": {
     "cute-cel": "ingredients/somen/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "日式素麵",
+    "zh-Hans": "日式素面"
+  }
 }

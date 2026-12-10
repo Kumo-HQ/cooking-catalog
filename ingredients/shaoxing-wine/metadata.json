@@ -6,5 +6,9 @@
   "images": {
     "cute-cel": "ingredients/shaoxing-wine/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "紹興酒",
+    "zh-Hans": "绍兴酒"
+  }
 }

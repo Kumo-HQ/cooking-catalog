@@ -6,5 +6,9 @@
   "images": {
     "cute-cel": "ingredients/cordyceps-flower/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "蟲草花",
+    "zh-Hans": "虫草花"
+  }
 }

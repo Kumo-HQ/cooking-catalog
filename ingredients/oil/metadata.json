@@ -6,5 +6,9 @@
   "images": {
     "cute-cel": "ingredients/oil/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "食用油",
+    "zh-Hans": "食用油"
+  }
 }

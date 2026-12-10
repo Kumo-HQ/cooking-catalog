@@ -6,5 +6,9 @@
   "images": {
     "cute-cel": "ingredients/rock-sugar/images/cute-cel.webp"
   },
-  "metadataVersion": "1.0"
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "冰糖",
+    "zh-Hans": "冰糖"
+  }
 }
