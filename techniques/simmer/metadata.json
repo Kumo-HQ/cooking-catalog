@@ -8,7 +8,9 @@
   },
   "description": "Reduce heat until small bubbles gently rise; adjust heat to maintain a gentle simmer.",
   "metadataVersion": "1.0",
-  "images": {},
+  "images": {
+    "cute-cel": "techniques/simmer/images/cute-cel.webp"
+  },
   "media": [
     {
       "type": "video",

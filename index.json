@@ -961,7 +961,9 @@
       },
       "description": "Soak dried food until softened; drain and cook as directed.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/rehydrate/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -983,7 +985,9 @@
       },
       "description": "Spread a thin, even layer of oil or butter over the cooking surface.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/grease/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -1005,7 +1009,9 @@
       },
       "description": "Warm cookware to the recipe's specified heat before adding food. Avoid overheating empty nonstick pans.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/preheat/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -1027,7 +1033,9 @@
       },
       "description": "Reduce heat until small bubbles gently rise; adjust heat to maintain a gentle simmer.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/simmer/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -1049,7 +1057,9 @@
       },
       "description": "Cook small pieces in a little hot fat, stirring or turning until tender.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/saute/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -1071,7 +1081,9 @@
       },
       "description": "Cook the surface until browned, avoiding crowding and burning. Continue cooking as required for doneness.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/brown/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -1093,7 +1105,9 @@
       },
       "description": "Separate food from cooking liquid using a colander or strainer.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/drain/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -1115,7 +1129,9 @@
       },
       "description": "Lift and turn food gently with utensils until evenly coated.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/toss/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -1137,7 +1153,9 @@
       },
       "description": "Move a spoon through the mixture, reaching the bottom and sides to distribute ingredients.",
       "metadataVersion": "1.0",
-      "images": {},
+      "images": {
+        "cute-cel": "techniques/stir/images/cute-cel.webp"
+      },
       "media": [
         {
           "type": "video",
@@ -1181,7 +1199,9 @@
       },
       "description": "Place a suitable lid over the cookware and adjust heat to avoid boiling over.",
       "metadataVersion": "1.0",
-      "images": {}
+      "images": {
+        "cute-cel": "techniques/cover/images/cute-cel.webp"
+      }
     },
     {
       "id": "serve",
