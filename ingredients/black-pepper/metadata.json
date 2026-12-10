@@ -1,0 +1,17 @@
+{
+  "id": "black-pepper",
+  "name": "Black pepper",
+  "category": "seasoning",
+  "aliases": [
+    "ground black pepper",
+    "black peppercorns"
+  ],
+  "images": {
+    "cute-cel": "ingredients/black-pepper/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "黑胡椒",
+    "zh-Hans": "黑胡椒"
+  }
+}

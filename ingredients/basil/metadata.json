@@ -1,0 +1,16 @@
+{
+  "id": "basil",
+  "name": "Basil",
+  "category": "herb",
+  "aliases": [
+    "dried basil"
+  ],
+  "images": {
+    "cute-cel": "ingredients/basil/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "羅勒",
+    "zh-Hans": "罗勒"
+  }
+}

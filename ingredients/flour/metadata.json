@@ -1,0 +1,17 @@
+{
+  "id": "flour",
+  "name": "Flour",
+  "category": "grain",
+  "aliases": [
+    "wheat flour",
+    "all-purpose flour"
+  ],
+  "images": {
+    "cute-cel": "ingredients/flour/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "麵粉",
+    "zh-Hans": "面粉"
+  }
+}

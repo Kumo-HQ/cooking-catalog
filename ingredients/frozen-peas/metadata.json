@@ -1,0 +1,16 @@
+{
+  "id": "frozen-peas",
+  "name": "Frozen peas",
+  "category": "produce",
+  "aliases": [
+    "frozen green peas"
+  ],
+  "images": {
+    "cute-cel": "ingredients/frozen-peas/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "急凍青豆",
+    "zh-Hans": "冷冻豌豆"
+  }
+}

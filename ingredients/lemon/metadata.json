@@ -1,0 +1,16 @@
+{
+  "id": "lemon",
+  "name": "Lemon",
+  "category": "produce",
+  "aliases": [
+    "lemons"
+  ],
+  "images": {
+    "cute-cel": "ingredients/lemon/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "檸檬",
+    "zh-Hans": "柠檬"
+  }
+}

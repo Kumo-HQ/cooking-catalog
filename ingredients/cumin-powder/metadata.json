@@ -1,0 +1,16 @@
+{
+  "id": "cumin-powder",
+  "name": "Ground cumin",
+  "category": "seasoning",
+  "aliases": [
+    "cumin powder"
+  ],
+  "images": {
+    "cute-cel": "ingredients/cumin-powder/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "孜然粉",
+    "zh-Hans": "孜然粉"
+  }
+}

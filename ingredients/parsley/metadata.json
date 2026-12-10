@@ -1,0 +1,17 @@
+{
+  "id": "parsley",
+  "name": "Parsley",
+  "category": "herb",
+  "aliases": [
+    "歐芹",
+    "Italian parsley"
+  ],
+  "images": {
+    "cute-cel": "ingredients/parsley/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "番茜",
+    "zh-Hans": "欧芹"
+  }
+}

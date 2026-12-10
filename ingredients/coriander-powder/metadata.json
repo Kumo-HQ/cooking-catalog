@@ -1,0 +1,17 @@
+{
+  "id": "coriander-powder",
+  "name": "Ground coriander",
+  "category": "seasoning",
+  "aliases": [
+    "coriander powder",
+    "ground coriander seed"
+  ],
+  "images": {
+    "cute-cel": "ingredients/coriander-powder/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "芫荽籽粉",
+    "zh-Hans": "香菜籽粉"
+  }
+}

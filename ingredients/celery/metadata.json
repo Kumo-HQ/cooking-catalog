@@ -1,0 +1,16 @@
+{
+  "id": "celery",
+  "name": "Celery",
+  "category": "produce",
+  "aliases": [
+    "celery stalks"
+  ],
+  "images": {
+    "cute-cel": "ingredients/celery/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "西芹",
+    "zh-Hans": "西芹"
+  }
+}

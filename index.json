@@ -2,6 +2,39 @@
   "version": "1.0",
   "ingredients": [
     {
+      "id": "basil",
+      "name": "Basil",
+      "category": "herb",
+      "aliases": [
+        "dried basil"
+      ],
+      "images": {
+        "cute-cel": "ingredients/basil/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "羅勒",
+        "zh-Hans": "罗勒"
+      }
+    },
+    {
+      "id": "black-pepper",
+      "name": "Black pepper",
+      "category": "seasoning",
+      "aliases": [
+        "ground black pepper",
+        "black peppercorns"
+      ],
+      "images": {
+        "cute-cel": "ingredients/black-pepper/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "黑胡椒",
+        "zh-Hans": "黑胡椒"
+      }
+    },
+    {
       "id": "butter",
       "name": "Butter",
       "category": "dairy",
@@ -32,6 +65,22 @@
       }
     },
     {
+      "id": "celery",
+      "name": "Celery",
+      "category": "produce",
+      "aliases": [
+        "celery stalks"
+      ],
+      "images": {
+        "cute-cel": "ingredients/celery/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "西芹",
+        "zh-Hans": "西芹"
+      }
+    },
+    {
       "id": "chicken",
       "name": "Chicken",
       "category": "meat",
@@ -43,6 +92,22 @@
       "translations": {
         "zh-Hant": "雞肉",
         "zh-Hans": "鸡肉"
+      }
+    },
+    {
+      "id": "chicken-broth",
+      "name": "Chicken broth",
+      "category": "stock",
+      "aliases": [
+        "chicken stock"
+      ],
+      "images": {
+        "cute-cel": "ingredients/chicken-broth/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "雞湯",
+        "zh-Hans": "鸡汤"
       }
     },
     {
@@ -75,6 +140,39 @@
       }
     },
     {
+      "id": "coriander-powder",
+      "name": "Ground coriander",
+      "category": "seasoning",
+      "aliases": [
+        "coriander powder",
+        "ground coriander seed"
+      ],
+      "images": {
+        "cute-cel": "ingredients/coriander-powder/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "芫荽籽粉",
+        "zh-Hans": "香菜籽粉"
+      }
+    },
+    {
+      "id": "cumin-powder",
+      "name": "Ground cumin",
+      "category": "seasoning",
+      "aliases": [
+        "cumin powder"
+      ],
+      "images": {
+        "cute-cel": "ingredients/cumin-powder/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "孜然粉",
+        "zh-Hans": "孜然粉"
+      }
+    },
+    {
       "id": "curry-roux",
       "name": "Curry roux",
       "category": "seasoning",
@@ -86,6 +184,22 @@
       "translations": {
         "zh-Hant": "咖喱塊",
         "zh-Hans": "咖喱块"
+      }
+    },
+    {
+      "id": "dried-mushroom",
+      "name": "Dried mushrooms",
+      "category": "fungi",
+      "aliases": [
+        "dried mushroom"
+      ],
+      "images": {
+        "cute-cel": "ingredients/dried-mushroom/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "乾菇",
+        "zh-Hans": "干蘑菇"
       }
     },
     {
@@ -137,6 +251,39 @@
       }
     },
     {
+      "id": "flour",
+      "name": "Flour",
+      "category": "grain",
+      "aliases": [
+        "wheat flour",
+        "all-purpose flour"
+      ],
+      "images": {
+        "cute-cel": "ingredients/flour/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "麵粉",
+        "zh-Hans": "面粉"
+      }
+    },
+    {
+      "id": "frozen-peas",
+      "name": "Frozen peas",
+      "category": "produce",
+      "aliases": [
+        "frozen green peas"
+      ],
+      "images": {
+        "cute-cel": "ingredients/frozen-peas/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "急凍青豆",
+        "zh-Hans": "冷冻豌豆"
+      }
+    },
+    {
       "id": "garlic",
       "name": "Garlic",
       "category": "produce",
@@ -149,6 +296,22 @@
       "translations": {
         "zh-Hant": "蒜頭",
         "zh-Hans": "大蒜"
+      }
+    },
+    {
+      "id": "ghee",
+      "name": "Ghee",
+      "category": "dairy",
+      "aliases": [
+        "clarified butter"
+      ],
+      "images": {
+        "cute-cel": "ingredients/ghee/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "酥油",
+        "zh-Hans": "酥油"
       }
     },
     {
@@ -215,6 +378,22 @@
       }
     },
     {
+      "id": "lemon",
+      "name": "Lemon",
+      "category": "produce",
+      "aliases": [
+        "lemons"
+      ],
+      "images": {
+        "cute-cel": "ingredients/lemon/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "檸檬",
+        "zh-Hans": "柠檬"
+      }
+    },
+    {
       "id": "oil",
       "name": "Oil",
       "category": "fat",
@@ -256,6 +435,23 @@
       "translations": {
         "zh-Hant": "帕馬森芝士",
         "zh-Hans": "帕尔马干酪"
+      }
+    },
+    {
+      "id": "parsley",
+      "name": "Parsley",
+      "category": "herb",
+      "aliases": [
+        "歐芹",
+        "Italian parsley"
+      ],
+      "images": {
+        "cute-cel": "ingredients/parsley/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "番茜",
+        "zh-Hans": "欧芹"
       }
     },
     {
@@ -343,6 +539,22 @@
       "translations": {
         "zh-Hant": "冰糖",
         "zh-Hans": "冰糖"
+      }
+    },
+    {
+      "id": "rosemary",
+      "name": "Rosemary",
+      "category": "herb",
+      "aliases": [
+        "dried rosemary"
+      ],
+      "images": {
+        "cute-cel": "ingredients/rosemary/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "迷迭香",
+        "zh-Hans": "迷迭香"
       }
     },
     {
@@ -439,6 +651,22 @@
       }
     },
     {
+      "id": "thyme",
+      "name": "Thyme",
+      "category": "herb",
+      "aliases": [
+        "dried thyme"
+      ],
+      "images": {
+        "cute-cel": "ingredients/thyme/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "百里香",
+        "zh-Hans": "百里香"
+      }
+    },
+    {
       "id": "tomato",
       "name": "Tomatoes",
       "category": "produce",
@@ -451,6 +679,23 @@
       "translations": {
         "zh-Hant": "番茄",
         "zh-Hans": "番茄"
+      }
+    },
+    {
+      "id": "turmeric",
+      "name": "Turmeric",
+      "category": "seasoning",
+      "aliases": [
+        "turmeric powder",
+        "ground turmeric"
+      ],
+      "images": {
+        "cute-cel": "ingredients/turmeric/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "薑黃",
+        "zh-Hans": "姜黄"
       }
     },
     {

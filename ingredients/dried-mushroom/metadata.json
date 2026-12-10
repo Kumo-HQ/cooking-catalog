@@ -1,0 +1,16 @@
+{
+  "id": "dried-mushroom",
+  "name": "Dried mushrooms",
+  "category": "fungi",
+  "aliases": [
+    "dried mushroom"
+  ],
+  "images": {
+    "cute-cel": "ingredients/dried-mushroom/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "乾菇",
+    "zh-Hans": "干蘑菇"
+  }
+}

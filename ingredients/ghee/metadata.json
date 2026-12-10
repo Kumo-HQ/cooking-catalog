@@ -1,0 +1,16 @@
+{
+  "id": "ghee",
+  "name": "Ghee",
+  "category": "dairy",
+  "aliases": [
+    "clarified butter"
+  ],
+  "images": {
+    "cute-cel": "ingredients/ghee/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "酥油",
+    "zh-Hans": "酥油"
+  }
+}

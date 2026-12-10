@@ -1,0 +1,17 @@
+{
+  "id": "turmeric",
+  "name": "Turmeric",
+  "category": "seasoning",
+  "aliases": [
+    "turmeric powder",
+    "ground turmeric"
+  ],
+  "images": {
+    "cute-cel": "ingredients/turmeric/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "薑黃",
+    "zh-Hans": "姜黄"
+  }
+}

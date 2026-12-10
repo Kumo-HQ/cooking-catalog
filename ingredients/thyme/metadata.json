@@ -1,0 +1,16 @@
+{
+  "id": "thyme",
+  "name": "Thyme",
+  "category": "herb",
+  "aliases": [
+    "dried thyme"
+  ],
+  "images": {
+    "cute-cel": "ingredients/thyme/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "百里香",
+    "zh-Hans": "百里香"
+  }
+}
