@@ -1,0 +1,9 @@
+{
+  "id": "cute-cel",
+  "name": "Cute Cel-Shaded",
+  "category": "cute",
+  "format": "webp",
+  "width": 512,
+  "height": 512,
+  "transparent": true
+}
