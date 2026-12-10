@@ -1,0 +1,12 @@
+{
+  "id": "boil",
+  "name": "Boil",
+  "category": "heat",
+  "translations": {
+    "zh-Hant": "煮沸",
+    "zh-Hans": "煮沸"
+  },
+  "description": "Cook in liquid at a rolling boil.",
+  "metadataVersion": "1.0",
+  "images": {}
+}
