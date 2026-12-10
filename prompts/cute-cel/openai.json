@@ -1,0 +1,14 @@
+{
+  "promptVersion": "1.0",
+  "style": "cute-cel",
+  "provider": "openai",
+  "model": null,
+  "prompt": "Create a cute polished cel-shaded cartoon ingredient icon of {{ingredient}}. {{ingredient_description}}. Rounded natural shapes, bold black outlines, warm colors, soft shading, subtle glossy highlights. Centered composition, transparent background, consistent padding. No faces, text, watermark or unrelated ingredients.",
+  "provenance": "Reconstructed style template; exact original model and prompt unavailable.",
+  "output": {
+    "width": 512,
+    "height": 512,
+    "format": "webp",
+    "transparent": true
+  }
+}
