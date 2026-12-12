@@ -1348,6 +1348,54 @@
           "language": "en"
         }
       ]
+    },
+    {
+      "id": "thicken-with-slurry",
+      "name": "Thicken with a starch slurry",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "勾芡",
+        "zh-Hans": "勾芡"
+      },
+      "description": "Stir a smooth mixture of starch and cold water into hot liquid, then heat and stir until it reaches the desired consistency.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=gT5MaPCCw_U",
+          "title": "How to Make a Cornstarch Slurry",
+          "creator": "The Sauce and Gravy Channel",
+          "language": "en"
+        }
+      ],
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/thicken-with-slurry/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "make-egg-ribbons",
+      "name": "Make egg ribbons",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "淋蛋液成蛋花",
+        "zh-Hans": "淋蛋液成蛋花"
+      },
+      "description": "Drizzle beaten egg into hot soup while stirring to form thin ribbons.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=xfbrRggmb6M",
+          "title": "Egg Drop Soup: The Chinese Restaurant Way",
+          "creator": "Made With Lau",
+          "language": "yue"
+        }
+      ],
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/make-egg-ribbons/images/cute-cel.webp"
+      }
     }
   ]
 }

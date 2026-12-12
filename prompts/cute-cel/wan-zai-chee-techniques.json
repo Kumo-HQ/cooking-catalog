@@ -1,0 +1,10 @@
+{
+  "style": "cute-cel",
+  "promptTemplate": "prompts/cute-cel/openai.json",
+  "provider": "openai",
+  "generation": "Generated as part of a sheet; cropped and encoded as individual transparent 512 × 512 WebP icons.",
+  "techniqueBriefs": {
+    "thicken-with-slurry": "Pour an ivory starch slurry into a small pot while stirring with a spoon.",
+    "make-egg-ribbons": "Drizzle a thin stream of beaten egg into hot soup with visible pale-yellow egg ribbons."
+  }
+}
