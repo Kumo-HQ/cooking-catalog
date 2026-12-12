@@ -1,0 +1,15 @@
+{
+  "style": "cute-cel",
+  "promptTemplate": "prompts/cute-cel/openai.json",
+  "provider": "openai",
+  "generation": "Generated as an icon sheet; individual ingredients were cropped, centered, and encoded as transparent 512 × 512 WebP. The generic pepper icon deliberately does not specify black or white pepper.",
+  "ingredientBriefs": {
+    "lean-pork": "Lean pink pork strips, neatly stacked with almost no visible fat.",
+    "wood-ear": "Dark brown wood ear fungi with rippled translucent lobes and no stalks.",
+    "dark-soy-sauce": "Unlabeled bottle and dish of near-black glossy dark soy sauce.",
+    "sesame-oil": "Small glass bottle of amber sesame oil and a few sesame seeds.",
+    "ground-pepper": "Unlabeled seasoning shaker with neutral gray-beige powder; no visible peppercorns or species cues.",
+    "water-chestnut-starch": "White starch in a small bowl beside two dark water chestnut corms, one peeled; no tree chestnuts.",
+    "zhejiang-red-vinegar": "Low unlabeled glass cruet of translucent reddish vinegar beside a shallow dish."
+  }
+}

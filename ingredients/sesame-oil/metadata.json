@@ -1,0 +1,17 @@
+{
+  "id": "sesame-oil",
+  "name": "Sesame oil",
+  "category": "fat",
+  "aliases": [
+    "香油",
+    "芝麻油"
+  ],
+  "translations": {
+    "zh-Hant": "麻油",
+    "zh-Hans": "芝麻油"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/sesame-oil/images/cute-cel.webp"
+  }
+}

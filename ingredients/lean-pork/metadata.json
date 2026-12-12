@@ -1,0 +1,16 @@
+{
+  "id": "lean-pork",
+  "name": "Lean pork",
+  "category": "meat",
+  "aliases": [
+    "lean pork strips"
+  ],
+  "translations": {
+    "zh-Hant": "瘦豬肉",
+    "zh-Hans": "瘦猪肉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/lean-pork/images/cute-cel.webp"
+  }
+}

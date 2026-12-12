@@ -1,0 +1,18 @@
+{
+  "id": "wood-ear",
+  "name": "Wood ear mushrooms",
+  "category": "fungi",
+  "aliases": [
+    "wood ear fungus",
+    "雲耳",
+    "云耳"
+  ],
+  "translations": {
+    "zh-Hant": "木耳",
+    "zh-Hans": "木耳"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/wood-ear/images/cute-cel.webp"
+  }
+}

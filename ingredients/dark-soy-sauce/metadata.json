@@ -1,0 +1,16 @@
+{
+  "id": "dark-soy-sauce",
+  "name": "Dark soy sauce",
+  "category": "seasoning",
+  "aliases": [
+    "dark soy"
+  ],
+  "translations": {
+    "zh-Hant": "老抽",
+    "zh-Hans": "老抽"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/dark-soy-sauce/images/cute-cel.webp"
+  }
+}

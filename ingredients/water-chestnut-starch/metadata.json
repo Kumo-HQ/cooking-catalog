@@ -1,0 +1,17 @@
+{
+  "id": "water-chestnut-starch",
+  "name": "Water chestnut starch",
+  "category": "seasoning",
+  "aliases": [
+    "water chestnut flour",
+    "water chestnut powder"
+  ],
+  "translations": {
+    "zh-Hant": "馬蹄粉",
+    "zh-Hans": "马蹄粉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/water-chestnut-starch/images/cute-cel.webp"
+  }
+}
