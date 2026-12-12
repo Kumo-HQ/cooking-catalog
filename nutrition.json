@@ -120,6 +120,16 @@
     "carbohydrateG": 50,
     "source": "Approximate reference values; generic commercial roux estimate. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "dark-soy-sauce": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 116,
+    "proteinG": 4.8,
+    "carbohydrateG": 24.1,
+    "source": "Lee Kum Kee Premium Dark Soy Sauce, manufacturer product specification. Sodium 6,070 mg and fat <0.5 g per 100 g; values vary by product. https://www.webstaurantstore.com/documents/nutrition/137lkk050056_ps_1300750500_premium_dark_soy_sauce_175l.pdf"
+  },
   "dried-mushroom": {
     "basis": {
       "amount": 100,
@@ -251,6 +261,17 @@
     "fatG": 17.1,
     "carbohydrateG": 63.2,
     "source": "Approximate reference values; dry fried generic estimate. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "lean-pork": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 109,
+    "proteinG": 20.95,
+    "fatG": 2.17,
+    "carbohydrateG": 0,
+    "source": "USDA SR Legacy 168249: raw pork tenderloin, separable lean only. This is a reference cut, not a value for every lean pork cut. https://fdc.nal.usda.gov/food-details/168249/nutrients"
   },
   "lemon": {
     "basis": {
@@ -395,6 +416,17 @@
     "carbohydrateG": 0,
     "source": "Approximate reference values; table salt. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "sesame-oil": {
+    "basis": {
+      "amount": 14,
+      "unit": "g"
+    },
+    "energyKcal": 126,
+    "proteinG": 0,
+    "fatG": 14,
+    "carbohydrateG": 0,
+    "source": "Kadoya pure dark sesame oil, manufacturer label, 1 tablespoon (14 g). https://www.kadoya.com/products/sesameoil/koikuchi/"
+  },
   "shaoxing-wine": {
     "basis": {
       "amount": 100,
@@ -505,6 +537,17 @@
     "carbohydrateG": 0,
     "source": "Approximate reference values; plain. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "water-chestnut-starch": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 395.5,
+    "proteinG": 0,
+    "fatG": 0,
+    "carbohydrateG": 97.3,
+    "source": "Pan Tang Wu Xiu Pure Water Chestnut Starch, retailer-listed product nutrition. Reference only; use the actual package label when available. https://hiyou.co/products/pan-tang-wu-xiu-pure-water-chestnut-starch-250g"
+  },
   "wheat-noodle": {
     "basis": {
       "amount": 100,
@@ -526,5 +569,24 @@
     "fatG": 15.06,
     "carbohydrateG": 0,
     "source": "Approximate reference values; raw meat and skin. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "wood-ear": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 184,
+    "proteinG": 6.9,
+    "fatG": 0.7,
+    "carbohydrateG": 77,
+    "source": "Japan MEXT Standard Tables, dried tree ear/cloud ear fungus (08004), before rehydration. Carbohydrate is the table's total, not available carbohydrate. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08004_7&MODE=0"
+  },
+  "zhejiang-red-vinegar": {
+    "basis": {
+      "amount": 15,
+      "unit": "ml"
+    },
+    "energyKcal": 3.35,
+    "source": "Pearl River Bridge Red Vinegar, distributor specification. Per 15 mL: 14 kJ (about 3.35 kcal), 53 mg sodium. Protein, fat and carbs each listed as <1 g, not exact zero. https://chienwah.com.au/product/p-r-b-red-vinegar-500ml/"
   }
 }
