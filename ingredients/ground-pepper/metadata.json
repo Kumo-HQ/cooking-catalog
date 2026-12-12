@@ -1,0 +1,17 @@
+{
+  "id": "ground-pepper",
+  "name": "Ground pepper (type unspecified)",
+  "category": "seasoning",
+  "aliases": [
+    "ground pepper",
+    "pepper powder"
+  ],
+  "translations": {
+    "zh-Hant": "胡椒粉",
+    "zh-Hans": "胡椒粉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/ground-pepper/images/cute-cel.webp"
+  }
+}

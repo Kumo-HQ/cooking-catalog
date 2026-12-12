@@ -1,0 +1,19 @@
+{
+  "id": "zhejiang-red-vinegar",
+  "name": "Zhejiang red vinegar",
+  "category": "seasoning",
+  "aliases": [
+    "Chinese red vinegar",
+    "red rice vinegar",
+    "浙醋",
+    "大红浙醋"
+  ],
+  "translations": {
+    "zh-Hant": "大紅浙醋",
+    "zh-Hans": "大红浙醋"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/zhejiang-red-vinegar/images/cute-cel.webp"
+  }
+}

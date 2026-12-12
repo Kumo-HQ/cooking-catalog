@@ -187,6 +187,22 @@
       }
     },
     {
+      "id": "dark-soy-sauce",
+      "name": "Dark soy sauce",
+      "category": "seasoning",
+      "aliases": [
+        "dark soy"
+      ],
+      "translations": {
+        "zh-Hant": "老抽",
+        "zh-Hans": "老抽"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/dark-soy-sauce/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "dried-mushroom",
       "name": "Dried mushrooms",
       "category": "fungi",
@@ -361,6 +377,23 @@
       }
     },
     {
+      "id": "ground-pepper",
+      "name": "Ground pepper (type unspecified)",
+      "category": "seasoning",
+      "aliases": [
+        "ground pepper",
+        "pepper powder"
+      ],
+      "translations": {
+        "zh-Hant": "胡椒粉",
+        "zh-Hans": "胡椒粉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/ground-pepper/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "instant-noodle",
       "name": "Instant noodles",
       "category": "grain",
@@ -375,6 +408,22 @@
       "translations": {
         "zh-Hant": "即食麵",
         "zh-Hans": "方便面"
+      }
+    },
+    {
+      "id": "lean-pork",
+      "name": "Lean pork",
+      "category": "meat",
+      "aliases": [
+        "lean pork strips"
+      ],
+      "translations": {
+        "zh-Hant": "瘦豬肉",
+        "zh-Hans": "瘦猪肉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/lean-pork/images/cute-cel.webp"
       }
     },
     {
@@ -573,6 +622,23 @@
       }
     },
     {
+      "id": "sesame-oil",
+      "name": "Sesame oil",
+      "category": "fat",
+      "aliases": [
+        "香油",
+        "芝麻油"
+      ],
+      "translations": {
+        "zh-Hant": "麻油",
+        "zh-Hans": "芝麻油"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/sesame-oil/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "shaoxing-wine",
       "name": "Shaoxing wine",
       "category": "liquid",
@@ -730,6 +796,23 @@
       }
     },
     {
+      "id": "water-chestnut-starch",
+      "name": "Water chestnut starch",
+      "category": "seasoning",
+      "aliases": [
+        "water chestnut flour",
+        "water chestnut powder"
+      ],
+      "translations": {
+        "zh-Hant": "馬蹄粉",
+        "zh-Hans": "马蹄粉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/water-chestnut-starch/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "wheat-noodle",
       "name": "Wheat noodles",
       "category": "grain",
@@ -755,6 +838,43 @@
       "translations": {
         "zh-Hant": "全雞",
         "zh-Hans": "整鸡"
+      }
+    },
+    {
+      "id": "wood-ear",
+      "name": "Wood ear mushrooms",
+      "category": "fungi",
+      "aliases": [
+        "wood ear fungus",
+        "雲耳",
+        "云耳"
+      ],
+      "translations": {
+        "zh-Hant": "木耳",
+        "zh-Hans": "木耳"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/wood-ear/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "zhejiang-red-vinegar",
+      "name": "Zhejiang red vinegar",
+      "category": "seasoning",
+      "aliases": [
+        "Chinese red vinegar",
+        "red rice vinegar",
+        "浙醋",
+        "大红浙醋"
+      ],
+      "translations": {
+        "zh-Hant": "大紅浙醋",
+        "zh-Hans": "大红浙醋"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/zhejiang-red-vinegar/images/cute-cel.webp"
       }
     }
   ],
