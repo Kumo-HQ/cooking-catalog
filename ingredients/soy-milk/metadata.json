@@ -1,0 +1,14 @@
+{
+  "id": "soy-milk",
+  "name": "Soy milk",
+  "category": "liquid",
+  "translations": {
+    "zh-Hant": "豆漿",
+    "zh-Hans": "豆浆"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/soy-milk/images/cute-cel.webp"
+  },
+  "aliases": []
+}

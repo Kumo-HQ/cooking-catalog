@@ -1,0 +1,14 @@
+{
+  "id": "mentsuyu",
+  "name": "Mentsuyu",
+  "category": "seasoning",
+  "translations": {
+    "zh-Hant": "日式麵汁",
+    "zh-Hans": "日式面汁"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/mentsuyu/images/cute-cel.webp"
+  },
+  "aliases": []
+}

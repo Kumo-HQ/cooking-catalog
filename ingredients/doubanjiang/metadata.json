@@ -1,0 +1,14 @@
+{
+  "id": "doubanjiang",
+  "name": "Doubanjiang",
+  "category": "seasoning",
+  "translations": {
+    "zh-Hant": "豆瓣醬",
+    "zh-Hans": "豆瓣酱"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/doubanjiang/images/cute-cel.webp"
+  },
+  "aliases": []
+}
