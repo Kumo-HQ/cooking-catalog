@@ -1,24 +1,17 @@
 import {readdir,readFile,writeFile,access} from 'node:fs/promises';
 const root=new URL('../',import.meta.url);
-const validId=id=>typeof id==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id);
-async function collect(kind){
- const entries=[];
- const dir=new URL(kind+'/',root);
- for(const d of (await readdir(dir,{withFileTypes:true})).filter(d=>d.isDirectory()).sort((a,b)=>a.name.localeCompare(b.name))){
-  const entry=JSON.parse(await readFile(new URL(d.name+'/metadata.json',dir),'utf8'));
-  if(entry.id!==d.name||!validId(entry.id)||typeof entry.name!=='string'||!entry.name.trim()||entry.metadataVersion!=='1.0'||(kind==='ingredients'&&!Array.isArray(entry.aliases))||!entry.images||typeof entry.images!=='object'||Array.isArray(entry.images))throw Error('Invalid entry: '+kind+'/'+d.name);
-  for(const [style,path] of Object.entries(entry.images)){
-   if(!validId(style)||typeof path!=='string'||!path.startsWith(kind+'/'+d.name+'/images/')||!/^[-a-zA-Z0-9_/]+\.(webp|png|jpg|jpeg)$/i.test(path))throw Error('Invalid image path: '+path);
-   await access(new URL(path,root));
-  }
-  entries.push(entry);
+const read=async path=>JSON.parse(await readFile(new URL(path,root),'utf8'));
+const idPattern=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+async function entries(kind){
+ const result=[];
+ for(const dir of (await readdir(new URL(kind+'/',root),{withFileTypes:true})).filter(d=>d.isDirectory()).sort((a,b)=>a.name.localeCompare(b.name))){
+ const e=await read(kind+'/'+dir.name+'/metadata.json');
+ if(e.id!==dir.name||!idPattern.test(e.id)||typeof e.name!=='string'||!e.name.trim()||!e.images||e.metadataVersion!=='1.0'||(kind==='ingredients'&&!Array.isArray(e.aliases)))throw Error('Invalid entry: '+kind+'/'+dir.name);
+ for(const path of Object.values(e.images)){if(typeof path!=='string'||!path.startsWith(kind+'/'+e.id+'/images/')||path.includes('..')||!/^[-a-zA-Z0-9_/]+\.(webp|png|jpe?g)$/.test(path))throw Error('Invalid image: '+path);await access(new URL(path,root));}
+ result.push(e);
  }
- return entries;
+ return result;
 }
 const styles=[];
-for(const d of (await readdir(new URL('styles/',root),{withFileTypes:true})).filter(d=>d.isFile()&&d.name.endsWith('.json')).sort((a,b)=>a.name.localeCompare(b.name))){
- const style=JSON.parse(await readFile(new URL('styles/'+d.name,root),'utf8'));
- if(!validId(style.id)||d.name!==style.id+'.json')throw Error('Invalid style: '+d.name);
- styles.push(style);
-}
-await writeFile(new URL('index.json',root),JSON.stringify({version:'1.0',ingredients:await collect('ingredients'),techniques:await collect('techniques'),styles},null,2)+'\n');
+for(const file of (await readdir(new URL('styles/',root))).filter(p=>p.endsWith('.json')).sort()){const s=await read('styles/'+file);if(s.id!==file.slice(0,-5)||!idPattern.test(s.id))throw Error('Invalid style: '+file);styles.push(s);}
+await writeFile(new URL('index.json',root),JSON.stringify({version:'1.0',ingredients:await entries('ingredients'),techniques:await entries('techniques'),styles},null,2)+'\n');
