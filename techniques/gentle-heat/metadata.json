@@ -1,0 +1,14 @@
+{
+  "id": "gentle-heat",
+  "name": "Gentle heating",
+  "category": "heat",
+  "translations": {
+    "zh-Hant": "小火溫熱",
+    "zh-Hans": "小火温热"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/gentle-heat/images/cute-cel.webp"
+  },
+  "description": "Warm food over low heat without boiling."
+}

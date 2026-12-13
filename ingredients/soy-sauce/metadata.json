@@ -1,0 +1,14 @@
+{
+  "id": "soy-sauce",
+  "name": "Soy sauce",
+  "category": "seasoning",
+  "translations": {
+    "zh-Hant": "醬油",
+    "zh-Hans": "酱油"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/soy-sauce/images/cute-cel.webp"
+  },
+  "aliases": []
+}

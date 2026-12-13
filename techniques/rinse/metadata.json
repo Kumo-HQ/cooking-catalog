@@ -1,0 +1,14 @@
+{
+  "id": "rinse",
+  "name": "Rinse",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "沖洗",
+    "zh-Hans": "冲洗"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/rinse/images/cute-cel.webp"
+  },
+  "description": "Wash food under clean running water."
+}

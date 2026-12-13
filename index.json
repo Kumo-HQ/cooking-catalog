@@ -876,6 +876,160 @@
       "images": {
         "cute-cel": "ingredients/zhejiang-red-vinegar/images/cute-cel.webp"
       }
+    },
+    {
+      "id": "chicken-stock-powder",
+      "name": "Chicken stock powder",
+      "category": "seasoning",
+      "translations": {
+        "zh-Hant": "雞湯粉",
+        "zh-Hans": "鸡汤粉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/chicken-stock-powder/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "sweet-bean-paste",
+      "name": "Sweet bean paste",
+      "category": "seasoning",
+      "translations": {
+        "zh-Hant": "甜麵醬",
+        "zh-Hans": "甜面酱"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/sweet-bean-paste/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "soy-milk",
+      "name": "Soy milk",
+      "category": "liquid",
+      "translations": {
+        "zh-Hant": "豆漿",
+        "zh-Hans": "豆浆"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/soy-milk/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "mentsuyu",
+      "name": "Mentsuyu",
+      "category": "seasoning",
+      "translations": {
+        "zh-Hant": "日式麵汁",
+        "zh-Hans": "日式面汁"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/mentsuyu/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "soy-sauce",
+      "name": "Soy sauce",
+      "category": "seasoning",
+      "translations": {
+        "zh-Hant": "醬油",
+        "zh-Hans": "酱油"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/soy-sauce/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "ground-sesame",
+      "name": "Ground sesame",
+      "category": "seasoning",
+      "translations": {
+        "zh-Hant": "磨碎芝麻",
+        "zh-Hans": "磨碎芝麻"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/ground-sesame/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "green-onion",
+      "name": "Green onion",
+      "category": "vegetable",
+      "translations": {
+        "zh-Hant": "青蔥",
+        "zh-Hans": "青葱"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/green-onion/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "pork-belly",
+      "name": "Pork belly",
+      "category": "meat",
+      "translations": {
+        "zh-Hant": "豬五花肉",
+        "zh-Hans": "猪五花肉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/pork-belly/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "miso",
+      "name": "Miso",
+      "category": "seasoning",
+      "translations": {
+        "zh-Hant": "味噌",
+        "zh-Hans": "味噌"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/miso/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "doubanjiang",
+      "name": "Doubanjiang",
+      "category": "seasoning",
+      "translations": {
+        "zh-Hant": "豆瓣醬",
+        "zh-Hans": "豆瓣酱"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/doubanjiang/images/cute-cel.webp"
+      },
+      "aliases": []
+    },
+    {
+      "id": "japanese-long-onion",
+      "name": "Japanese long onion",
+      "category": "vegetable",
+      "translations": {
+        "zh-Hant": "日本長蔥",
+        "zh-Hans": "日本长葱"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/japanese-long-onion/images/cute-cel.webp"
+      },
+      "aliases": []
     }
   ],
   "techniques": [
@@ -1396,6 +1550,34 @@
       "images": {
         "cute-cel": "techniques/make-egg-ribbons/images/cute-cel.webp"
       }
+    },
+    {
+      "id": "gentle-heat",
+      "name": "Gentle heating",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "小火溫熱",
+        "zh-Hans": "小火温热"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/gentle-heat/images/cute-cel.webp"
+      },
+      "description": "Warm food over low heat without boiling."
+    },
+    {
+      "id": "rinse",
+      "name": "Rinse",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "沖洗",
+        "zh-Hans": "冲洗"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/rinse/images/cute-cel.webp"
+      },
+      "description": "Wash food under clean running water."
     }
   ]
 }

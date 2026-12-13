@@ -1,0 +1,14 @@
+{
+  "id": "ground-sesame",
+  "name": "Ground sesame",
+  "category": "seasoning",
+  "translations": {
+    "zh-Hant": "磨碎芝麻",
+    "zh-Hans": "磨碎芝麻"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/ground-sesame/images/cute-cel.webp"
+  },
+  "aliases": []
+}

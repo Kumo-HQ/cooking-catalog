@@ -1,0 +1,14 @@
+{
+  "id": "green-onion",
+  "name": "Green onion",
+  "category": "vegetable",
+  "translations": {
+    "zh-Hant": "青蔥",
+    "zh-Hans": "青葱"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/green-onion/images/cute-cel.webp"
+  },
+  "aliases": []
+}

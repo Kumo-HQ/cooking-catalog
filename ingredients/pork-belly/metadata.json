@@ -1,0 +1,14 @@
+{
+  "id": "pork-belly",
+  "name": "Pork belly",
+  "category": "meat",
+  "translations": {
+    "zh-Hant": "豬五花肉",
+    "zh-Hans": "猪五花肉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/pork-belly/images/cute-cel.webp"
+  },
+  "aliases": []
+}

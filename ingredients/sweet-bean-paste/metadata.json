@@ -1,0 +1,14 @@
+{
+  "id": "sweet-bean-paste",
+  "name": "Sweet bean paste",
+  "category": "seasoning",
+  "translations": {
+    "zh-Hant": "甜麵醬",
+    "zh-Hans": "甜面酱"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/sweet-bean-paste/images/cute-cel.webp"
+  },
+  "aliases": []
+}
