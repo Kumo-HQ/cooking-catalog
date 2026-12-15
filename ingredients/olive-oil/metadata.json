@@ -1,0 +1,16 @@
+{
+  "id": "olive-oil",
+  "name": "Olive oil",
+  "category": "fat",
+  "aliases": [
+    "light olive oil"
+  ],
+  "translations": {
+    "zh-Hant": "橄欖油",
+    "zh-Hans": "橄榄油"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/olive-oil/images/cute-cel.webp"
+  }
+}

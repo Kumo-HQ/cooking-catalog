@@ -1,0 +1,17 @@
+{
+  "id": "whole-shrimp",
+  "name": "Whole shrimp",
+  "category": "seafood",
+  "aliases": [
+    "whole prawn",
+    "whole prawn with head and shell"
+  ],
+  "translations": {
+    "zh-Hant": "原隻蝦",
+    "zh-Hans": "整只虾"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/whole-shrimp/images/cute-cel.webp"
+  }
+}

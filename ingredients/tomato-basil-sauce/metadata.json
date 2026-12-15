@@ -1,0 +1,14 @@
+{
+  "id": "tomato-basil-sauce",
+  "name": "Tomato and basil pasta sauce",
+  "category": "sauce",
+  "aliases": [],
+  "translations": {
+    "zh-Hant": "番茄羅勒意粉醬",
+    "zh-Hans": "番茄罗勒意面酱"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/tomato-basil-sauce/images/cute-cel.webp"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "measure",
+  "name": "Measure",
+  "category": "prep",
+  "description": "Measure a specified amount of an ingredient before adding it.",
+  "translations": {
+    "zh-Hant": "量度",
+    "zh-Hans": "计量"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/measure/images/cute-cel.webp"
+  }
+}

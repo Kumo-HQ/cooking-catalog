@@ -1,0 +1,14 @@
+{
+  "id": "peel-shrimp",
+  "name": "Peel shrimp",
+  "category": "prep",
+  "description": "Remove the shell from a shrimp before cooking or serving.",
+  "translations": {
+    "zh-Hant": "剝蝦殼",
+    "zh-Hans": "剥虾壳"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/peel-shrimp/images/cute-cel.webp"
+  }
+}

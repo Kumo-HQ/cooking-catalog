@@ -1,0 +1,14 @@
+{
+  "id": "bake",
+  "name": "Bake",
+  "category": "heat",
+  "description": "Cook food with dry heat in an oven.",
+  "translations": {
+    "zh-Hant": "焗",
+    "zh-Hans": "烘烤"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/bake/images/cute-cel.webp"
+  }
+}

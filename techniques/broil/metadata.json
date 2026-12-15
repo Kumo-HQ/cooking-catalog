@@ -1,0 +1,14 @@
+{
+  "id": "broil",
+  "name": "Broil",
+  "category": "heat",
+  "description": "Brown the surface of food with intense heat from above.",
+  "translations": {
+    "zh-Hant": "上火上色",
+    "zh-Hans": "上火上色"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/broil/images/cute-cel.webp"
+  }
+}

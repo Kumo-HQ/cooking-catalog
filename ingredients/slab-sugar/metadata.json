@@ -1,0 +1,14 @@
+{
+  "id": "slab-sugar",
+  "name": "Chinese brown slab sugar",
+  "category": "sweetener",
+  "aliases": [],
+  "translations": {
+    "zh-Hant": "片糖",
+    "zh-Hans": "片糖"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/slab-sugar/images/cute-cel.webp"
+  }
+}

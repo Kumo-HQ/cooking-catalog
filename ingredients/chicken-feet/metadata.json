@@ -1,0 +1,14 @@
+{
+  "id": "chicken-feet",
+  "name": "Chicken feet",
+  "category": "meat",
+  "aliases": [],
+  "translations": {
+    "zh-Hant": "雞腳",
+    "zh-Hans": "鸡爪"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/chicken-feet/images/cute-cel.webp"
+  }
+}

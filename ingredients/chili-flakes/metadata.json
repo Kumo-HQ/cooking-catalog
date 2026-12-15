@@ -1,0 +1,17 @@
+{
+  "id": "chili-flakes",
+  "name": "Chili flakes",
+  "category": "seasoning",
+  "aliases": [
+    "red pepper flakes",
+    "crushed red pepper"
+  ],
+  "translations": {
+    "zh-Hant": "辣椒碎",
+    "zh-Hans": "辣椒碎"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/chili-flakes/images/cute-cel.webp"
+  }
+}

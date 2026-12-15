@@ -1,0 +1,17 @@
+{
+  "id": "orzo",
+  "name": "Orzo",
+  "category": "grain",
+  "aliases": [
+    "risoni",
+    "米形意粉"
+  ],
+  "translations": {
+    "zh-Hant": "米型意粉",
+    "zh-Hans": "米形意面"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/orzo/images/cute-cel.webp"
+  }
+}

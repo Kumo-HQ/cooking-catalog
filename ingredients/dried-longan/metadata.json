@@ -1,0 +1,18 @@
+{
+  "id": "dried-longan",
+  "name": "Dried longan",
+  "category": "produce",
+  "aliases": [
+    "dried longan flesh",
+    "桂圓",
+    "龍眼肉"
+  ],
+  "translations": {
+    "zh-Hant": "桂圓肉",
+    "zh-Hans": "桂圆肉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/dried-longan/images/cute-cel.webp"
+  }
+}

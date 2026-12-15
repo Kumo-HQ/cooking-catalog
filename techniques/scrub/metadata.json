@@ -1,0 +1,14 @@
+{
+  "id": "scrub",
+  "name": "Scrub",
+  "category": "prep",
+  "description": "Clean food with a brush to remove grit or dirt.",
+  "translations": {
+    "zh-Hant": "刷洗",
+    "zh-Hans": "刷洗"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/scrub/images/cute-cel.webp"
+  }
+}

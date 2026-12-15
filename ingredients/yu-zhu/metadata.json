@@ -1,0 +1,14 @@
+{
+  "id": "yu-zhu",
+  "name": "Dried yu zhu",
+  "category": "herb",
+  "aliases": [],
+  "translations": {
+    "zh-Hant": "玉竹",
+    "zh-Hans": "玉竹"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/yu-zhu/images/cute-cel.webp"
+  }
+}

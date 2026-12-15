@@ -1,0 +1,14 @@
+{
+  "id": "abalone",
+  "name": "Abalone",
+  "category": "seafood",
+  "aliases": [],
+  "translations": {
+    "zh-Hant": "鮑魚",
+    "zh-Hans": "鲍鱼"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/abalone/images/cute-cel.webp"
+  }
+}

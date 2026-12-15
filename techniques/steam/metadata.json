@@ -1,0 +1,14 @@
+{
+  "id": "steam",
+  "name": "Steam",
+  "category": "heat",
+  "description": "Cook food with steam without submerging it in water.",
+  "translations": {
+    "zh-Hant": "蒸",
+    "zh-Hans": "蒸"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/steam/images/cute-cel.webp"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "breadcrumbs",
+  "name": "Breadcrumbs",
+  "category": "grain",
+  "aliases": [
+    "bread crumbs"
+  ],
+  "translations": {
+    "zh-Hant": "麵包糠",
+    "zh-Hans": "面包糠"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/breadcrumbs/images/cute-cel.webp"
+  }
+}

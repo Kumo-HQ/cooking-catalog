@@ -1,0 +1,14 @@
+{
+  "id": "bacon",
+  "name": "Bacon",
+  "category": "meat",
+  "aliases": [],
+  "translations": {
+    "zh-Hant": "煙肉",
+    "zh-Hans": "培根"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/bacon/images/cute-cel.webp"
+  }
+}

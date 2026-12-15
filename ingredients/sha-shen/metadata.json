@@ -1,0 +1,14 @@
+{
+  "id": "sha-shen",
+  "name": "Dried sha shen",
+  "category": "herb",
+  "aliases": [],
+  "translations": {
+    "zh-Hant": "沙參",
+    "zh-Hans": "沙参"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/sha-shen/images/cute-cel.webp"
+  }
+}
