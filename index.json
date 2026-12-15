@@ -1381,7 +1381,17 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/bake/images/cute-cel.webp"
-      }
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=uJwekkbGPns",
+          "title": "Professional Baker Teaches You How To Make CHOCOLATE CHIP COOKIES!",
+          "creator": "Oh Yum with Anna Olson",
+          "language": "en"
+        }
+      ]
     },
     {
       "id": "boil",
@@ -1419,7 +1429,17 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/broil/images/cute-cel.webp"
-      }
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=kBiu1KJq7VM",
+          "title": "How to Make Baked Clams | An Italian Christmas Dish",
+          "creator": "GoodCooking",
+          "language": "en"
+        }
+      ]
     },
     {
       "id": "brown",
@@ -1591,7 +1611,17 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/fill/images/cute-cel.webp"
-      }
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=pYBsFFpACiw",
+          "title": "Spicy Stuffed Clams with Cheesy Breadcrumbs",
+          "creator": "Lidia Bastianich",
+          "language": "en"
+        }
+      ]
     },
     {
       "id": "gentle-heat",
@@ -1667,7 +1697,17 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/measure/images/cute-cel.webp"
-      }
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=qzr82EuiJu0",
+          "title": "How to Measure Wet and Dry Ingredients - Kitchen Conundrums with Thomas Joseph",
+          "creator": "Everyday Food",
+          "language": "en"
+        }
+      ]
     },
     {
       "id": "pan-fry",
@@ -1705,7 +1745,17 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/peel-shrimp/images/cute-cel.webp"
-      }
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=W53FteZh4Ww",
+          "title": "How to Peel & Devein Shrimp Like a Pro",
+          "creator": "Jacques Pépin Foundation",
+          "language": "en"
+        }
+      ]
     },
     {
       "id": "preheat",
@@ -1805,7 +1855,16 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/scrub/images/cute-cel.webp"
-      }
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=0p-k6u5R3_I",
+          "title": "How to Clean Fresh Abalone Properly | Step-by-Step Guide",
+          "creator": "Yan’s Kitchen At Home"
+        }
+      ]
     },
     {
       "id": "season",
@@ -1867,7 +1926,17 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/shuck-clam/images/cute-cel.webp"
-      }
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=s5QMhGE__ks",
+          "title": "How to Shuck Clams & Oysters Like a Pro",
+          "creator": "Jacques Pépin Foundation",
+          "language": "en"
+        }
+      ]
     },
     {
       "id": "simmer",
@@ -1929,7 +1998,17 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/steam/images/cute-cel.webp"
-      }
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=JAo99RBfmT4",
+          "title": "😋 Dad's SILKY Steamed Eggs!",
+          "creator": "Made With Lau",
+          "language": "yue"
+        }
+      ]
     },
     {
       "id": "stir",
