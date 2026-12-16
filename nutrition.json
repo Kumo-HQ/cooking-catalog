@@ -1,4 +1,37 @@
 {
+  "abalone": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 105,
+    "proteinG": 17.1,
+    "fatG": 0.76,
+    "carbohydrateG": 6,
+    "source": "USDA FoodData Central, SR Legacy 174212; mixed-species raw abalone, edible portion. https://fdc.nal.usda.gov/food-details/174212/nutrients"
+  },
+  "astragalus-root": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 258,
+    "proteinG": 14.9,
+    "fatG": 1.6,
+    "carbohydrateG": 68.7,
+    "source": "Taiwan FDA Food Nutrition Information Database, P0201301; dry astragalus slices (黃耆片), corrected energy field. Values describe the dried material, not brewed tea or strained broth. https://data.gov.tw/dataset/8543"
+  },
+  "bacon": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 393,
+    "proteinG": 13.66,
+    "fatG": 37.13,
+    "carbohydrateG": 0,
+    "source": "USDA FoodData Central, SR Legacy 168277; cured pork bacon, unprepared. https://fdc.nal.usda.gov/food-details/168277/nutrients"
+  },
   "basil": {
     "basis": {
       "amount": 100,
@@ -20,6 +53,17 @@
     "fatG": 3.26,
     "carbohydrateG": 63.95,
     "source": "Approximate reference values; ground. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "breadcrumbs": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 395,
+    "proteinG": 13.35,
+    "fatG": 5.3,
+    "carbohydrateG": 71.98,
+    "source": "USDA FoodData Central, SR Legacy 174928; plain dry grated bread crumbs. https://fdc.nal.usda.gov/food-details/174928/nutrients"
   },
   "butter": {
     "basis": {
@@ -54,6 +98,28 @@
     "carbohydrateG": 2.97,
     "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "cheddar": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 403,
+    "proteinG": 22.87,
+    "fatG": 33.31,
+    "carbohydrateG": 3.37,
+    "source": "USDA FoodData Central, SR Legacy 173414; cheddar cheese. https://fdc.nal.usda.gov/food-details/173414/nutrients"
+  },
+  "cherry-tomato": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 30,
+    "proteinG": 1.1,
+    "fatG": 0.1,
+    "carbohydrateG": 7.2,
+    "source": "Japan MEXT Standard Tables, 2023 supplement, 06183; raw red cherry tomatoes, edible portion, total carbohydrate. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=06_06183_7"
+  },
   "chicken": {
     "basis": {
       "amount": 100,
@@ -86,6 +152,50 @@
     "fatG": 9.2,
     "carbohydrateG": 0,
     "source": "Approximate reference values; raw meat and skin. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "chicken-feet": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 215,
+    "proteinG": 19.4,
+    "fatG": 14.6,
+    "carbohydrateG": 0.2,
+    "source": "USDA FoodData Central, SR Legacy 171119; boiled chicken feet, edible portion. Not a value for bone-in purchase weight or strained broth. https://fdc.nal.usda.gov/food-details/171119/nutrients"
+  },
+  "chili-flakes": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 318,
+    "proteinG": 12,
+    "fatG": 17.3,
+    "carbohydrateG": 56.6,
+    "source": "USDA FoodData Central, SR Legacy 170932; red or cayenne pepper spice, used as a proxy for plain dried red chili flakes. Pepper varieties and blends vary. https://fdc.nal.usda.gov/food-details/170932/nutrients"
+  },
+  "chili-oil": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 676,
+    "proteinG": 3.3,
+    "fatG": 70,
+    "carbohydrateG": 5,
+    "source": "Lee Kum Kee UK Chiu Chow Chilli Oil, 170 g jar. Product-label example only; other chili oils vary. https://shopuk.lkk.com/products/lee-kum-kee-chiu-chow-chilli-oil"
+  },
+  "clam": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 86,
+    "proteinG": 14.67,
+    "fatG": 0.96,
+    "carbohydrateG": 3.57,
+    "source": "USDA FoodData Central, SR Legacy 174214; raw mixed-species clam, edible meat only, not shell-on weight. https://fdc.nal.usda.gov/food-details/174214/nutrients"
   },
   "coriander-powder": {
     "basis": {
@@ -129,6 +239,17 @@
     "proteinG": 4.8,
     "carbohydrateG": 24.1,
     "source": "Lee Kum Kee Premium Dark Soy Sauce, manufacturer product specification. Sodium 6,070 mg and fat <0.5 g per 100 g; values vary by product. https://www.webstaurantstore.com/documents/nutrition/137lkk050056_ps_1300750500_premium_dark_soy_sauce_175l.pdf"
+  },
+  "dried-longan": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 310,
+    "proteinG": 5.1,
+    "fatG": 0.4,
+    "carbohydrateG": 72.9,
+    "source": "Japan MEXT Standard Tables, 2023 supplement, 07147; dried longan fruit, edible portion only. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07147_7"
   },
   "dried-mushroom": {
     "basis": {
@@ -295,6 +416,17 @@
     "carbohydrateG": 0,
     "source": "Approximate reference values; generic vegetable oil. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "olive-oil": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 884,
+    "proteinG": 0,
+    "fatG": 100,
+    "carbohydrateG": 0,
+    "source": "USDA FoodData Central, SR Legacy 171413; olive oil for salad or cooking. https://fdc.nal.usda.gov/food-details/171413/nutrients"
+  },
   "onion": {
     "basis": {
       "amount": 100,
@@ -305,6 +437,17 @@
     "fatG": 0.1,
     "carbohydrateG": 9.34,
     "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "orzo": {
+    "basis": {
+      "amount": 85,
+      "unit": "g"
+    },
+    "energyKcal": 300,
+    "proteinG": 11,
+    "fatG": 1.5,
+    "carbohydrateG": 63,
+    "source": "Barilla Canada Classic Orzo; dry semolina pasta. Product-label example, before cooking. https://www.barilla.com/en-ca/products/pasta/classic-blue-box/orzo"
   },
   "parmesan": {
     "basis": {
@@ -383,6 +526,17 @@
     "carbohydrateG": 80.18,
     "source": "Approximate reference values; dry. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "rice-wine": {
+    "basis": {
+      "amount": 15,
+      "unit": "ml"
+    },
+    "energyKcal": 15,
+    "proteinG": 0,
+    "fatG": 0,
+    "carbohydrateG": 0,
+    "source": "CMC Foods Cooking Michiu, distilled clear rice cooking wine. Manufacturer label example, as sold; products and salt levels vary. https://cmcfoods.us/wp-content/uploads/2022/08/22-Michiu-224x300.png"
+  },
   "rock-sugar": {
     "basis": {
       "amount": 100,
@@ -437,6 +591,17 @@
     "fatG": 0,
     "carbohydrateG": 3,
     "source": "Approximate reference values; generic rice wine estimate. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "slab-sugar": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 396,
+    "proteinG": 0,
+    "fatG": 0,
+    "carbohydrateG": 97.3,
+    "source": "Huili Brown Slab Sugar, manufacturer-supplied product specification. Product example, not rock sugar. https://www.21food.com/products/brown-slab-sugar-781504.html"
   },
   "soba": {
     "basis": {
@@ -504,6 +669,17 @@
     "carbohydrateG": 3.89,
     "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "tomato-basil-sauce": {
+    "basis": {
+      "amount": 125,
+      "unit": "ml"
+    },
+    "energyKcal": 40,
+    "proteinG": 2,
+    "fatG": 0,
+    "carbohydrateG": 8,
+    "source": "Classico Canada Tomato & Basil Pasta Sauce, SKU 00057000012441. Product-label example; other sauces vary. https://www.kraftheinz.com/en-CA/classico/products/00057000012441-tomato-basil-pasta-sauce"
+  },
   "turmeric": {
     "basis": {
       "amount": 100,
@@ -559,6 +735,17 @@
     "carbohydrateG": 74.67,
     "source": "Approximate reference values; dry wheat pasta proxy. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "white-wine": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 82,
+    "proteinG": 0.07,
+    "fatG": 0,
+    "carbohydrateG": 2.6,
+    "source": "USDA FoodData Central, SR Legacy 174837; white table wine as sold, before cooking. https://fdc.nal.usda.gov/food-details/174837/nutrients"
+  },
   "whole-chicken": {
     "basis": {
       "amount": 100,
@@ -570,6 +757,17 @@
     "carbohydrateG": 0,
     "source": "Approximate reference values; raw meat and skin. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "whole-shrimp": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 85,
+    "proteinG": 20.1,
+    "fatG": 0.51,
+    "carbohydrateG": 0,
+    "source": "USDA FoodData Central, SR Legacy 175179; raw shrimp meat. Do not apply to head-on, shell-on purchase weight or broth extracted from shells. https://fdc.nal.usda.gov/food-details/175179/nutrients"
+  },
   "wood-ear": {
     "basis": {
       "amount": 100,
@@ -580,6 +778,16 @@
     "fatG": 0.7,
     "carbohydrateG": 77,
     "source": "Japan MEXT Standard Tables, dried tree ear/cloud ear fungus (08004), before rehydration. Carbohydrate is the table's total, not available carbohydrate. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08004_7&MODE=0"
+  },
+  "yellow-rice-wine": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 126,
+    "proteinG": 1.7,
+    "carbohydrateG": 5.1,
+    "source": "Japan MEXT Standard Tables, food 16013; Shaoxing wine as sold, not salted cooking wine. Fat is listed as trace and is omitted here. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16013_8&MODE=0"
   },
   "zhejiang-red-vinegar": {
     "basis": {

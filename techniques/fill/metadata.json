@@ -1,0 +1,24 @@
+{
+  "id": "fill",
+  "name": "Fill",
+  "category": "prep",
+  "description": "Place a filling inside a shell, cavity, or wrapper.",
+  "translations": {
+    "zh-Hant": "填餡",
+    "zh-Hans": "填馅"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/fill/images/cute-cel.webp"
+  },
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=pYBsFFpACiw",
+      "title": "Spicy Stuffed Clams with Cheesy Breadcrumbs",
+      "creator": "Lidia Bastianich",
+      "language": "en"
+    }
+  ]
+}

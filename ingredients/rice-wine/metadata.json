@@ -1,0 +1,14 @@
+{
+  "id": "rice-wine",
+  "name": "Rice wine",
+  "category": "liquid",
+  "aliases": [],
+  "translations": {
+    "zh-Hant": "米酒",
+    "zh-Hans": "米酒"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/rice-wine/images/cute-cel.webp"
+  }
+}

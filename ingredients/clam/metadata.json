@@ -1,0 +1,17 @@
+{
+  "id": "clam",
+  "name": "Clams",
+  "category": "seafood",
+  "aliases": [
+    "clams",
+    "游水蜆"
+  ],
+  "translations": {
+    "zh-Hant": "蜆",
+    "zh-Hans": "蛤蜊"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/clam/images/cute-cel.webp"
+  }
+}

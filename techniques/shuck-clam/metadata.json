@@ -1,0 +1,24 @@
+{
+  "id": "shuck-clam",
+  "name": "Shuck a clam",
+  "category": "prep",
+  "description": "Open a clam shell to expose the meat.",
+  "translations": {
+    "zh-Hant": "開蜆殼",
+    "zh-Hans": "开蛤蜊壳"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/shuck-clam/images/cute-cel.webp"
+  },
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=s5QMhGE__ks",
+      "title": "How to Shuck Clams & Oysters Like a Pro",
+      "creator": "Jacques Pépin Foundation",
+      "language": "en"
+    }
+  ]
+}

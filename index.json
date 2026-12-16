@@ -2,6 +2,48 @@
   "version": "1.0",
   "ingredients": [
     {
+      "id": "abalone",
+      "name": "Abalone",
+      "category": "seafood",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "鮑魚",
+        "zh-Hans": "鲍鱼"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/abalone/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "astragalus-root",
+      "name": "Dried astragalus root",
+      "category": "herb",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "黃芪",
+        "zh-Hans": "黄芪"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/astragalus-root/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "bacon",
+      "name": "Bacon",
+      "category": "meat",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "煙肉",
+        "zh-Hans": "培根"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/bacon/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "basil",
       "name": "Basil",
       "category": "herb",
@@ -32,6 +74,22 @@
       "translations": {
         "zh-Hant": "黑胡椒",
         "zh-Hans": "黑胡椒"
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "category": "grain",
+      "aliases": [
+        "bread crumbs"
+      ],
+      "translations": {
+        "zh-Hant": "麵包糠",
+        "zh-Hans": "面包糠"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/breadcrumbs/images/cute-cel.webp"
       }
     },
     {
@@ -81,6 +139,38 @@
       }
     },
     {
+      "id": "cheddar",
+      "name": "Cheddar",
+      "category": "dairy",
+      "aliases": [
+        "cheddar cheese"
+      ],
+      "translations": {
+        "zh-Hant": "車打芝士",
+        "zh-Hans": "切达奶酪"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/cheddar/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "cherry-tomato",
+      "name": "Cherry tomatoes",
+      "category": "produce",
+      "aliases": [
+        "cherry tomatoes"
+      ],
+      "translations": {
+        "zh-Hant": "車厘茄",
+        "zh-Hans": "圣女果"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/cherry-tomato/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "chicken",
       "name": "Chicken",
       "category": "meat",
@@ -126,6 +216,20 @@
       }
     },
     {
+      "id": "chicken-feet",
+      "name": "Chicken feet",
+      "category": "meat",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "雞腳",
+        "zh-Hans": "鸡爪"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/chicken-feet/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "chicken-stock-powder",
       "name": "Chicken stock powder",
       "category": "seasoning",
@@ -138,6 +242,54 @@
         "cute-cel": "ingredients/chicken-stock-powder/images/cute-cel.webp"
       },
       "aliases": []
+    },
+    {
+      "id": "chili-flakes",
+      "name": "Chili flakes",
+      "category": "seasoning",
+      "aliases": [
+        "red pepper flakes",
+        "crushed red pepper"
+      ],
+      "translations": {
+        "zh-Hant": "辣椒碎",
+        "zh-Hans": "辣椒碎"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/chili-flakes/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "chili-oil",
+      "name": "Chili oil",
+      "category": "seasoning",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "辣椒油",
+        "zh-Hans": "辣椒油"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/chili-oil/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "clam",
+      "name": "Clams",
+      "category": "seafood",
+      "aliases": [
+        "clams",
+        "游水蜆"
+      ],
+      "translations": {
+        "zh-Hant": "蜆",
+        "zh-Hans": "蛤蜊"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/clam/images/cute-cel.webp"
+      }
     },
     {
       "id": "cordyceps-flower",
@@ -217,6 +369,20 @@
       }
     },
     {
+      "id": "dong-quai",
+      "name": "Dried dong quai",
+      "category": "herb",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "當歸",
+        "zh-Hans": "当归"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/dong-quai/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "doubanjiang",
       "name": "Doubanjiang",
       "category": "seasoning",
@@ -229,6 +395,24 @@
         "cute-cel": "ingredients/doubanjiang/images/cute-cel.webp"
       },
       "aliases": []
+    },
+    {
+      "id": "dried-longan",
+      "name": "Dried longan",
+      "category": "produce",
+      "aliases": [
+        "dried longan flesh",
+        "桂圓",
+        "龍眼肉"
+      ],
+      "translations": {
+        "zh-Hant": "桂圓肉",
+        "zh-Hans": "桂圆肉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/dried-longan/images/cute-cel.webp"
+      }
     },
     {
       "id": "dried-mushroom",
@@ -555,6 +739,22 @@
       }
     },
     {
+      "id": "olive-oil",
+      "name": "Olive oil",
+      "category": "fat",
+      "aliases": [
+        "light olive oil"
+      ],
+      "translations": {
+        "zh-Hant": "橄欖油",
+        "zh-Hans": "橄榄油"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/olive-oil/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "onion",
       "name": "Onion",
       "category": "produce",
@@ -567,6 +767,23 @@
       "translations": {
         "zh-Hant": "洋蔥",
         "zh-Hans": "洋葱"
+      }
+    },
+    {
+      "id": "orzo",
+      "name": "Orzo",
+      "category": "grain",
+      "aliases": [
+        "risoni",
+        "米形意粉"
+      ],
+      "translations": {
+        "zh-Hant": "米型意粉",
+        "zh-Hans": "米形意面"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/orzo/images/cute-cel.webp"
       }
     },
     {
@@ -689,6 +906,20 @@
       }
     },
     {
+      "id": "rice-wine",
+      "name": "Rice wine",
+      "category": "liquid",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "米酒",
+        "zh-Hans": "米酒"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/rice-wine/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "rock-sugar",
       "name": "Rock sugar",
       "category": "sweetener",
@@ -751,6 +982,20 @@
       }
     },
     {
+      "id": "sha-shen",
+      "name": "Dried sha shen",
+      "category": "herb",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "沙參",
+        "zh-Hans": "沙参"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/sha-shen/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "shaoxing-wine",
       "name": "Shaoxing wine",
       "category": "liquid",
@@ -762,6 +1007,20 @@
       "translations": {
         "zh-Hant": "紹興酒",
         "zh-Hans": "绍兴酒"
+      }
+    },
+    {
+      "id": "slab-sugar",
+      "name": "Chinese brown slab sugar",
+      "category": "sweetener",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "片糖",
+        "zh-Hans": "片糖"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/slab-sugar/images/cute-cel.webp"
       }
     },
     {
@@ -902,6 +1161,20 @@
       }
     },
     {
+      "id": "tomato-basil-sauce",
+      "name": "Tomato and basil pasta sauce",
+      "category": "sauce",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "番茄羅勒意粉醬",
+        "zh-Hans": "番茄罗勒意面酱"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/tomato-basil-sauce/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "turmeric",
       "name": "Turmeric",
       "category": "seasoning",
@@ -981,6 +1254,22 @@
       }
     },
     {
+      "id": "white-wine",
+      "name": "White wine",
+      "category": "liquid",
+      "aliases": [
+        "white grape wine"
+      ],
+      "translations": {
+        "zh-Hant": "白酒（白葡萄酒）",
+        "zh-Hans": "白葡萄酒"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/white-wine/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "whole-chicken",
       "name": "Whole chicken",
       "category": "meat",
@@ -992,6 +1281,23 @@
       "translations": {
         "zh-Hant": "全雞",
         "zh-Hans": "整鸡"
+      }
+    },
+    {
+      "id": "whole-shrimp",
+      "name": "Whole shrimp",
+      "category": "seafood",
+      "aliases": [
+        "whole prawn",
+        "whole prawn with head and shell"
+      ],
+      "translations": {
+        "zh-Hant": "原隻蝦",
+        "zh-Hans": "整只虾"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/whole-shrimp/images/cute-cel.webp"
       }
     },
     {
@@ -1010,6 +1316,36 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "ingredients/wood-ear/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "yellow-rice-wine",
+      "name": "Yellow rice wine",
+      "category": "liquid",
+      "aliases": [
+        "huangjiu"
+      ],
+      "translations": {
+        "zh-Hant": "黃酒",
+        "zh-Hans": "黄酒"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/yellow-rice-wine/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "yu-zhu",
+      "name": "Dried yu zhu",
+      "category": "herb",
+      "aliases": [],
+      "translations": {
+        "zh-Hant": "玉竹",
+        "zh-Hans": "玉竹"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/yu-zhu/images/cute-cel.webp"
       }
     },
     {
@@ -1034,6 +1370,30 @@
   ],
   "techniques": [
     {
+      "id": "bake",
+      "name": "Bake",
+      "category": "heat",
+      "description": "Cook food with dry heat in an oven.",
+      "translations": {
+        "zh-Hant": "焗",
+        "zh-Hans": "烘烤"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/bake/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=uJwekkbGPns",
+          "title": "Professional Baker Teaches You How To Make CHOCOLATE CHIP COOKIES!",
+          "creator": "Oh Yum with Anna Olson",
+          "language": "en"
+        }
+      ]
+    },
+    {
       "id": "boil",
       "name": "Boil",
       "category": "heat",
@@ -1053,6 +1413,30 @@
           "url": "https://www.youtube.com/watch?v=l0_uHaVLFYo",
           "title": "The Technique of Simmering Explained: How It Works",
           "creator": "Khalil Omar",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "broil",
+      "name": "Broil",
+      "category": "heat",
+      "description": "Brown the surface of food with intense heat from above.",
+      "translations": {
+        "zh-Hant": "上火上色",
+        "zh-Hans": "上火上色"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/broil/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=kBiu1KJq7VM",
+          "title": "How to Make Baked Clams | An Italian Christmas Dish",
+          "creator": "GoodCooking",
           "language": "en"
         }
       ]
@@ -1216,6 +1600,30 @@
       ]
     },
     {
+      "id": "fill",
+      "name": "Fill",
+      "category": "prep",
+      "description": "Place a filling inside a shell, cavity, or wrapper.",
+      "translations": {
+        "zh-Hant": "填餡",
+        "zh-Hans": "填馅"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/fill/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=pYBsFFpACiw",
+          "title": "Spicy Stuffed Clams with Cheesy Breadcrumbs",
+          "creator": "Lidia Bastianich",
+          "language": "en"
+        }
+      ]
+    },
+    {
       "id": "gentle-heat",
       "name": "Gentle heating",
       "category": "heat",
@@ -1278,6 +1686,30 @@
       }
     },
     {
+      "id": "measure",
+      "name": "Measure",
+      "category": "prep",
+      "description": "Measure a specified amount of an ingredient before adding it.",
+      "translations": {
+        "zh-Hant": "量度",
+        "zh-Hans": "计量"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/measure/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=qzr82EuiJu0",
+          "title": "How to Measure Wet and Dry Ingredients - Kitchen Conundrums with Thomas Joseph",
+          "creator": "Everyday Food",
+          "language": "en"
+        }
+      ]
+    },
+    {
       "id": "pan-fry",
       "name": "Pan-fry",
       "category": "heat",
@@ -1297,6 +1729,30 @@
           "url": "https://www.youtube.com/watch?v=2ixfVzAqQZU",
           "title": "How We Fry In a Pan at Cooking College",
           "creator": "ChefToddMohr",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "peel-shrimp",
+      "name": "Peel shrimp",
+      "category": "prep",
+      "description": "Remove the shell from a shrimp before cooking or serving.",
+      "translations": {
+        "zh-Hant": "剝蝦殼",
+        "zh-Hans": "剥虾壳"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/peel-shrimp/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=W53FteZh4Ww",
+          "title": "How to Peel & Devein Shrimp Like a Pro",
+          "creator": "Jacques Pépin Foundation",
           "language": "en"
         }
       ]
@@ -1388,6 +1844,29 @@
       ]
     },
     {
+      "id": "scrub",
+      "name": "Scrub",
+      "category": "prep",
+      "description": "Clean food with a brush to remove grit or dirt.",
+      "translations": {
+        "zh-Hant": "刷洗",
+        "zh-Hans": "刷洗"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/scrub/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=0p-k6u5R3_I",
+          "title": "How to Clean Fresh Abalone Properly | Step-by-Step Guide",
+          "creator": "Yan’s Kitchen At Home"
+        }
+      ]
+    },
+    {
       "id": "season",
       "name": "Season",
       "category": "finish",
@@ -1431,6 +1910,30 @@
           "url": "https://www.youtube.com/watch?v=sE70J79wqCU",
           "title": "Easy Breakfast Recipe - How to Make French Toast",
           "creator": "Better Homes and Gardens",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "shuck-clam",
+      "name": "Shuck a clam",
+      "category": "prep",
+      "description": "Open a clam shell to expose the meat.",
+      "translations": {
+        "zh-Hant": "開蜆殼",
+        "zh-Hans": "开蛤蜊壳"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/shuck-clam/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=s5QMhGE__ks",
+          "title": "How to Shuck Clams & Oysters Like a Pro",
+          "creator": "Jacques Pépin Foundation",
           "language": "en"
         }
       ]
@@ -1480,6 +1983,30 @@
           "title": "HOW TO MAKE FRENCH TOAST!",
           "creator": "CookWithApril",
           "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "category": "heat",
+      "description": "Cook food with steam without submerging it in water.",
+      "translations": {
+        "zh-Hant": "蒸",
+        "zh-Hans": "蒸"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/steam/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=JAo99RBfmT4",
+          "title": "😋 Dad's SILKY Steamed Eggs!",
+          "creator": "Made With Lau",
+          "language": "yue"
         }
       ]
     },

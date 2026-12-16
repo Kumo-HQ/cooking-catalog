@@ -1,0 +1,16 @@
+{
+  "id": "yellow-rice-wine",
+  "name": "Yellow rice wine",
+  "category": "liquid",
+  "aliases": [
+    "huangjiu"
+  ],
+  "translations": {
+    "zh-Hant": "黃酒",
+    "zh-Hans": "黄酒"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/yellow-rice-wine/images/cute-cel.webp"
+  }
+}

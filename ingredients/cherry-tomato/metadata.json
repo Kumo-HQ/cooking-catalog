@@ -1,0 +1,16 @@
+{
+  "id": "cherry-tomato",
+  "name": "Cherry tomatoes",
+  "category": "produce",
+  "aliases": [
+    "cherry tomatoes"
+  ],
+  "translations": {
+    "zh-Hant": "車厘茄",
+    "zh-Hans": "圣女果"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/cherry-tomato/images/cute-cel.webp"
+  }
+}

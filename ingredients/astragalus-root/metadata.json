@@ -1,0 +1,14 @@
+{
+  "id": "astragalus-root",
+  "name": "Dried astragalus root",
+  "category": "herb",
+  "aliases": [],
+  "translations": {
+    "zh-Hant": "黃芪",
+    "zh-Hans": "黄芪"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/astragalus-root/images/cute-cel.webp"
+  }
+}
