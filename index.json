@@ -77,6 +77,25 @@
       }
     },
     {
+      "id": "bonito-stock-powder",
+      "name": "Bonito dashi powder",
+      "category": "seasoning",
+      "aliases": [
+        "bonito dashi granules",
+        "instant bonito dashi",
+        "bonito dashi powder"
+      ],
+      "translations": {
+        "zh-Hant": "鰹魚粉",
+        "zh-Hans": "鲣鱼粉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/bonito-stock-powder/images/cute-cel.webp"
+      },
+      "description": "Instant granules for making bonito-flavored dashi; check the product label for dilution and seasoning."
+    },
+    {
       "id": "breadcrumbs",
       "name": "Breadcrumbs",
       "category": "grain",
@@ -512,6 +531,24 @@
       }
     },
     {
+      "id": "furikake",
+      "name": "Furikake",
+      "category": "seasoning",
+      "aliases": [
+        "Japanese rice seasoning",
+        "rice topping"
+      ],
+      "translations": {
+        "zh-Hant": "香鬆",
+        "zh-Hans": "香松"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/furikake/images/cute-cel.webp"
+      },
+      "description": "A Japanese dry seasoning sprinkled over rice. Blends vary and may contain nori, sesame, or fish."
+    },
+    {
       "id": "garlic",
       "name": "Garlic",
       "category": "produce",
@@ -709,6 +746,24 @@
         "cute-cel": "ingredients/mentsuyu/images/cute-cel.webp"
       },
       "aliases": []
+    },
+    {
+      "id": "mirin",
+      "name": "Hon-mirin",
+      "category": "seasoning",
+      "aliases": [
+        "real mirin",
+        "Japanese sweet rice wine"
+      ],
+      "translations": {
+        "zh-Hant": "味醂",
+        "zh-Hans": "味醂"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/mirin/images/cute-cel.webp"
+      },
+      "description": "Hon-mirin is a sweet Japanese rice wine used to add sweetness and gloss to sauces and glazes."
     },
     {
       "id": "miso",
@@ -950,6 +1005,42 @@
       }
     },
     {
+      "id": "sake",
+      "name": "Sake",
+      "category": "seasoning",
+      "aliases": [
+        "Japanese sake",
+        "seishu"
+      ],
+      "translations": {
+        "zh-Hant": "清酒",
+        "zh-Hans": "清酒"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/sake/images/cute-cel.webp"
+      },
+      "description": "Japanese fermented rice wine. In cooking it can be used to season fish or to build a sauce."
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "category": "seafood",
+      "aliases": [
+        "Atlantic salmon",
+        "salmon fillet"
+      ],
+      "translations": {
+        "zh-Hant": "三文魚",
+        "zh-Hans": "三文鱼"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/salmon/images/cute-cel.webp"
+      },
+      "description": "Salmon fillet, used fresh or thawed for steaming, baking, or pan-searing."
+    },
+    {
       "id": "salt",
       "name": "Salt",
       "category": "seasoning",
@@ -1146,6 +1237,24 @@
       }
     },
     {
+      "id": "tobiko",
+      "name": "Flying fish roe (tobiko)",
+      "category": "seafood",
+      "aliases": [
+        "flying fish roe",
+        "seasoned flying fish roe"
+      ],
+      "translations": {
+        "zh-Hant": "飛魚籽",
+        "zh-Hans": "飞鱼籽"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/tobiko/images/cute-cel.webp"
+      },
+      "description": "Small flying fish roe with a firm, popping texture, often used as a topping for sushi and rice bowls."
+    },
+    {
       "id": "tomato",
       "name": "Tomatoes",
       "category": "produce",
@@ -1252,6 +1361,24 @@
         "zh-Hant": "小麥麵條",
         "zh-Hans": "小麦面条"
       }
+    },
+    {
+      "id": "white-pepper",
+      "name": "Ground white pepper",
+      "category": "spice",
+      "aliases": [
+        "ground white pepper",
+        "white pepper powder"
+      ],
+      "translations": {
+        "zh-Hant": "白胡椒粉",
+        "zh-Hans": "白胡椒粉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/white-pepper/images/cute-cel.webp"
+      },
+      "description": "Ground white pepper has a pale color and is used as a seasoning."
     },
     {
       "id": "white-wine",
@@ -1490,6 +1617,29 @@
       ]
     },
     {
+      "id": "cool-slightly",
+      "name": "Portion and cool slightly",
+      "category": "prep",
+      "description": "Portion cooked rice into serving bowls and let it cool briefly before assembling toppings. This is not a storage method.",
+      "translations": {
+        "zh-Hant": "盛飯稍放涼",
+        "zh-Hans": "盛饭稍放凉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/cool-slightly/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=qZ0KsePKCwU",
+          "title": "Tobiko Salmon Flakes Donburi",
+          "creator": "Lazy Cook’s Recipes"
+        }
+      ]
+    },
+    {
       "id": "cover",
       "name": "Cover",
       "category": "heat",
@@ -1600,6 +1750,29 @@
       ]
     },
     {
+      "id": "drizzle",
+      "name": "Drizzle sauce",
+      "category": "finish",
+      "description": "Pour a small, thin stream of sauce over the food.",
+      "translations": {
+        "zh-Hant": "淋汁",
+        "zh-Hans": "淋汁"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/drizzle/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=qZ0KsePKCwU",
+          "title": "Tobiko Salmon Flakes Donburi",
+          "creator": "Lazy Cook’s Recipes"
+        }
+      ]
+    },
+    {
       "id": "fill",
       "name": "Fill",
       "category": "prep",
@@ -1620,6 +1793,29 @@
           "title": "Spicy Stuffed Clams with Cheesy Breadcrumbs",
           "creator": "Lidia Bastianich",
           "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "flake",
+      "name": "Flake cooked fish",
+      "category": "prep",
+      "description": "Separate cooked fish into flakes using a fork, after draining any excess cooking liquid.",
+      "translations": {
+        "zh-Hant": "拆成魚碎",
+        "zh-Hans": "拆成鱼碎"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/flake/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=qZ0KsePKCwU",
+          "title": "Tobiko Salmon Flakes Donburi",
+          "creator": "Lazy Cook’s Recipes"
         }
       ]
     },

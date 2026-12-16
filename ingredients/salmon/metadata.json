@@ -1,0 +1,18 @@
+{
+  "id": "salmon",
+  "name": "Salmon",
+  "category": "seafood",
+  "aliases": [
+    "Atlantic salmon",
+    "salmon fillet"
+  ],
+  "translations": {
+    "zh-Hant": "三文魚",
+    "zh-Hans": "三文鱼"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/salmon/images/cute-cel.webp"
+  },
+  "description": "Salmon fillet, used fresh or thawed for steaming, baking, or pan-searing."
+}

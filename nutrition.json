@@ -54,6 +54,16 @@
     "carbohydrateG": 63.95,
     "source": "Approximate reference values; ground. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "bonito-stock-powder": {
+    "basis": {
+      "amount": 1,
+      "unit": "g"
+    },
+    "energyKcal": 2.4,
+    "proteinG": 0.27,
+    "carbohydrateG": 0.3,
+    "source": "Manufacturer label example, Ajinomoto Japan Hon-Dashi as sold (dry granules); values are per 1 g, not prepared broth. Fat is reported as 0–0.01 g. https://www.ajinomoto.co.jp/products/detail/?ProductName=hondashi"
+  },
   "breadcrumbs": {
     "basis": {
       "amount": 100,
@@ -317,6 +327,17 @@
     "carbohydrateG": 13.62,
     "source": "Approximate reference values; frozen unprepared. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "furikake": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 444,
+    "proteinG": 22.3,
+    "fatG": 21,
+    "carbohydrateG": 41.4,
+    "source": "Manufacturer label example, Marumiya Noritama, export catalog (page 28). Furikake formulations vary. https://marumiya-foods.com/images/home/marumiya_catalog_202310.pdf#page=28"
+  },
   "garlic": {
     "basis": {
       "amount": 100,
@@ -404,6 +425,16 @@
     "fatG": 0.3,
     "carbohydrateG": 9.32,
     "source": "Approximate reference values; raw without peel. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "mirin": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 241,
+    "proteinG": 0.3,
+    "carbohydrateG": 43.2,
+    "source": "MEXT Japan 16025: hon-mirin (true mirin). Fat reported as trace, not zero; not mirin-style seasoning. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16025_6"
   },
   "oil": {
     "basis": {
@@ -559,6 +590,27 @@
     "carbohydrateG": 20.7,
     "source": "Approximate reference values; fresh. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "sake": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 107,
+    "proteinG": 0.4,
+    "carbohydrateG": 4.9,
+    "source": "MEXT Japan 16001: regular sake. Fat reported as trace, not zero. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16001_7"
+  },
+  "salmon": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 208,
+    "proteinG": 20.42,
+    "fatG": 13.42,
+    "carbohydrateG": 0,
+    "source": "USDA SR Legacy FDC 175167: Atlantic salmon, farmed, raw, edible portion. https://fdc.nal.usda.gov/food-details/175167/nutrients"
+  },
   "salt": {
     "basis": {
       "amount": 100,
@@ -658,6 +710,17 @@
     "carbohydrateG": 24.45,
     "source": "Approximate reference values; fresh. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "tobiko": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 100,
+    "proteinG": 9,
+    "fatG": 0,
+    "carbohydrateG": 14,
+    "source": "Manufacturer label example, Yutaka Tobiko Orange seasoned flying fish roe; other products vary. https://shop.yutaka.london/products/yutaka-tobiko-orange-seasoned-flying-fish-roe-500g-1"
+  },
   "tomato": {
     "basis": {
       "amount": 100,
@@ -734,6 +797,17 @@
     "fatG": 1.51,
     "carbohydrateG": 74.67,
     "source": "Approximate reference values; dry wheat pasta proxy. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "white-pepper": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 296,
+    "proteinG": 10.4,
+    "fatG": 2.12,
+    "carbohydrateG": 68.61,
+    "source": "USDA SR Legacy FDC 170933: spices, pepper, white, ground. https://fdc.nal.usda.gov/food-details/170933/nutrients"
   },
   "white-wine": {
     "basis": {

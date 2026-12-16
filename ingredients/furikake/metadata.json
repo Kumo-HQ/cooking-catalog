@@ -1,0 +1,18 @@
+{
+  "id": "furikake",
+  "name": "Furikake",
+  "category": "seasoning",
+  "aliases": [
+    "Japanese rice seasoning",
+    "rice topping"
+  ],
+  "translations": {
+    "zh-Hant": "香鬆",
+    "zh-Hans": "香松"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/furikake/images/cute-cel.webp"
+  },
+  "description": "A Japanese dry seasoning sprinkled over rice. Blends vary and may contain nori, sesame, or fish."
+}
