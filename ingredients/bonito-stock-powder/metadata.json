@@ -1,0 +1,19 @@
+{
+  "id": "bonito-stock-powder",
+  "name": "Bonito dashi powder",
+  "category": "seasoning",
+  "aliases": [
+    "bonito dashi granules",
+    "instant bonito dashi",
+    "bonito dashi powder"
+  ],
+  "translations": {
+    "zh-Hant": "鰹魚粉",
+    "zh-Hans": "鲣鱼粉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/bonito-stock-powder/images/cute-cel.webp"
+  },
+  "description": "Instant granules for making bonito-flavored dashi; check the product label for dilution and seasoning."
+}

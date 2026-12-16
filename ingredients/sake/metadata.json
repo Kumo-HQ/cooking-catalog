@@ -1,0 +1,18 @@
+{
+  "id": "sake",
+  "name": "Sake",
+  "category": "seasoning",
+  "aliases": [
+    "Japanese sake",
+    "seishu"
+  ],
+  "translations": {
+    "zh-Hant": "清酒",
+    "zh-Hans": "清酒"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/sake/images/cute-cel.webp"
+  },
+  "description": "Japanese fermented rice wine. In cooking it can be used to season fish or to build a sauce."
+}

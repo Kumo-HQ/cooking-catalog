@@ -1,0 +1,18 @@
+{
+  "id": "white-pepper",
+  "name": "Ground white pepper",
+  "category": "spice",
+  "aliases": [
+    "ground white pepper",
+    "white pepper powder"
+  ],
+  "translations": {
+    "zh-Hant": "白胡椒粉",
+    "zh-Hans": "白胡椒粉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/white-pepper/images/cute-cel.webp"
+  },
+  "description": "Ground white pepper has a pale color and is used as a seasoning."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mirin",
+  "name": "Hon-mirin",
+  "category": "seasoning",
+  "aliases": [
+    "real mirin",
+    "Japanese sweet rice wine"
+  ],
+  "translations": {
+    "zh-Hant": "味醂",
+    "zh-Hans": "味醂"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/mirin/images/cute-cel.webp"
+  },
+  "description": "Hon-mirin is a sweet Japanese rice wine used to add sweetness and gloss to sauces and glazes."
+}

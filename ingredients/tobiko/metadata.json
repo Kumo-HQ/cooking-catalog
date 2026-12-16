@@ -1,0 +1,18 @@
+{
+  "id": "tobiko",
+  "name": "Flying fish roe (tobiko)",
+  "category": "seafood",
+  "aliases": [
+    "flying fish roe",
+    "seasoned flying fish roe"
+  ],
+  "translations": {
+    "zh-Hant": "飛魚籽",
+    "zh-Hans": "飞鱼籽"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/tobiko/images/cute-cel.webp"
+  },
+  "description": "Small flying fish roe with a firm, popping texture, often used as a topping for sushi and rice bowls."
+}
