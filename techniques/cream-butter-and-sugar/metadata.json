@@ -1,0 +1,23 @@
+{
+  "id": "cream-butter-and-sugar",
+  "name": "Cream butter and sugar",
+  "category": "prep",
+  "description": "Beat softened butter and sugar together until evenly blended and aerated.",
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=uJwekkbGPns",
+      "title": "Professional Baker Teaches You How To Make CHOCOLATE CHIP COOKIES!",
+      "creator": "Oh Yum with Anna Olson",
+      "language": "en"
+    }
+  ],
+  "translations": {
+    "zh-Hant": "打發牛油及糖"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/cream-butter-and-sugar/images/cute-cel.webp"
+  }
+}

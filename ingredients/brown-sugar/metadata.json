@@ -1,0 +1,15 @@
+{
+  "id": "brown-sugar",
+  "name": "Brown sugar",
+  "category": "sweetener",
+  "aliases": [
+    "packed brown sugar"
+  ],
+  "translations": {
+    "zh-Hant": "黃糖"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/brown-sugar/images/cute-cel.webp"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "line-baking-sheet",
+  "name": "Line a baking sheet",
+  "category": "prep",
+  "description": "Lay baking parchment flat on a baking sheet before placing food on it.",
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=yNtBl979qFc",
+      "title": "Professional Baker Teaches You How To Make SHORTBREAD!",
+      "creator": "Oh Yum with Anna Olson",
+      "language": "en"
+    }
+  ],
+  "translations": {
+    "zh-Hant": "鋪牛油紙"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/line-baking-sheet/images/cute-cel.webp"
+  }
+}

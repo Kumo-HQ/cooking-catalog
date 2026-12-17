@@ -1,0 +1,23 @@
+{
+  "id": "cool-completely",
+  "name": "Cool completely",
+  "category": "finish",
+  "description": "Leave baked food undisturbed as directed until it reaches room temperature.",
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=yNtBl979qFc",
+      "title": "Professional Baker Teaches You How To Make SHORTBREAD!",
+      "creator": "Oh Yum with Anna Olson",
+      "language": "en"
+    }
+  ],
+  "translations": {
+    "zh-Hant": "徹底放涼"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/cool-completely/images/cute-cel.webp"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "style": "cute-cel",
+  "provider": "openai",
+  "entries": {
+    "brown-sugar": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of a small rounded mound of moist brown sugar with granular texture. Rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only except antialiased edges. No faces, text, watermark, collage or icon sheet."
+    },
+    "egg-yolk": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of a single glossy golden egg yolk nestled in half a white shell. Rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only except antialiased edges. No faces, text, watermark, collage or icon sheet."
+    },
+    "vanilla-extract": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of a tiny amber bottle of vanilla extract with an unmarked label and one dark vanilla pod. Rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only except antialiased edges. No faces, text, watermark, collage or icon sheet."
+    },
+    "baking-soda": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of a pinch of powdered white baking soda in a small measuring spoon beside a simple blank red box. Rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only except antialiased edges. No faces, text, watermark, collage or icon sheet."
+    },
+    "chocolate-chips": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of a small pile of dark chocolate morsels with teardrop-shaped peaks. Rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only except antialiased edges. No faces, text, watermark, collage or icon sheet."
+    },
+    "line-baking-sheet": {
+      "kind": "techniques",
+      "prompt": "Create exactly ONE reusable cute polished cel-shaded cartoon cooking technique icon of a parchment sheet being placed onto a rectangular baking tray. Essential tool and action only. Rounded shapes, bold black outlines, warm colors, soft cel shading with highlights strictly inside silhouette. Single centered subject on transparent square canvas with padding. No cast, ground, contact or drop shadows, external ambient occlusion, glows, background or backdrop. Transparent alpha outside subject. No text or labels, watermarks, collage or icon sheet."
+    },
+    "cream-butter-and-sugar": {
+      "kind": "techniques",
+      "prompt": "Create exactly ONE reusable cute polished cel-shaded cartoon cooking technique icon of a mixing bowl with fluffy creamed butter and sugar and a handheld mixer. Essential tool and action only. Rounded shapes, bold black outlines, warm colors, soft cel shading with highlights strictly inside silhouette. Single centered subject on transparent square canvas with padding. No cast, ground, contact or drop shadows, external ambient occlusion, glows, background or backdrop. Transparent alpha outside subject. No text or labels, watermarks, collage or icon sheet."
+    },
+    "scoop-cookie-dough": {
+      "kind": "techniques",
+      "prompt": "Create exactly ONE reusable cute polished cel-shaded cartoon cooking technique icon of a spring-loaded scoop dropping a round ball of unbaked cookie dough. Essential tool and action only. Rounded shapes, bold black outlines, warm colors, soft cel shading with highlights strictly inside silhouette. Single centered subject on transparent square canvas with padding. No cast, ground, contact or drop shadows, external ambient occlusion, glows, background or backdrop. Transparent alpha outside subject. No text or labels, watermarks, collage or icon sheet."
+    },
+    "cool-completely": {
+      "kind": "techniques",
+      "prompt": "Create exactly ONE reusable cute polished cel-shaded cartoon cooking technique icon of a rimmed baking tray holding three baked cookies with no steam. Essential tool and action only. Rounded shapes, bold black outlines, warm colors, soft cel shading with highlights strictly inside silhouette. Single centered subject on transparent square canvas with padding. No cast, ground, contact or drop shadows, external ambient occlusion, glows, background or backdrop. Transparent alpha outside subject. No text or labels, watermarks, collage or icon sheet."
+    }
+  }
+}

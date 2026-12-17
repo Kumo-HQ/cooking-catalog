@@ -1,0 +1,16 @@
+{
+  "id": "baking-soda",
+  "name": "Baking soda",
+  "category": "seasoning",
+  "aliases": [
+    "sodium bicarbonate",
+    "bicarbonate of soda"
+  ],
+  "translations": {
+    "zh-Hant": "梳打粉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/baking-soda/images/cute-cel.webp"
+  }
+}

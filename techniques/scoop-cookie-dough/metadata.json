@@ -1,0 +1,23 @@
+{
+  "id": "scoop-cookie-dough",
+  "name": "Scoop cookie dough",
+  "category": "prep",
+  "description": "Use a scoop or spoon to separate cookie dough into evenly sized portions.",
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=uJwekkbGPns",
+      "title": "Professional Baker Teaches You How To Make CHOCOLATE CHIP COOKIES!",
+      "creator": "Oh Yum with Anna Olson",
+      "language": "en"
+    }
+  ],
+  "translations": {
+    "zh-Hant": "舀分曲奇麵糰"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/scoop-cookie-dough/images/cute-cel.webp"
+  }
+}

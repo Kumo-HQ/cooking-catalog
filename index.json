@@ -44,6 +44,22 @@
       }
     },
     {
+      "id": "baking-soda",
+      "name": "Baking soda",
+      "category": "seasoning",
+      "aliases": [
+        "sodium bicarbonate",
+        "bicarbonate of soda"
+      ],
+      "translations": {
+        "zh-Hant": "梳打粉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/baking-soda/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "basil",
       "name": "Basil",
       "category": "herb",
@@ -109,6 +125,21 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "ingredients/breadcrumbs/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "brown-sugar",
+      "name": "Brown sugar",
+      "category": "sweetener",
+      "aliases": [
+        "packed brown sugar"
+      ],
+      "translations": {
+        "zh-Hant": "黃糖"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/brown-sugar/images/cute-cel.webp"
       }
     },
     {
@@ -291,6 +322,21 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "ingredients/chili-oil/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "chocolate-chips",
+      "name": "Chocolate chips",
+      "category": "sweetener",
+      "aliases": [
+        "chocolate morsels"
+      ],
+      "translations": {
+        "zh-Hant": "朱古力粒"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/chocolate-chips/images/cute-cel.webp"
       }
     },
     {
@@ -478,6 +524,21 @@
       "translations": {
         "zh-Hant": "蛋麵",
         "zh-Hans": "鸡蛋面"
+      }
+    },
+    {
+      "id": "egg-yolk",
+      "name": "Egg yolk",
+      "category": "egg",
+      "aliases": [
+        "yolk"
+      ],
+      "translations": {
+        "zh-Hant": "蛋黃"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/egg-yolk/images/cute-cel.webp"
       }
     },
     {
@@ -1317,6 +1378,21 @@
       }
     },
     {
+      "id": "vanilla-extract",
+      "name": "Vanilla extract",
+      "category": "seasoning",
+      "aliases": [
+        "pure vanilla extract"
+      ],
+      "translations": {
+        "zh-Hant": "雲呢拿精"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/vanilla-extract/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "water",
       "name": "Water",
       "category": "liquid",
@@ -1617,6 +1693,29 @@
       ]
     },
     {
+      "id": "cool-completely",
+      "name": "Cool completely",
+      "category": "finish",
+      "description": "Leave baked food undisturbed as directed until it reaches room temperature.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=yNtBl979qFc",
+          "title": "Professional Baker Teaches You How To Make SHORTBREAD!",
+          "creator": "Oh Yum with Anna Olson",
+          "language": "en"
+        }
+      ],
+      "translations": {
+        "zh-Hant": "徹底放涼"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/cool-completely/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "cool-slightly",
       "name": "Portion and cool slightly",
       "category": "prep",
@@ -1651,6 +1750,29 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/cover/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "cream-butter-and-sugar",
+      "name": "Cream butter and sugar",
+      "category": "prep",
+      "description": "Beat softened butter and sugar together until evenly blended and aerated.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=uJwekkbGPns",
+          "title": "Professional Baker Teaches You How To Make CHOCOLATE CHIP COOKIES!",
+          "creator": "Oh Yum with Anna Olson",
+          "language": "en"
+        }
+      ],
+      "translations": {
+        "zh-Hant": "打發牛油及糖"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/cream-butter-and-sugar/images/cute-cel.webp"
       }
     },
     {
@@ -1858,6 +1980,29 @@
       ]
     },
     {
+      "id": "line-baking-sheet",
+      "name": "Line a baking sheet",
+      "category": "prep",
+      "description": "Lay baking parchment flat on a baking sheet before placing food on it.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=yNtBl979qFc",
+          "title": "Professional Baker Teaches You How To Make SHORTBREAD!",
+          "creator": "Oh Yum with Anna Olson",
+          "language": "en"
+        }
+      ],
+      "translations": {
+        "zh-Hant": "鋪牛油紙"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/line-baking-sheet/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "make-egg-ribbons",
       "name": "Make egg ribbons",
       "category": "heat",
@@ -2038,6 +2183,29 @@
           "language": "en"
         }
       ]
+    },
+    {
+      "id": "scoop-cookie-dough",
+      "name": "Scoop cookie dough",
+      "category": "prep",
+      "description": "Use a scoop or spoon to separate cookie dough into evenly sized portions.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=uJwekkbGPns",
+          "title": "Professional Baker Teaches You How To Make CHOCOLATE CHIP COOKIES!",
+          "creator": "Oh Yum with Anna Olson",
+          "language": "en"
+        }
+      ],
+      "translations": {
+        "zh-Hant": "舀分曲奇麵糰"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/scoop-cookie-dough/images/cute-cel.webp"
+      }
     },
     {
       "id": "scrub",
