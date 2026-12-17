@@ -1,0 +1,15 @@
+{
+  "id": "chocolate-chips",
+  "name": "Chocolate chips",
+  "category": "sweetener",
+  "aliases": [
+    "chocolate morsels"
+  ],
+  "translations": {
+    "zh-Hant": "朱古力粒"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/chocolate-chips/images/cute-cel.webp"
+  }
+}

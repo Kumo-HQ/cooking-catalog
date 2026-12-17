@@ -1,0 +1,15 @@
+{
+  "id": "egg-yolk",
+  "name": "Egg yolk",
+  "category": "egg",
+  "aliases": [
+    "yolk"
+  ],
+  "translations": {
+    "zh-Hant": "蛋黃"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/egg-yolk/images/cute-cel.webp"
+  }
+}

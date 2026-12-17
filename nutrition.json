@@ -32,6 +32,17 @@
     "carbohydrateG": 0,
     "source": "USDA FoodData Central, SR Legacy 168277; cured pork bacon, unprepared. https://fdc.nal.usda.gov/food-details/168277/nutrients"
   },
+  "baking-soda": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 0,
+    "proteinG": 0,
+    "fatG": 0,
+    "carbohydrateG": 0,
+    "source": "USDA FoodData Central, SR Legacy 175040; sodium bicarbonate leavening agent. https://fdc.nal.usda.gov/food-details/175040/nutrients"
+  },
   "basil": {
     "basis": {
       "amount": 100,
@@ -74,6 +85,17 @@
     "fatG": 5.3,
     "carbohydrateG": 71.98,
     "source": "USDA FoodData Central, SR Legacy 174928; plain dry grated bread crumbs. https://fdc.nal.usda.gov/food-details/174928/nutrients"
+  },
+  "brown-sugar": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 380,
+    "proteinG": 0.12,
+    "fatG": 0,
+    "carbohydrateG": 98.09,
+    "source": "USDA FoodData Central, SR Legacy 168833; brown sugar. https://fdc.nal.usda.gov/food-details/168833/nutrients"
   },
   "butter": {
     "basis": {
@@ -196,6 +218,16 @@
     "carbohydrateG": 5,
     "source": "Lee Kum Kee UK Chiu Chow Chilli Oil, 170 g jar. Product-label example only; other chili oils vary. https://shopuk.lkk.com/products/lee-kum-kee-chiu-chow-chilli-oil"
   },
+  "chocolate-chips": {
+    "basis": {
+      "amount": 14,
+      "unit": "g"
+    },
+    "energyKcal": 70,
+    "source": "Brand example: Nestlé Toll House Semi-Sweet Chocolate Morsels, 12 oz package. https://www.verybestbaking.com/toll-house/products/semi-sweet-chocolate-morsels-12oz/",
+    "fatG": 4,
+    "carbohydrateG": 9
+  },
   "clam": {
     "basis": {
       "amount": 100,
@@ -293,6 +325,17 @@
     "fatG": 4.44,
     "carbohydrateG": 71.27,
     "source": "Approximate reference values; dry. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "egg-yolk": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 322,
+    "proteinG": 15.86,
+    "fatG": 26.54,
+    "carbohydrateG": 3.59,
+    "source": "USDA FoodData Central, SR Legacy 172184; raw fresh egg yolk, edible portion. https://fdc.nal.usda.gov/food-details/172184/nutrients"
   },
   "flat-rice-noodle": {
     "basis": {
@@ -764,6 +807,15 @@
     "fatG": 1.1,
     "carbohydrateG": 73.8,
     "source": "Approximate reference values; dry generic estimate. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "vanilla-extract": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 288,
+    "carbohydrateG": 12.65,
+    "source": "USDA FoodData Central, SR Legacy 173471; vanilla extract. https://fdc.nal.usda.gov/food-details/173471/nutrients"
   },
   "water": {
     "basis": {

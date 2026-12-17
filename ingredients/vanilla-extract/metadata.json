@@ -1,0 +1,15 @@
+{
+  "id": "vanilla-extract",
+  "name": "Vanilla extract",
+  "category": "seasoning",
+  "aliases": [
+    "pure vanilla extract"
+  ],
+  "translations": {
+    "zh-Hant": "雲呢拿精"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/vanilla-extract/images/cute-cel.webp"
+  }
+}
