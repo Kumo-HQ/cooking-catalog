@@ -32,6 +32,17 @@
     "carbohydrateG": 0,
     "source": "USDA FoodData Central, SR Legacy 168277; cured pork bacon, unprepared. https://fdc.nal.usda.gov/food-details/168277/nutrients"
   },
+  "baking-powder": {
+    "basis": {
+      "amount": 0.6,
+      "unit": "g"
+    },
+    "energyKcal": 0,
+    "proteinG": 0,
+    "fatG": 0,
+    "carbohydrateG": 0,
+    "source": "Brand example: Clabber Girl Double-Acting Baking Powder (5 lb), manufacturer Nutrition Facts per 1/8 tsp (0.6 g); values are rounded as declared on the label. https://clabbergirl.com/product/clabber-girl-baking-powder-5lb/"
+  },
   "baking-soda": {
     "basis": {
       "amount": 100,
@@ -468,6 +479,17 @@
     "fatG": 0.3,
     "carbohydrateG": 9.32,
     "source": "Approximate reference values; raw without peel. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "milk": {
+    "basis": {
+      "amount": 250,
+      "unit": "ml"
+    },
+    "energyKcal": 160,
+    "proteinG": 9,
+    "fatG": 8,
+    "carbohydrateG": 13,
+    "source": "Brand example: Québon 3.25% White Milk, manufacturer Nutrition Facts per 250 mL. https://www.quebon.ca/en/products/milks/325-white-milk"
   },
   "mirin": {
     "basis": {

@@ -1,0 +1,17 @@
+{
+  "id": "baking-powder",
+  "name": "Baking powder",
+  "category": "seasoning",
+  "aliases": [
+    "double-acting baking powder"
+  ],
+  "translations": {
+    "zh-Hant": "泡打粉",
+    "zh-Hans": "泡打粉"
+  },
+  "description": "A chemical leavener that helps batters and doughs rise; not the same as baking soda.",
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/baking-powder/images/cute-cel.webp"
+  }
+}
