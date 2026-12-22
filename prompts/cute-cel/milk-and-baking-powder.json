@@ -1,0 +1,16 @@
+{
+  "style": "cute-cel",
+  "provider": "openai",
+  "model": null,
+  "provenance": "Generated separately with OpenAI ImageGen using prompts/cute-cel/openai.json v1.1; exact model identifier was not exposed. Centered and resized onto a 512 × 512 transparent WebP canvas.",
+  "entries": {
+    "milk": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of plain cow’s milk. Show a single small clear glass milk bottle with a rounded shoulder and a simple medium-blue cap, filled with opaque creamy white milk. No carton or plant decoration; keep the white milk readable against both light and dark interfaces. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    },
+    "baking-powder": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of baking powder. Show a squat golden-yellow cylindrical baking powder canister with a teal lift-off lid and a small measuring spoon of fine white powder resting against the canister. The unlabeled canister and spoon make one compact silhouette; distinct from a red rectangular baking-soda box. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    }
+  }
+}

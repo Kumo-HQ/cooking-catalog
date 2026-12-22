@@ -1,0 +1,21 @@
+{
+  "id": "milk",
+  "name": "Milk",
+  "category": "dairy",
+  "aliases": [
+    "cow’s milk",
+    "cow milk",
+    "whole milk",
+    "homogenized milk",
+    "3.25% milk"
+  ],
+  "translations": {
+    "zh-Hant": "牛奶",
+    "zh-Hans": "牛奶"
+  },
+  "description": "Plain cow’s milk; the nutrition example is 3.25% whole milk.",
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/milk/images/cute-cel.webp"
+  }
+}
