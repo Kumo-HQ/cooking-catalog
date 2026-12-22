@@ -129,6 +129,24 @@
       "description": "Instant granules for making bonito-flavored dashi; check the product label for dilution and seasoning."
     },
     {
+      "id": "bread",
+      "name": "Bread",
+      "category": "grain",
+      "aliases": [
+        "sliced bread",
+        "sandwich bread",
+        "white bread"
+      ],
+      "translations": {
+        "zh-Hant": "方包",
+        "zh-Hans": "切片面包"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/bread/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "breadcrumbs",
       "name": "Breadcrumbs",
       "category": "grain",
@@ -309,6 +327,25 @@
         "cute-cel": "ingredients/chicken-stock-powder/images/cute-cel.webp"
       },
       "aliases": []
+    },
+    {
+      "id": "chile-powder",
+      "name": "Ground chile powder",
+      "category": "spice",
+      "aliases": [
+        "chile powder",
+        "chilli powder",
+        "ground dried chile",
+        "red chili powder"
+      ],
+      "translations": {
+        "zh-Hant": "辣椒粉",
+        "zh-Hans": "辣椒粉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/chile-powder/images/cute-cel.webp"
+      }
     },
     {
       "id": "chili-flakes",
