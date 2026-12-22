@@ -19,6 +19,13 @@
       "title": "chop garlic in literally 3 seconds",
       "creator": "Chinese Cooking Demystified",
       "language": "en"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=ho-7R2QF5O4",
+      "title": "How to Make Prawn Stock | Don't Throw Away Prawn Heads and Shells",
+      "creator": "Home Cooking with Somjit"
     }
   ]
 }

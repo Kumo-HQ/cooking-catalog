@@ -65,6 +65,17 @@
     "carbohydrateG": 2.65,
     "source": "Approximate reference values; fresh. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "bean-sprouts": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 15,
+    "proteinG": 1.8,
+    "fatG": 0.1,
+    "carbohydrateG": 2.4,
+    "source": "Japan MEXT Standard Tables of Food Composition, mung bean sprouts, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06291_7"
+  },
   "black-pepper": {
     "basis": {
       "amount": 100,
@@ -261,6 +272,17 @@
     "carbohydrateG": 54.99,
     "source": "Approximate reference values; ground seed. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "cornstarch": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 363,
+    "proteinG": 0.1,
+    "fatG": 0.7,
+    "carbohydrateG": 86.3,
+    "source": "Japan MEXT Standard Tables of Food Composition, cornstarch, dry. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02035_7"
+  },
   "cumin-powder": {
     "basis": {
       "amount": 100,
@@ -397,11 +419,11 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 149,
-    "proteinG": 6.36,
-    "fatG": 0.5,
-    "carbohydrateG": 33.06,
-    "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 129,
+    "proteinG": 6.4,
+    "fatG": 0.9,
+    "carbohydrateG": 27.5,
+    "source": "Japan MEXT Standard Tables of Food Composition, garlic, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06223_7"
   },
   "ghee": {
     "basis": {
@@ -419,11 +441,11 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 80,
-    "proteinG": 1.82,
-    "fatG": 0.75,
-    "carbohydrateG": 17.77,
-    "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 28,
+    "proteinG": 0.9,
+    "fatG": 0.3,
+    "carbohydrateG": 6.6,
+    "source": "Japan MEXT Standard Tables of Food Composition, ginger, peeled, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06103_7"
   },
   "glass-noodle": {
     "basis": {
@@ -501,16 +523,27 @@
     "carbohydrateG": 43.2,
     "source": "MEXT Japan 16025: hon-mirin (true mirin). Fat reported as trace, not zero; not mirin-style seasoning. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16025_6"
   },
+  "napa-cabbage": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 13,
+    "proteinG": 0.8,
+    "fatG": 0.1,
+    "carbohydrateG": 3.2,
+    "source": "Japan MEXT Standard Tables of Food Composition, Chinese cabbage, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06233_7"
+  },
   "oil": {
     "basis": {
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 884,
+    "energyKcal": 887,
     "proteinG": 0,
     "fatG": 100,
     "carbohydrateG": 0,
-    "source": "Approximate reference values; generic vegetable oil. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "source": "Japan MEXT Standard Tables of Food Composition, canola oil example. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=14_14008_7"
   },
   "olive-oil": {
     "basis": {
@@ -544,6 +577,17 @@
     "fatG": 1.5,
     "carbohydrateG": 63,
     "source": "Barilla Canada Classic Orzo; dry semolina pasta. Product-label example, before cooking. https://www.barilla.com/en-ca/products/pasta/classic-blue-box/orzo"
+  },
+  "oyster": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 58,
+    "proteinG": 6.9,
+    "fatG": 2.2,
+    "carbohydrateG": 4.9,
+    "source": "Japan MEXT Standard Tables of Food Composition, cultured oyster, raw edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10292_7"
   },
   "parmesan": {
     "basis": {
@@ -685,7 +729,7 @@
     "proteinG": 0,
     "fatG": 0,
     "carbohydrateG": 0,
-    "source": "Approximate reference values; table salt. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "source": "Japan MEXT Standard Tables of Food Composition, table salt. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17012_7"
   },
   "sesame-oil": {
     "basis": {
@@ -752,6 +796,17 @@
     "fatG": 1.51,
     "carbohydrateG": 74.67,
     "source": "Approximate reference values; dry enriched. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "squid": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 76,
+    "proteinG": 17.9,
+    "fatG": 0.8,
+    "carbohydrateG": 0.1,
+    "source": "Japan MEXT Standard Tables of Food Composition, Japanese flying squid, raw edible portion; species reference. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10345_7"
   },
   "sugar": {
     "basis": {
@@ -824,11 +879,11 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 348,
-    "proteinG": 9.4,
+    "energyKcal": 333,
+    "proteinG": 8.5,
     "fatG": 1.1,
-    "carbohydrateG": 73.8,
-    "source": "Approximate reference values; dry generic estimate. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "carbohydrateG": 71.9,
+    "source": "Japan MEXT Standard Tables of Food Composition, dry udon, unprepared. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01041_7"
   },
   "vanilla-extract": {
     "basis": {
@@ -841,14 +896,14 @@
   },
   "water": {
     "basis": {
-      "amount": 100,
+      "amount": 591,
       "unit": "ml"
     },
     "energyKcal": 0,
     "proteinG": 0,
     "fatG": 0,
     "carbohydrateG": 0,
-    "source": "Approximate reference values; plain. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "source": "Dasani purified water, Canadian label example per 591 mL. https://www.coca-cola.com/ca/en/brands/dasani"
   },
   "water-chestnut-starch": {
     "basis": {
@@ -882,6 +937,17 @@
     "fatG": 2.12,
     "carbohydrateG": 68.61,
     "source": "USDA SR Legacy FDC 170933: spices, pepper, white, ground. https://fdc.nal.usda.gov/food-details/170933/nutrients"
+  },
+  "white-peppercorn": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 332,
+    "proteinG": 11,
+    "fatG": 3,
+    "carbohydrateG": 52,
+    "source": "Verstegen White Muntok Whole Peppercorns, manufacturer label example. https://verstegen.nl/en/products/peper-wit-muntok-heel-pure-strooibus-small-200g"
   },
   "white-wine": {
     "basis": {

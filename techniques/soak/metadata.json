@@ -19,6 +19,13 @@
       "title": "HOW TO MAKE FRENCH TOAST!",
       "creator": "CookWithApril",
       "language": "en"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=gv6XCVxnyn0",
+      "title": "Clams with an Asian Twist",
+      "creator": "Tasty"
     }
   ]
 }

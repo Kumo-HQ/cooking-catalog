@@ -93,6 +93,24 @@
       }
     },
     {
+      "id": "bean-sprouts",
+      "name": "Mung bean sprouts",
+      "category": "produce",
+      "aliases": [
+        "bean sprouts",
+        "芽菜",
+        "綠豆芽"
+      ],
+      "translations": {
+        "zh-Hant": "芽菜",
+        "zh-Hans": "绿豆芽"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/bean-sprouts/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "black-pepper",
       "name": "Black pepper",
       "category": "seasoning",
@@ -439,6 +457,25 @@
       "translations": {
         "zh-Hant": "芫荽籽粉",
         "zh-Hans": "香菜籽粉"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "name": "Cornstarch",
+      "category": "grain",
+      "aliases": [
+        "corn starch",
+        "maize starch",
+        "粟粉",
+        "玉米澱粉"
+      ],
+      "translations": {
+        "zh-Hant": "粟粉",
+        "zh-Hans": "玉米淀粉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/cornstarch/images/cute-cel.webp"
       }
     },
     {
@@ -916,6 +953,25 @@
       "aliases": []
     },
     {
+      "id": "napa-cabbage",
+      "name": "Napa cabbage",
+      "category": "produce",
+      "aliases": [
+        "Chinese cabbage",
+        "娃娃菜",
+        "旺菜",
+        "大白菜"
+      ],
+      "translations": {
+        "zh-Hant": "大白菜",
+        "zh-Hans": "大白菜"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/napa-cabbage/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "oil",
       "name": "Oil",
       "category": "fat",
@@ -975,6 +1031,25 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "ingredients/orzo/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "oyster",
+      "name": "Oyster",
+      "category": "seafood",
+      "aliases": [
+        "oyster meat",
+        "raw oyster",
+        "生蠔",
+        "生蚝"
+      ],
+      "translations": {
+        "zh-Hant": "蠔",
+        "zh-Hans": "牡蛎"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/oyster/images/cute-cel.webp"
       }
     },
     {
@@ -1329,6 +1404,24 @@
       }
     },
     {
+      "id": "squid",
+      "name": "Squid",
+      "category": "seafood",
+      "aliases": [
+        "baby squid",
+        "魷魚仔",
+        "鱿鱼仔"
+      ],
+      "translations": {
+        "zh-Hant": "魷魚",
+        "zh-Hans": "鱿鱼"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/squid/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "sugar",
       "name": "Sugar",
       "category": "sweetener",
@@ -1532,6 +1625,24 @@
       "description": "Ground white pepper has a pale color and is used as a seasoning."
     },
     {
+      "id": "white-peppercorn",
+      "name": "Whole white peppercorns",
+      "category": "spice",
+      "aliases": [
+        "whole white pepper",
+        "原粒白胡椒",
+        "白胡椒粒"
+      ],
+      "translations": {
+        "zh-Hant": "白胡椒粒",
+        "zh-Hans": "白胡椒粒"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/white-peppercorn/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "white-wine",
       "name": "White wine",
       "category": "liquid",
@@ -1692,6 +1803,13 @@
           "title": "The Technique of Simmering Explained: How It Works",
           "creator": "Khalil Omar",
           "language": "en"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=BeAFDoCChqs",
+          "title": "SHRIMP STOCK / SEAFOOD STOCK",
+          "creator": "The Sanders Kitchen"
         }
       ]
     },
@@ -1825,7 +1943,23 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "techniques/cover/images/cute-cel.webp"
-      }
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=gv6XCVxnyn0",
+          "title": "Clams with an Asian Twist",
+          "creator": "Tasty"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=BeAFDoCChqs",
+          "title": "SHRIMP STOCK / SEAFOOD STOCK",
+          "creator": "The Sanders Kitchen"
+        }
+      ]
     },
     {
       "id": "cream-butter-and-sugar",
@@ -1871,6 +2005,13 @@
           "title": "chop garlic in literally 3 seconds",
           "creator": "Chinese Cooking Demystified",
           "language": "en"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=ho-7R2QF5O4",
+          "title": "How to Make Prawn Stock | Don't Throw Away Prawn Heads and Shells",
+          "creator": "Home Cooking with Somjit"
         }
       ]
     },
@@ -1895,6 +2036,13 @@
           "title": "How to Cut Chicken Breasts into Cubes & Pieces",
           "creator": "MOMables",
           "language": "en"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=hlQDVw8hVBw",
+          "title": "How to Prepare a Whole Squid",
+          "creator": "MasterChef Australia"
         }
       ]
     },
@@ -1943,6 +2091,20 @@
           "title": "Cooking technique: cooking mushrooms",
           "creator": "L'atelier des Chefs",
           "language": "en"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=BeAFDoCChqs",
+          "title": "SHRIMP STOCK / SEAFOOD STOCK",
+          "creator": "The Sanders Kitchen"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=ho-7R2QF5O4",
+          "title": "How to Make Prawn Stock | Don't Throw Away Prawn Heads and Shells",
+          "creator": "Home Cooking with Somjit"
         }
       ]
     },
@@ -2233,7 +2395,16 @@
       "images": {
         "cute-cel": "techniques/rinse/images/cute-cel.webp"
       },
-      "description": "Wash food under clean running water."
+      "description": "Wash food under clean running water.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=gv6XCVxnyn0",
+          "title": "Clams with an Asian Twist",
+          "creator": "Tasty"
+        }
+      ]
     },
     {
       "id": "saute",
@@ -2302,6 +2473,13 @@
           "url": "https://www.youtube.com/watch?v=0p-k6u5R3_I",
           "title": "How to Clean Fresh Abalone Properly | Step-by-Step Guide",
           "creator": "Yan’s Kitchen At Home"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=gv6XCVxnyn0",
+          "title": "Clams with an Asian Twist",
+          "creator": "Tasty"
         }
       ]
     },
@@ -2398,6 +2576,20 @@
           "title": "The Technique of Simmering Explained: How It Works",
           "creator": "Khalil Omar",
           "language": "en"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=BeAFDoCChqs",
+          "title": "SHRIMP STOCK / SEAFOOD STOCK",
+          "creator": "The Sanders Kitchen"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=ho-7R2QF5O4",
+          "title": "How to Make Prawn Stock | Don't Throw Away Prawn Heads and Shells",
+          "creator": "Home Cooking with Somjit"
         }
       ]
     },
@@ -2422,6 +2614,13 @@
           "title": "HOW TO MAKE FRENCH TOAST!",
           "creator": "CookWithApril",
           "language": "en"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=gv6XCVxnyn0",
+          "title": "Clams with an Asian Twist",
+          "creator": "Tasty"
         }
       ]
     },
