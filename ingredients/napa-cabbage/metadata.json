@@ -1,0 +1,19 @@
+{
+  "id": "napa-cabbage",
+  "name": "Napa cabbage",
+  "category": "produce",
+  "aliases": [
+    "Chinese cabbage",
+    "娃娃菜",
+    "旺菜",
+    "大白菜"
+  ],
+  "translations": {
+    "zh-Hant": "大白菜",
+    "zh-Hans": "大白菜"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/napa-cabbage/images/cute-cel.webp"
+  }
+}

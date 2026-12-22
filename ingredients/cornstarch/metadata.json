@@ -1,0 +1,19 @@
+{
+  "id": "cornstarch",
+  "name": "Cornstarch",
+  "category": "grain",
+  "aliases": [
+    "corn starch",
+    "maize starch",
+    "粟粉",
+    "玉米澱粉"
+  ],
+  "translations": {
+    "zh-Hant": "粟粉",
+    "zh-Hans": "玉米淀粉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/cornstarch/images/cute-cel.webp"
+  }
+}

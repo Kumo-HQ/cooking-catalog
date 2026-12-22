@@ -1,0 +1,18 @@
+{
+  "id": "bean-sprouts",
+  "name": "Mung bean sprouts",
+  "category": "produce",
+  "aliases": [
+    "bean sprouts",
+    "芽菜",
+    "綠豆芽"
+  ],
+  "translations": {
+    "zh-Hant": "芽菜",
+    "zh-Hans": "绿豆芽"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/bean-sprouts/images/cute-cel.webp"
+  }
+}

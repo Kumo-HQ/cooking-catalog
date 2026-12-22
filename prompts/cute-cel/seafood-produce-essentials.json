@@ -1,0 +1,32 @@
+{
+  "style": "cute-cel",
+  "provider": "openai",
+  "model": null,
+  "provenance": "Generated separately and exported to transparent 512 × 512 WebP.",
+  "entries": {
+    "squid": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of fresh baby squid. A compact whole raw small squid with creamy pink translucent tubular body, tiny fins and curled tentacles; no plate. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    },
+    "oyster": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of a raw oyster. One opened irregular layered gray oyster shell with pearly interior and plump beige oyster meat, familiar oyster shape. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    },
+    "napa-cabbage": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of napa cabbage. One compact pale green Chinese napa cabbage cut lengthwise showing pale yellow crinkled leaves and thick white ribs. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    },
+    "bean-sprouts": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of fresh mung bean sprouts. Small intertwined bunch of creamy ivory bean sprouts with yellow-green seed tips, no container. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    },
+    "white-peppercorn": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of whole white peppercorns. Small compact mound of pale beige whole round white peppercorns in an ivory pinch bowl, distinct spherical grains, not ground powder. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    },
+    "cornstarch": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of cornstarch. A small white ceramic bowl containing silky white cornstarch powder with a small plain scoop nestled at the rim; fine matte powder, no printed packaging. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    }
+  }
+}

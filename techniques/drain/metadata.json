@@ -19,6 +19,20 @@
       "title": "Cooking technique: cooking mushrooms",
       "creator": "L'atelier des Chefs",
       "language": "en"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=BeAFDoCChqs",
+      "title": "SHRIMP STOCK / SEAFOOD STOCK",
+      "creator": "The Sanders Kitchen"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=ho-7R2QF5O4",
+      "title": "How to Make Prawn Stock | Don't Throw Away Prawn Heads and Shells",
+      "creator": "Home Cooking with Somjit"
     }
   ]
 }
