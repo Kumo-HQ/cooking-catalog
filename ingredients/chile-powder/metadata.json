@@ -1,0 +1,19 @@
+{
+  "id": "chile-powder",
+  "name": "Ground chile powder",
+  "category": "spice",
+  "aliases": [
+    "chile powder",
+    "chilli powder",
+    "ground dried chile",
+    "red chili powder"
+  ],
+  "translations": {
+    "zh-Hant": "辣椒粉",
+    "zh-Hans": "辣椒粉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/chile-powder/images/cute-cel.webp"
+  }
+}

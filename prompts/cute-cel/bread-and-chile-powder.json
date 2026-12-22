@@ -1,0 +1,16 @@
+{
+  "style": "cute-cel",
+  "provider": "openai",
+  "model": null,
+  "provenance": "Generated separately using the Catalog's cute-cel ingredient prompt and exported as transparent 512 × 512 WebP icons.",
+  "entries": {
+    "bread": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of sliced sandwich bread. Show two thick soft white sandwich-bread slices slightly offset as one compact silhouette, with a warm golden-brown crust, cream-colored crumb, and a few tiny crumb pores. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    },
+    "chile-powder": {
+      "kind": "ingredients",
+      "prompt": "Create exactly ONE cute polished cel-shaded cartoon ingredient icon of ground red chile powder. Show a small shallow round ivory ceramic pinch bowl filled with a gently mounded heap of finely ground brick-red dried chile powder, with a smooth matte powder texture. Match the existing cute-cel catalog icons: rounded natural shapes, bold black outlines, warm colors, soft cel shading and subtle glossy highlights strictly INSIDE the subject silhouette. Center the single subject on a square transparent canvas with consistent padding. No cast, ground, contact or drop shadows, external ambient occlusion, glow, floor, background or backdrop. Outside the outlined subject use transparent alpha only (except antialiased edge pixels). No faces, text, watermark, unrelated ingredients, collage, icon sheet or recipe layout."
+    }
+  }
+}

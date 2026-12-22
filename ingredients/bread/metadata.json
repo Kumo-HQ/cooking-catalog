@@ -1,0 +1,18 @@
+{
+  "id": "bread",
+  "name": "Bread",
+  "category": "grain",
+  "aliases": [
+    "sliced bread",
+    "sandwich bread",
+    "white bread"
+  ],
+  "translations": {
+    "zh-Hant": "方包",
+    "zh-Hans": "切片面包"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/bread/images/cute-cel.webp"
+  }
+}
