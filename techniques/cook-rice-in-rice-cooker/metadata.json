@@ -1,0 +1,23 @@
+{
+  "id": "cook-rice-in-rice-cooker",
+  "name": "Cook rice in a rice cooker",
+  "category": "heat",
+  "description": "Measure rice and water according to the cooker instructions; close the lid and run the rice program.",
+  "translations": {
+    "zh-Hant": "電飯煲煮飯",
+    "zh-Hans": "电饭煲煮饭"
+  },
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=nXSLpxsXlrw",
+      "title": "How to Cook Rice by Zojirushi",
+      "creator": "Zojirushi America Corporation"
+    }
+  ],
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/cook-rice-in-rice-cooker/images/cute-cel.webp"
+  }
+}
