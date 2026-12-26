@@ -1,0 +1,19 @@
+{
+  "id": "oyster",
+  "name": "Oyster",
+  "category": "seafood",
+  "aliases": [
+    "oyster meat",
+    "raw oyster",
+    "生蠔",
+    "生蚝"
+  ],
+  "translations": {
+    "zh-Hant": "蠔",
+    "zh-Hans": "牡蛎"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/oyster/images/cute-cel.webp"
+  }
+}

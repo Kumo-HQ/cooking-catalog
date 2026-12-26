@@ -1,0 +1,18 @@
+{
+  "id": "squid",
+  "name": "Squid",
+  "category": "seafood",
+  "aliases": [
+    "baby squid",
+    "魷魚仔",
+    "鱿鱼仔"
+  ],
+  "translations": {
+    "zh-Hant": "魷魚",
+    "zh-Hans": "鱿鱼"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/squid/images/cute-cel.webp"
+  }
+}
