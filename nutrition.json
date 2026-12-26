@@ -207,6 +207,17 @@
     "carbohydrateG": 0.2,
     "source": "USDA FoodData Central, SR Legacy 171119; boiled chicken feet, edible portion. Not a value for bone-in purchase weight or strained broth. https://fdc.nal.usda.gov/food-details/171119/nutrients"
   },
+  "chicken-thigh": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 113,
+    "proteinG": 19,
+    "fatG": 5,
+    "carbohydrateG": 0,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 11224, chicken thigh, skinless, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11224_7"
+  },
   "chili-flakes": {
     "basis": {
       "amount": 100,
@@ -309,11 +320,11 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 296,
-    "proteinG": 9.58,
-    "fatG": 0.99,
-    "carbohydrateG": 75.37,
-    "source": "Approximate reference values; dried shiitake proxy. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 258,
+    "proteinG": 21.2,
+    "fatG": 2.8,
+    "carbohydrateG": 62.5,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 08013, dried shiitake (example of dried mushroom). https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08013_8&MODE=0"
   },
   "egg": {
     "basis": {
@@ -446,6 +457,17 @@
     "fatG": 0.39,
     "carbohydrateG": 77.06,
     "source": "Approximate reference values; dried. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "green-onion": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 29,
+    "proteinG": 1.9,
+    "fatG": 0.3,
+    "carbohydrateG": 6.5,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 06227, leaf onion, raw (green onion example). https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=06_06227_7"
   },
   "instant-noodle": {
     "basis": {
@@ -605,11 +627,11 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 365,
-    "proteinG": 7.13,
-    "fatG": 0.66,
-    "carbohydrateG": 80,
-    "source": "Approximate reference values; dry white long grain. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 342,
+    "proteinG": 6.1,
+    "fatG": 0.9,
+    "carbohydrateG": 77.6,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 01083, dry polished short-grain rice (example). https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01083_7&MODE=0&TYPE=print&WEIGHT=100"
   },
   "rice-noodle": {
     "basis": {
@@ -741,6 +763,17 @@
     "fatG": 0.81,
     "carbohydrateG": 74.1,
     "source": "Approximate reference values; dry. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "soy-sauce": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 76,
+    "proteinG": 7.7,
+    "fatG": 0,
+    "carbohydrateG": 7.9,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 17007, brewed Japanese koikuchi soy sauce (generic example, not a specific Chinese light soy brand). https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17007_7"
   },
   "spaghetti": {
     "basis": {
