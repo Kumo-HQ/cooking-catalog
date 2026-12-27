@@ -1,0 +1,19 @@
+{
+  "id": "ground-pork",
+  "name": "Ground pork",
+  "category": "meat",
+  "aliases": [
+    "minced pork",
+    "pork mince",
+    "豬絞肉",
+    "猪绞肉"
+  ],
+  "translations": {
+    "zh-Hant": "豬絞肉",
+    "zh-Hans": "猪绞肉"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/ground-pork/images/cute-cel.webp"
+  }
+}

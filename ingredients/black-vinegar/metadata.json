@@ -1,0 +1,21 @@
+{
+  "id": "black-vinegar",
+  "name": "Chinese black vinegar",
+  "category": "seasoning",
+  "aliases": [
+    "Chinkiang vinegar",
+    "Zhenjiang vinegar",
+    "Chinese black rice vinegar",
+    "鎮江醋",
+    "镇江醋",
+    "黑醋"
+  ],
+  "translations": {
+    "zh-Hant": "鎮江香醋",
+    "zh-Hans": "镇江香醋"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/black-vinegar/images/cute-cel.webp"
+  }
+}
