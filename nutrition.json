@@ -87,6 +87,17 @@
     "carbohydrateG": 63.95,
     "source": "Approximate reference values; ground. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
   },
+  "black-vinegar": {
+    "basis": {
+      "amount": 100,
+      "unit": "ml"
+    },
+    "energyKcal": 58,
+    "proteinG": 4.08,
+    "fatG": 0,
+    "carbohydrateG": 5.2,
+    "source": "Brand example: Gold Plum Chinkiang Vinegar 550 ml, EAN 6901055000011; CT Food official distributor product nutrition specification, as sold, per 100 ml. Brand formulations vary; do not generalize to other vinegars. https://ctfood.se/vinegar-chinkiang-24x550ml-gold-plum/?language=en"
+  },
   "bonito-stock-powder": {
     "basis": {
       "amount": 1,
@@ -326,6 +337,17 @@
     "carbohydrateG": 24.1,
     "source": "Lee Kum Kee Premium Dark Soy Sauce, manufacturer product specification. Sodium 6,070 mg and fat <0.5 g per 100 g; values vary by product. https://www.webstaurantstore.com/documents/nutrition/137lkk050056_ps_1300750500_premium_dark_soy_sauce_175l.pdf"
   },
+  "doubanjiang": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 49,
+    "proteinG": 2,
+    "fatG": 2.3,
+    "carbohydrateG": 7.9,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 17004, doubanjiang hot seasoning paste, as sold; formulations vary. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17004_7"
+  },
   "dried-longan": {
     "basis": {
       "amount": 100,
@@ -381,6 +403,28 @@
     "carbohydrateG": 3.59,
     "source": "USDA FoodData Central, SR Legacy 172184; raw fresh egg yolk, edible portion. https://fdc.nal.usda.gov/food-details/172184/nutrients"
   },
+  "eggplant": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 18,
+    "proteinG": 1.1,
+    "fatG": 0.1,
+    "carbohydrateG": 5.1,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 06191, Japanese-type eggplant, raw fruit, edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06191_7&MODE=0&TYPE=print&WEIGHT=100"
+  },
+  "fish-sauce": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 47,
+    "proteinG": 9.1,
+    "fatG": 0.1,
+    "carbohydrateG": 2.7,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 17107, nam pla fish sauce, as sold; recipes vary. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17107_7"
+  },
   "flat-rice-noodle": {
     "basis": {
       "amount": 100,
@@ -402,6 +446,17 @@
     "fatG": 0.98,
     "carbohydrateG": 76.31,
     "source": "Approximate reference values; all-purpose wheat. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "fresh-chili": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 72,
+    "proteinG": 3.9,
+    "fatG": 3.4,
+    "carbohydrateG": 16.3,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 06171, raw hot pepper fruit, edible portion; varieties differ. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06171_7"
   },
   "frozen-peas": {
     "basis": {
@@ -490,6 +545,17 @@
     "fatG": 0.3,
     "carbohydrateG": 6.5,
     "source": "MEXT Japan Standard Tables of Food Composition 2023, 06227, leaf onion, raw (green onion example). https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=06_06227_7"
+  },
+  "ground-pork": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 209,
+    "proteinG": 17.7,
+    "fatG": 17.2,
+    "carbohydrateG": 0.1,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 11163, raw ground pork, edible portion; fat content varies by grind. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7&MODE=0"
   },
   "instant-noodle": {
     "basis": {

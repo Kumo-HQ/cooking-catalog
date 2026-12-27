@@ -1,0 +1,19 @@
+{
+  "id": "fresh-chili",
+  "name": "Fresh chili pepper",
+  "category": "produce",
+  "aliases": [
+    "fresh chilli",
+    "red chili pepper",
+    "hot pepper",
+    "辣椒"
+  ],
+  "translations": {
+    "zh-Hant": "鮮辣椒",
+    "zh-Hans": "鲜辣椒"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/fresh-chili/images/cute-cel.webp"
+  }
+}

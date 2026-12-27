@@ -128,6 +128,27 @@
       }
     },
     {
+      "id": "black-vinegar",
+      "name": "Chinese black vinegar",
+      "category": "seasoning",
+      "aliases": [
+        "Chinkiang vinegar",
+        "Zhenjiang vinegar",
+        "Chinese black rice vinegar",
+        "鎮江醋",
+        "镇江醋",
+        "黑醋"
+      ],
+      "translations": {
+        "zh-Hant": "鎮江香醋",
+        "zh-Hans": "镇江香醋"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/black-vinegar/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "bonito-stock-powder",
       "name": "Bonito dashi powder",
       "category": "seasoning",
@@ -650,6 +671,44 @@
       }
     },
     {
+      "id": "eggplant",
+      "name": "Eggplant",
+      "category": "produce",
+      "aliases": [
+        "aubergine",
+        "Asian eggplant",
+        "Japanese eggplant",
+        "茄子"
+      ],
+      "translations": {
+        "zh-Hant": "茄子",
+        "zh-Hans": "茄子"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/eggplant/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "fish-sauce",
+      "name": "Fish sauce",
+      "category": "seasoning",
+      "aliases": [
+        "nam pla",
+        "nước mắm",
+        "魚露",
+        "鱼露"
+      ],
+      "translations": {
+        "zh-Hant": "魚露",
+        "zh-Hans": "鱼露"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/fish-sauce/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "flat-rice-noodle",
       "name": "Flat rice noodles",
       "category": "grain",
@@ -681,6 +740,25 @@
       "translations": {
         "zh-Hant": "麵粉",
         "zh-Hans": "面粉"
+      }
+    },
+    {
+      "id": "fresh-chili",
+      "name": "Fresh chili pepper",
+      "category": "produce",
+      "aliases": [
+        "fresh chilli",
+        "red chili pepper",
+        "hot pepper",
+        "辣椒"
+      ],
+      "translations": {
+        "zh-Hant": "鮮辣椒",
+        "zh-Hans": "鲜辣椒"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/fresh-chili/images/cute-cel.webp"
       }
     },
     {
@@ -823,6 +901,25 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "ingredients/ground-pepper/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "ground-pork",
+      "name": "Ground pork",
+      "category": "meat",
+      "aliases": [
+        "minced pork",
+        "pork mince",
+        "豬絞肉",
+        "猪绞肉"
+      ],
+      "translations": {
+        "zh-Hant": "豬絞肉",
+        "zh-Hans": "猪绞肉"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/ground-pork/images/cute-cel.webp"
       }
     },
     {

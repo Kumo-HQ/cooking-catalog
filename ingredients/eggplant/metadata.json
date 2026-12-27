@@ -1,0 +1,19 @@
+{
+  "id": "eggplant",
+  "name": "Eggplant",
+  "category": "produce",
+  "aliases": [
+    "aubergine",
+    "Asian eggplant",
+    "Japanese eggplant",
+    "茄子"
+  ],
+  "translations": {
+    "zh-Hant": "茄子",
+    "zh-Hans": "茄子"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/eggplant/images/cute-cel.webp"
+  }
+}

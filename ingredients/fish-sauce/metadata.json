@@ -1,0 +1,19 @@
+{
+  "id": "fish-sauce",
+  "name": "Fish sauce",
+  "category": "seasoning",
+  "aliases": [
+    "nam pla",
+    "nước mắm",
+    "魚露",
+    "鱼露"
+  ],
+  "translations": {
+    "zh-Hant": "魚露",
+    "zh-Hans": "鱼露"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/fish-sauce/images/cute-cel.webp"
+  }
+}
