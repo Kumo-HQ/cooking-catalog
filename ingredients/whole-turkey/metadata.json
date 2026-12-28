@@ -1,0 +1,16 @@
+{
+  "id": "whole-turkey",
+  "name": "Whole turkey",
+  "category": "meat",
+  "aliases": [
+    "raw whole turkey"
+  ],
+  "images": {
+    "cute-cel": "ingredients/whole-turkey/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "全火雞",
+    "zh-Hans": "整只火鸡"
+  }
+}
