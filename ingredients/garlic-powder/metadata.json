@@ -1,0 +1,18 @@
+{
+  "id": "garlic-powder",
+  "name": "Garlic powder",
+  "category": "seasoning",
+  "aliases": [
+    "ground dried garlic",
+    "dried garlic powder"
+  ],
+  "translations": {
+    "zh-Hant": "蒜粉",
+    "zh-Hans": "蒜粉"
+  },
+  "description": "Dehydrated garlic milled to a powder for seasoning; distinct from fresh garlic, garlic salt and coarse dried garlic flakes.",
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/garlic-powder/images/cute-cel.webp"
+  }
+}

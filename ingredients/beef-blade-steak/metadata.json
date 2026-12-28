@@ -1,0 +1,20 @@
+{
+  "id": "beef-blade-steak",
+  "name": "Beef top blade steak",
+  "category": "meat",
+  "aliases": [
+    "beef blade steak",
+    "top blade steak",
+    "beef shoulder top blade steak",
+    "blade steak"
+  ],
+  "translations": {
+    "zh-Hant": "牛肩胛板腱牛扒",
+    "zh-Hans": "牛肩胛板腱牛排"
+  },
+  "description": "A steak cut from the shoulder blade (top blade) muscle of beef, often with a central strip of connective tissue. Distinct from other chuck cuts.",
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/beef-blade-steak/images/cute-cel.webp"
+  }
+}
