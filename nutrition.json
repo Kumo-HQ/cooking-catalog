@@ -76,6 +76,17 @@
     "carbohydrateG": 2.4,
     "source": "Japan MEXT Standard Tables of Food Composition, mung bean sprouts, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06291_7"
   },
+  "beef-blade-steak": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 176,
+    "proteinG": 18.99,
+    "fatG": 10.52,
+    "carbohydrateG": 0,
+    "source": "USDA FoodData Central, SR Legacy 172134; raw beef chuck shoulder clod top blade steak, separable lean and fat, trimmed to 0-inch exterior fat, all grades. Cut/trim example; actual values vary. https://fdc.nal.usda.gov/food-details/172134/nutrients"
+  },
   "black-pepper": {
     "basis": {
       "amount": 100,
@@ -85,7 +96,7 @@
     "proteinG": 10.39,
     "fatG": 3.26,
     "carbohydrateG": 63.95,
-    "source": "Approximate reference values; ground. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "source": "USDA FoodData Central, SR Legacy 170931; black pepper spice, dry. https://fdc.nal.usda.gov/food-details/170931/nutrients"
   },
   "black-vinegar": {
     "basis": {
@@ -491,6 +502,17 @@
     "carbohydrateG": 27.5,
     "source": "Japan MEXT Standard Tables of Food Composition, garlic, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06223_7"
   },
+  "garlic-powder": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 331,
+    "proteinG": 16.55,
+    "fatG": 0.73,
+    "carbohydrateG": 72.73,
+    "source": "USDA FoodData Central, SR Legacy 171325; dry ground garlic powder, edible portion. https://fdc.nal.usda.gov/food-details/171325/nutrients"
+  },
   "ghee": {
     "basis": {
       "amount": 100,
@@ -556,6 +578,17 @@
     "fatG": 17.2,
     "carbohydrateG": 0.1,
     "source": "MEXT Japan Standard Tables of Food Composition 2023, 11163, raw ground pork, edible portion; fat content varies by grind. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7&MODE=0"
+  },
+  "honey": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 304,
+    "proteinG": 0.3,
+    "fatG": 0,
+    "carbohydrateG": 82.4,
+    "source": "USDA FoodData Central, SR Legacy 169640; honey as sold. https://fdc.nal.usda.gov/food-details/169640/nutrients"
   },
   "instant-noodle": {
     "basis": {
@@ -719,7 +752,7 @@
     "proteinG": 2.05,
     "fatG": 0.09,
     "carbohydrateG": 17.49,
-    "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "source": "USDA FoodData Central, SR Legacy 170026; potatoes, flesh and skin, raw. https://fdc.nal.usda.gov/food-details/170026/nutrients"
   },
   "red-date": {
     "basis": {
@@ -835,11 +868,10 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 85,
-    "proteinG": 0,
-    "fatG": 0,
-    "carbohydrateG": 3,
-    "source": "Approximate reference values; generic rice wine estimate. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 126,
+    "proteinG": 1.7,
+    "carbohydrateG": 5.1,
+    "source": "Japan MEXT Standard Tables of Food Composition 2023, 16013; Shaoxing wine, edible portion. Fat reported as trace, so omitted; alcoholic beverage. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16013_7&MODE=0"
   },
   "slab-sugar": {
     "basis": {
@@ -912,11 +944,11 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 387,
+    "energyKcal": 394,
     "proteinG": 0,
     "fatG": 0,
-    "carbohydrateG": 99.98,
-    "source": "Approximate reference values; granulated. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "carbohydrateG": 100,
+    "source": "Japan MEXT Standard Tables of Food Composition 2023, 03005; granulated sugar, as sold. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=03_03005_7"
   },
   "thyme": {
     "basis": {
