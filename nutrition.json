@@ -708,7 +708,7 @@
     "proteinG": 1.1,
     "fatG": 0.1,
     "carbohydrateG": 9.34,
-    "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "source": "USDA FoodData Central, SR Legacy 170000; onions, raw, edible portion. https://fdc.nal.usda.gov/food-details/170000/nutrients"
   },
   "orzo": {
     "basis": {
