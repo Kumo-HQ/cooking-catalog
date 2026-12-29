@@ -16,6 +16,24 @@
       }
     },
     {
+      "id": "apple",
+      "name": "Apple",
+      "category": "produce",
+      "aliases": [
+        "apples",
+        "raw apple"
+      ],
+      "translations": {
+        "zh-Hant": "蘋果",
+        "zh-Hans": "苹果"
+      },
+      "description": "Fresh apple fruit; the edible skin and flesh are used in cooking and eating.",
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/apple/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "astragalus-root",
       "name": "Dried astragalus root",
       "category": "herb",
@@ -371,6 +389,25 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "ingredients/chicken-feet/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "chicken-leg",
+      "name": "Whole chicken leg (thigh and drumstick)",
+      "category": "meat",
+      "aliases": [
+        "whole chicken leg",
+        "chicken leg quarter",
+        "bone-in skin-on chicken leg"
+      ],
+      "translations": {
+        "zh-Hant": "全雞髀（連上髀及雞槌）",
+        "zh-Hans": "全鸡腿（含大腿及小腿）"
+      },
+      "description": "A raw chicken thigh and drumstick joined together with skin, distinct from a drumstick alone or skinless thigh.",
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/chicken-leg/images/cute-cel.webp"
       }
     },
     {
@@ -1367,6 +1404,26 @@
       "translations": {
         "zh-Hant": "冰糖",
         "zh-Hans": "冰糖"
+      }
+    },
+    {
+      "id": "rose-flavoured-cooking-wine",
+      "name": "Chinese rose-flavoured cooking spirit",
+      "category": "liquid",
+      "aliases": [
+        "mei kuei lu chiew",
+        "meiguilu jiu",
+        "rose cooking wine",
+        "rose-flavoured baijiu"
+      ],
+      "translations": {
+        "zh-Hant": "玫瑰露酒",
+        "zh-Hans": "玫瑰露酒"
+      },
+      "description": "A Chinese rose-scented distilled spirit used as a culinary seasoning, distinct from rosé grape wine. Alcohol and added sugar vary by product.",
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/rose-flavoured-cooking-wine/images/cute-cel.webp"
       }
     },
     {
@@ -2512,6 +2569,29 @@
       }
     },
     {
+      "id": "marinate",
+      "name": "Marinate",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "醃製",
+        "zh-Hans": "腌制"
+      },
+      "description": "Coat food with a marinade and allow it to rest for the recipe's specified time. Refrigerate perishable foods during marination, prevent cross-contamination and thoroughly cook any raw-meat-contact marinade before serving.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=SJAOFqrUd5I",
+          "title": "Tips from the Pros: How to Marinate | Traeger Grills",
+          "creator": "Traeger Grills"
+        }
+      ],
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/marinate/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "measure",
       "name": "Measure",
       "category": "prep",
@@ -2656,6 +2736,29 @@
       ]
     },
     {
+      "id": "rice-cooker-braise",
+      "name": "Cook food in a rice cooker",
+      "category": "heat",
+      "translations": {
+        "zh-Hant": "電飯煲煮餸",
+        "zh-Hans": "电饭煲烹调"
+      },
+      "description": "Cook suitable ingredients in a rice cooker's pot with its approved cooking program. Follow the appliance's instructions and use the recipe's liquid and time; check safe internal temperature of meats with a thermometer. Not interchangeable with cooking rice.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=CsDSjlkoUKg",
+          "title": "One Pot Butter Chicken Recipe | Panasonic DA182 Rice Cooker",
+          "creator": "Panasonic"
+        }
+      ],
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/rice-cooker-braise/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "rinse",
       "name": "Rinse",
       "category": "prep",
@@ -2725,6 +2828,29 @@
           "language": "en"
         }
       ]
+    },
+    {
+      "id": "scald",
+      "name": "Scald with hot water",
+      "category": "prep",
+      "translations": {
+        "zh-Hant": "淋熱水燙處理",
+        "zh-Hans": "热水烫处理"
+      },
+      "description": "Brief controlled application of hot water to food to change its surface or loosen skin. Use a heatproof vessel, avoid splashing and burns, keep raw meat utensils separate, and do not treat scalding as a substitute for fully cooking poultry.",
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=Qz40SCRJv4k",
+          "title": "How to Roast a Whole Duck in Chinese-Style (Step by Step) | SkyLine PremiumS Oven",
+          "creator": "Electrolux Professional"
+        }
+      ],
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/scald/images/cute-cel.webp"
+      }
     },
     {
       "id": "scoop-cookie-dough",

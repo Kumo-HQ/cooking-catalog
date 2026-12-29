@@ -1,0 +1,19 @@
+{
+  "id": "chicken-leg",
+  "name": "Whole chicken leg (thigh and drumstick)",
+  "category": "meat",
+  "aliases": [
+    "whole chicken leg",
+    "chicken leg quarter",
+    "bone-in skin-on chicken leg"
+  ],
+  "translations": {
+    "zh-Hant": "全雞髀（連上髀及雞槌）",
+    "zh-Hans": "全鸡腿（含大腿及小腿）"
+  },
+  "description": "A raw chicken thigh and drumstick joined together with skin, distinct from a drumstick alone or skinless thigh.",
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/chicken-leg/images/cute-cel.webp"
+  }
+}

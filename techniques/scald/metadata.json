@@ -1,0 +1,23 @@
+{
+  "id": "scald",
+  "name": "Scald with hot water",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "淋熱水燙處理",
+    "zh-Hans": "热水烫处理"
+  },
+  "description": "Brief controlled application of hot water to food to change its surface or loosen skin. Use a heatproof vessel, avoid splashing and burns, keep raw meat utensils separate, and do not treat scalding as a substitute for fully cooking poultry.",
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=Qz40SCRJv4k",
+      "title": "How to Roast a Whole Duck in Chinese-Style (Step by Step) | SkyLine PremiumS Oven",
+      "creator": "Electrolux Professional"
+    }
+  ],
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/scald/images/cute-cel.webp"
+  }
+}

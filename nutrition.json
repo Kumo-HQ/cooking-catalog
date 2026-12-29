@@ -10,6 +10,17 @@
     "carbohydrateG": 6,
     "source": "USDA FoodData Central, SR Legacy 174212; mixed-species raw abalone, edible portion. https://fdc.nal.usda.gov/food-details/174212/nutrients"
   },
+  "apple": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 52,
+    "proteinG": 0.26,
+    "fatG": 0.17,
+    "carbohydrateG": 13.81,
+    "source": "USDA FoodData Central, SR Legacy 171688; apples, raw, with skin, edible portion. https://fdc.nal.usda.gov/food-details/171688/nutrients"
+  },
   "astragalus-root": {
     "basis": {
       "amount": 100,
@@ -239,6 +250,17 @@
     "fatG": 14.6,
     "carbohydrateG": 0.2,
     "source": "USDA FoodData Central, SR Legacy 171119; boiled chicken feet, edible portion. Not a value for bone-in purchase weight or strained broth. https://fdc.nal.usda.gov/food-details/171119/nutrients"
+  },
+  "chicken-leg": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 214,
+    "proteinG": 16.37,
+    "fatG": 15.95,
+    "carbohydrateG": 0.17,
+    "source": "USDA FoodData Central, SR Legacy 172378; chicken, broilers or fryers, leg, meat and skin, raw; edible portion, excludes bone. https://fdc.nal.usda.gov/food-details/172378/nutrients"
   },
   "chicken-thigh": {
     "basis": {
@@ -808,6 +830,14 @@
     "fatG": 0,
     "carbohydrateG": 99.98,
     "source": "Approximate reference values; granulated sugar proxy. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  },
+  "rose-flavoured-cooking-wine": {
+    "basis": {
+      "amount": 100,
+      "unit": "ml"
+    },
+    "energyKcal": 265.6,
+    "source": "Country Hospital (宏恩綜合醫院), nutrition education table 市售酒類, 玫瑰露 at 44% alcohol, 265.6 kcal/100 mL. Reference example only; brand and alcohol strength vary. Protein, fat and carbohydrate not reported; omitted. https://www.country.org.tw/Medcenter/MedinfoContent?Cat2=%E7%87%9F%E9%A4%8A%E7%A7%91&NO=1&newsno=404"
   },
   "rosemary": {
     "basis": {

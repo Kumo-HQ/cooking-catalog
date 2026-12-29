@@ -1,0 +1,18 @@
+{
+  "id": "apple",
+  "name": "Apple",
+  "category": "produce",
+  "aliases": [
+    "apples",
+    "raw apple"
+  ],
+  "translations": {
+    "zh-Hant": "蘋果",
+    "zh-Hans": "苹果"
+  },
+  "description": "Fresh apple fruit; the edible skin and flesh are used in cooking and eating.",
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/apple/images/cute-cel.webp"
+  }
+}
