@@ -1,0 +1,24 @@
+{
+  "id": "roast",
+  "name": "Roast",
+  "category": "heat",
+  "description": "Cook food in an oven with dry heat until browned and safely cooked through.",
+  "translations": {
+    "zh-Hant": "烤焗",
+    "zh-Hans": "烤制"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/roast/images/cute-cel.webp"
+  },
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=zURCV71ckRo",
+      "title": "EASY THANKSGIVING TURKEY | how to cook and carve the BEST turkey recipe",
+      "creator": "Downshiftology",
+      "language": "en"
+    }
+  ]
+}

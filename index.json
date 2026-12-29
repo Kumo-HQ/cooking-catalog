@@ -1443,6 +1443,22 @@
       }
     },
     {
+      "id": "sage",
+      "name": "Sage",
+      "category": "herb",
+      "aliases": [
+        "fresh sage"
+      ],
+      "images": {
+        "cute-cel": "ingredients/sage/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "鼠尾草",
+        "zh-Hans": "鼠尾草"
+      }
+    },
+    {
       "id": "sake",
       "name": "Sake",
       "category": "seasoning",
@@ -1914,6 +1930,22 @@
       "metadataVersion": "1.0",
       "images": {
         "cute-cel": "ingredients/whole-shrimp/images/cute-cel.webp"
+      }
+    },
+    {
+      "id": "whole-turkey",
+      "name": "Whole turkey",
+      "category": "meat",
+      "aliases": [
+        "raw whole turkey"
+      ],
+      "images": {
+        "cute-cel": "ingredients/whole-turkey/images/cute-cel.webp"
+      },
+      "metadataVersion": "1.0",
+      "translations": {
+        "zh-Hant": "全火雞",
+        "zh-Hans": "整只火鸡"
       }
     },
     {
@@ -2680,6 +2712,30 @@
       ]
     },
     {
+      "id": "rest-meat",
+      "name": "Rest cooked meat",
+      "category": "prep",
+      "description": "Allow cooked meat to rest before carving; cover loosely if needed and follow safe holding temperatures.",
+      "translations": {
+        "zh-Hant": "熟肉靜置",
+        "zh-Hans": "熟肉静置"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/rest-meat/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=zURCV71ckRo",
+          "title": "EASY THANKSGIVING TURKEY | how to cook and carve the BEST turkey recipe",
+          "creator": "Downshiftology",
+          "language": "en"
+        }
+      ]
+    },
+    {
       "id": "rice-cooker-braise",
       "name": "Cook food in a rice cooker",
       "category": "heat",
@@ -2722,6 +2778,30 @@
           "url": "https://www.youtube.com/watch?v=gv6XCVxnyn0",
           "title": "Clams with an Asian Twist",
           "creator": "Tasty"
+        }
+      ]
+    },
+    {
+      "id": "roast",
+      "name": "Roast",
+      "category": "heat",
+      "description": "Cook food in an oven with dry heat until browned and safely cooked through.",
+      "translations": {
+        "zh-Hant": "烤焗",
+        "zh-Hans": "烤制"
+      },
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "techniques/roast/images/cute-cel.webp"
+      },
+      "media": [
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=zURCV71ckRo",
+          "title": "EASY THANKSGIVING TURKEY | how to cook and carve the BEST turkey recipe",
+          "creator": "Downshiftology",
+          "language": "en"
         }
       ]
     },

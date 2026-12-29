@@ -1,0 +1,16 @@
+{
+  "id": "sage",
+  "name": "Sage",
+  "category": "herb",
+  "aliases": [
+    "fresh sage"
+  ],
+  "images": {
+    "cute-cel": "ingredients/sage/images/cute-cel.webp"
+  },
+  "metadataVersion": "1.0",
+  "translations": {
+    "zh-Hant": "鼠尾草",
+    "zh-Hans": "鼠尾草"
+  }
+}
