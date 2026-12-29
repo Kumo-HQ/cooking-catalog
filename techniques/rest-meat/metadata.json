@@ -1,0 +1,24 @@
+{
+  "id": "rest-meat",
+  "name": "Rest cooked meat",
+  "category": "prep",
+  "description": "Allow cooked meat to rest before carving; cover loosely if needed and follow safe holding temperatures.",
+  "translations": {
+    "zh-Hant": "熟肉靜置",
+    "zh-Hans": "熟肉静置"
+  },
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/rest-meat/images/cute-cel.webp"
+  },
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=zURCV71ckRo",
+      "title": "EASY THANKSGIVING TURKEY | how to cook and carve the BEST turkey recipe",
+      "creator": "Downshiftology",
+      "language": "en"
+    }
+  ]
+}

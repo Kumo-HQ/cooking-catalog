@@ -146,33 +146,33 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 717,
-    "proteinG": 0.85,
-    "fatG": 81.11,
-    "carbohydrateG": 0.06,
-    "source": "Approximate reference values; salted. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 720,
+    "proteinG": 0.5,
+    "fatG": 83,
+    "carbohydrateG": 0.2,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 14018, unsalted butter; example for unsalted butter, edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=14_14018_7&MODE=0"
   },
   "carrot": {
     "basis": {
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 41,
-    "proteinG": 0.93,
-    "fatG": 0.24,
-    "carbohydrateG": 9.58,
-    "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 32,
+    "proteinG": 0.7,
+    "fatG": 0.2,
+    "carbohydrateG": 8.8,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 06214, carrot root without skin raw, edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06214_7&MODE=0"
   },
   "celery": {
     "basis": {
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 14,
-    "proteinG": 0.69,
-    "fatG": 0.17,
-    "carbohydrateG": 2.97,
-    "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 12,
+    "proteinG": 0.4,
+    "fatG": 0.1,
+    "carbohydrateG": 3.6,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 06119, celery petiole raw, edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06119_7&MODE=0"
   },
   "cheddar": {
     "basis": {
@@ -617,11 +617,11 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 29,
-    "proteinG": 1.1,
-    "fatG": 0.3,
-    "carbohydrateG": 9.32,
-    "source": "Approximate reference values; raw without peel. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 43,
+    "proteinG": 0.9,
+    "fatG": 0.7,
+    "carbohydrateG": 12.5,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 07155, whole raw lemon, including peel, edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07155_7&MODE=0"
   },
   "milk": {
     "basis": {
@@ -682,11 +682,11 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 40,
-    "proteinG": 1.1,
+    "energyKcal": 33,
+    "proteinG": 1,
     "fatG": 0.1,
-    "carbohydrateG": 9.34,
-    "source": "Approximate reference values; raw. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "carbohydrateG": 8.4,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 06153, onion bulb raw, edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06153_7&MODE=0"
   },
   "orzo": {
     "basis": {
@@ -814,11 +814,22 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 131,
-    "proteinG": 3.31,
-    "fatG": 5.86,
-    "carbohydrateG": 20.7,
-    "source": "Approximate reference values; fresh. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 99,
+    "proteinG": 1.4,
+    "fatG": 4.4,
+    "carbohydrateG": 13.5,
+    "source": "Tesco Fresh Cut Rosemary 20g, brand-label example per 100g as sold. https://www.tesco.com/shop/en-GB/products/304782991"
+  },
+  "sage": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 119,
+    "proteinG": 3.9,
+    "fatG": 4.6,
+    "carbohydrateG": 15.6,
+    "source": "Tesco own-brand fresh sage 20g label, as sold, per 100g; brand example, varies. https://www.tesco.com/shop/en-GB/products/304796018"
   },
   "sake": {
     "basis": {
@@ -955,11 +966,11 @@
       "amount": 100,
       "unit": "g"
     },
-    "energyKcal": 101,
-    "proteinG": 5.56,
-    "fatG": 1.68,
-    "carbohydrateG": 24.45,
-    "source": "Approximate reference values; fresh. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+    "energyKcal": 95,
+    "proteinG": 3,
+    "fatG": 2.5,
+    "carbohydrateG": 15.1,
+    "source": "Tesco Fresh Cut Thyme 20g, brand-label example per 100g as sold. https://www.tesco.com/shop/en-GB/products/304785930"
   },
   "tobiko": {
     "basis": {
@@ -1112,6 +1123,17 @@
     "fatG": 0.51,
     "carbohydrateG": 0,
     "source": "USDA FoodData Central, SR Legacy 175179; raw shrimp meat. Do not apply to head-on, shell-on purchase weight or broth extracted from shells. https://fdc.nal.usda.gov/food-details/175179/nutrients"
+  },
+  "whole-turkey": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 99,
+    "proteinG": 23.5,
+    "fatG": 0.7,
+    "carbohydrateG": 0.1,
+    "source": "MEXT 11210 raw skinless turkey meat, edible portion only; proxy for whole turkey, excludes bone and skin, not whole-bird weight. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11210_7"
   },
   "wood-ear": {
     "basis": {
