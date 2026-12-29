@@ -1,0 +1,20 @@
+{
+  "id": "rose-flavoured-cooking-wine",
+  "name": "Chinese rose-flavoured cooking spirit",
+  "category": "liquid",
+  "aliases": [
+    "mei kuei lu chiew",
+    "meiguilu jiu",
+    "rose cooking wine",
+    "rose-flavoured baijiu"
+  ],
+  "translations": {
+    "zh-Hant": "玫瑰露酒",
+    "zh-Hans": "玫瑰露酒"
+  },
+  "description": "A Chinese rose-scented distilled spirit used as a culinary seasoning, distinct from rosé grape wine. Alcohol and added sugar vary by product.",
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/rose-flavoured-cooking-wine/images/cute-cel.webp"
+  }
+}

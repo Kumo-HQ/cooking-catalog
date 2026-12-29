@@ -1,0 +1,23 @@
+{
+  "id": "rice-cooker-braise",
+  "name": "Cook food in a rice cooker",
+  "category": "heat",
+  "translations": {
+    "zh-Hant": "電飯煲煮餸",
+    "zh-Hans": "电饭煲烹调"
+  },
+  "description": "Cook suitable ingredients in a rice cooker's pot with its approved cooking program. Follow the appliance's instructions and use the recipe's liquid and time; check safe internal temperature of meats with a thermometer. Not interchangeable with cooking rice.",
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=CsDSjlkoUKg",
+      "title": "One Pot Butter Chicken Recipe | Panasonic DA182 Rice Cooker",
+      "creator": "Panasonic"
+    }
+  ],
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/rice-cooker-braise/images/cute-cel.webp"
+  }
+}

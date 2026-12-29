@@ -1,0 +1,23 @@
+{
+  "id": "marinate",
+  "name": "Marinate",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "醃製",
+    "zh-Hans": "腌制"
+  },
+  "description": "Coat food with a marinade and allow it to rest for the recipe's specified time. Refrigerate perishable foods during marination, prevent cross-contamination and thoroughly cook any raw-meat-contact marinade before serving.",
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=SJAOFqrUd5I",
+      "title": "Tips from the Pros: How to Marinate | Traeger Grills",
+      "creator": "Traeger Grills"
+    }
+  ],
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/marinate/images/cute-cel.webp"
+  }
+}
