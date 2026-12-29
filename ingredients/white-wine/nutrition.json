@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 82,
+  "proteinG": 0.07,
+  "fatG": 0,
+  "carbohydrateG": 2.6,
+  "source": "USDA FoodData Central, SR Legacy 174837; white table wine as sold, before cooking. https://fdc.nal.usda.gov/food-details/174837/nutrients"
+}

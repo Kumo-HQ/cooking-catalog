@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 76,
+  "proteinG": 17.9,
+  "fatG": 0.8,
+  "carbohydrateG": 0.1,
+  "source": "Japan MEXT Standard Tables of Food Composition, Japanese flying squid, raw edible portion; species reference. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10345_7"
+}

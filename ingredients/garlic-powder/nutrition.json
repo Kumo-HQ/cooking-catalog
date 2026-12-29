@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 331,
+  "proteinG": 16.55,
+  "fatG": 0.73,
+  "carbohydrateG": 72.73,
+  "source": "USDA FoodData Central, SR Legacy 171325; dry ground garlic powder, edible portion. https://fdc.nal.usda.gov/food-details/171325/nutrients"
+}

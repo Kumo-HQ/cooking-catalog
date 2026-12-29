@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 287,
+  "proteinG": 3.7,
+  "fatG": 1.1,
+  "carbohydrateG": 73.6,
+  "source": "Approximate reference values; dried jujube. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 0,
+  "proteinG": 0,
+  "fatG": 0,
+  "carbohydrateG": 0,
+  "source": "USDA FoodData Central, SR Legacy 175040; sodium bicarbonate leavening agent. https://fdc.nal.usda.gov/food-details/175040/nutrients"
+}

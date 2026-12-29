@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 77,
+  "proteinG": 2.05,
+  "fatG": 0.09,
+  "carbohydrateG": 17.49,
+  "source": "USDA FoodData Central, SR Legacy 170026; potatoes, flesh and skin, raw. https://fdc.nal.usda.gov/food-details/170026/nutrients"
+}

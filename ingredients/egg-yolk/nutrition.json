@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 322,
+  "proteinG": 15.86,
+  "fatG": 26.54,
+  "carbohydrateG": 3.59,
+  "source": "USDA FoodData Central, SR Legacy 172184; raw fresh egg yolk, edible portion. https://fdc.nal.usda.gov/food-details/172184/nutrients"
+}

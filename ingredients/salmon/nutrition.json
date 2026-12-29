@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 208,
+  "proteinG": 20.42,
+  "fatG": 13.42,
+  "carbohydrateG": 0,
+  "source": "USDA SR Legacy FDC 175167: Atlantic salmon, farmed, raw, edible portion. https://fdc.nal.usda.gov/food-details/175167/nutrients"
+}

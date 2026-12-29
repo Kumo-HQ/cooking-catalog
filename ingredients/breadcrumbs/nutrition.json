@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 395,
+  "proteinG": 13.35,
+  "fatG": 5.3,
+  "carbohydrateG": 71.98,
+  "source": "USDA FoodData Central, SR Legacy 174928; plain dry grated bread crumbs. https://fdc.nal.usda.gov/food-details/174928/nutrients"
+}

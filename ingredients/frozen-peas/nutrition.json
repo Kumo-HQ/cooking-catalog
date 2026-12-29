@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 77,
+  "proteinG": 5.22,
+  "fatG": 0.4,
+  "carbohydrateG": 13.62,
+  "source": "Approximate reference values; frozen unprepared. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

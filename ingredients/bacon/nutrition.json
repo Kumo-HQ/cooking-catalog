@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 393,
+  "proteinG": 13.66,
+  "fatG": 37.13,
+  "carbohydrateG": 0,
+  "source": "USDA FoodData Central, SR Legacy 168277; cured pork bacon, unprepared. https://fdc.nal.usda.gov/food-details/168277/nutrients"
+}

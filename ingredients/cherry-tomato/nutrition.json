@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 30,
+  "proteinG": 1.1,
+  "fatG": 0.1,
+  "carbohydrateG": 7.2,
+  "source": "Japan MEXT Standard Tables, 2023 supplement, 06183; raw red cherry tomatoes, edible portion, total carbohydrate. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=06_06183_7"
+}

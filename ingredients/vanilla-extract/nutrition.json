@@ -1,0 +1,9 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 288,
+  "carbohydrateG": 12.65,
+  "source": "USDA FoodData Central, SR Legacy 173471; vanilla extract. https://fdc.nal.usda.gov/food-details/173471/nutrients"
+}

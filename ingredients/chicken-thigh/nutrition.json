@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 113,
+  "proteinG": 19,
+  "fatG": 5,
+  "carbohydrateG": 0,
+  "source": "MEXT Japan Standard Tables of Food Composition 2023, 11224, chicken thigh, skinless, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11224_7"
+}

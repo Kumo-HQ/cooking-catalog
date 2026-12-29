@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 109,
+  "proteinG": 20.95,
+  "fatG": 2.17,
+  "carbohydrateG": 0,
+  "source": "USDA SR Legacy 168249: raw pork tenderloin, separable lean only. This is a reference cut, not a value for every lean pork cut. https://fdc.nal.usda.gov/food-details/168249/nutrients"
+}

@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 36,
+  "proteinG": 2.97,
+  "fatG": 0.79,
+  "carbohydrateG": 6.33,
+  "source": "Approximate reference values; fresh. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 214,
+  "proteinG": 16.37,
+  "fatG": 15.95,
+  "carbohydrateG": 0.17,
+  "source": "USDA FoodData Central, SR Legacy 172378; chicken, broilers or fryers, leg, meat and skin, raw; edible portion, excludes bone. https://fdc.nal.usda.gov/food-details/172378/nutrients"
+}

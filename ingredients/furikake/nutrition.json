@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 444,
+  "proteinG": 22.3,
+  "fatG": 21,
+  "carbohydrateG": 41.4,
+  "source": "Manufacturer label example, Marumiya Noritama, export catalog (page 28). Furikake formulations vary. https://marumiya-foods.com/images/home/marumiya_catalog_202310.pdf#page=28"
+}

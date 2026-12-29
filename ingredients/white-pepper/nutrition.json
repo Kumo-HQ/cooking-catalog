@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 296,
+  "proteinG": 10.4,
+  "fatG": 2.12,
+  "carbohydrateG": 68.61,
+  "source": "USDA SR Legacy FDC 170933: spices, pepper, white, ground. https://fdc.nal.usda.gov/food-details/170933/nutrients"
+}

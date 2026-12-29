@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 258,
+  "proteinG": 14.9,
+  "fatG": 1.6,
+  "carbohydrateG": 68.7,
+  "source": "Taiwan FDA Food Nutrition Information Database, P0201301; dry astragalus slices (黃耆片), corrected energy field. Values describe the dried material, not brewed tea or strained broth. https://data.gov.tw/dataset/8543"
+}

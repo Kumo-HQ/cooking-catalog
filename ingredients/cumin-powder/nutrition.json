@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 375,
+  "proteinG": 17.81,
+  "fatG": 22.27,
+  "carbohydrateG": 44.24,
+  "source": "Approximate reference values; ground seed. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

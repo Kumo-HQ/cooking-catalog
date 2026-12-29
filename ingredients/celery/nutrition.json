@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 12,
+  "proteinG": 0.4,
+  "fatG": 0.1,
+  "carbohydrateG": 3.6,
+  "source": "MEXT Japan Standard Tables of Food Composition 2023, 06119, celery petiole raw, edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06119_7&MODE=0"
+}

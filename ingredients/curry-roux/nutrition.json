@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 500,
+  "proteinG": 6,
+  "fatG": 30,
+  "carbohydrateG": 50,
+  "source": "Approximate reference values; generic commercial roux estimate. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

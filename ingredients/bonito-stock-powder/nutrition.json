@@ -1,0 +1,10 @@
+{
+  "basis": {
+    "amount": 1,
+    "unit": "g"
+  },
+  "energyKcal": 2.4,
+  "proteinG": 0.27,
+  "carbohydrateG": 0.3,
+  "source": "Manufacturer label example, Ajinomoto Japan Hon-Dashi as sold (dry granules); values are per 1 g, not prepared broth. Fat is reported as 0–0.01 g. https://www.ajinomoto.co.jp/products/detail/?ProductName=hondashi"
+}

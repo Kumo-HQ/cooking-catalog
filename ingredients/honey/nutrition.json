@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 304,
+  "proteinG": 0.3,
+  "fatG": 0,
+  "carbohydrateG": 82.4,
+  "source": "USDA FoodData Central, SR Legacy 169640; honey as sold. https://fdc.nal.usda.gov/food-details/169640/nutrients"
+}

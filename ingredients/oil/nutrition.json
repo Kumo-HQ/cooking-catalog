@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 887,
+  "proteinG": 0,
+  "fatG": 100,
+  "carbohydrateG": 0,
+  "source": "Japan MEXT Standard Tables of Food Composition, canola oil example. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=14_14008_7"
+}

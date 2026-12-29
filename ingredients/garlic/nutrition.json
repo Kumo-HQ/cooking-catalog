@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 129,
+  "proteinG": 6.4,
+  "fatG": 0.9,
+  "carbohydrateG": 27.5,
+  "source": "Japan MEXT Standard Tables of Food Composition, garlic, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06223_7"
+}

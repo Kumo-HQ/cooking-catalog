@@ -2,7 +2,7 @@ name: Catalog index
 on:
   push:
     branches: [main]
-    paths: ['ingredients/**', 'techniques/**', 'styles/**', 'scripts/build-index.mjs', '.github/workflows/catalog-index.yml', 'index.json']
+    paths: ['ingredients/**', 'techniques/**', 'styles/**', 'scripts/**', '.github/workflows/catalog-index.yml', 'index.json', 'nutrition.json']
   pull_request:
   workflow_dispatch:
 permissions:
@@ -12,10 +12,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Reject checked-in generated changes on contribution PRs
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          changed="$(git diff --name-only "$BASE_SHA...$HEAD_SHA" -- index.json nutrition.json)"
+          if [ -n "$changed" ]; then
+            echo "::error::Edit ingredient/technique source files only. CI regenerates index.json and nutrition.json."
+            printf '%s\n' "$changed"
+            exit 1
+          fi
+      - run: node --test scripts/build-index.test.mjs
       - run: node scripts/build-index.mjs
+      - name: Share generated catalog preview
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-preview
+          path: |
+            index.json
+            nutrition.json
+          if-no-files-found: error
   publish:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: validate
@@ -29,15 +53,34 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: |
-          node scripts/build-index.mjs
+      - name: Regenerate public aggregates from latest main
+        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add index.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Regenerate catalog index"
-            git push origin HEAD:main
-          fi
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            node --test scripts/build-index.test.mjs
+            node scripts/build-index.mjs
+            git add index.json nutrition.json
+            if git diff --cached --quiet; then
+              # Recheck that the source snapshot didn't advance while building.
+              git fetch origin main
+              if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+                exit 0
+              fi
+              continue
+            fi
+            git commit -m "Regenerate catalog aggregates"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            # A concurrent merge may have advanced main. Rebuild, never force-push.
+            sleep 2
+          done
+          echo "::error::Catalog publication could not update main after five attempts."
+          exit 1

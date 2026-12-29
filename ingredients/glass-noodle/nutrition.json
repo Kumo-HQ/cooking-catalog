@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 351,
+  "proteinG": 0.16,
+  "fatG": 0.06,
+  "carbohydrateG": 86.09,
+  "source": "Approximate reference values; dry mung bean starch noodle proxy. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

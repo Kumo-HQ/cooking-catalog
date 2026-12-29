@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 120,
+  "proteinG": 22.5,
+  "fatG": 2.62,
+  "carbohydrateG": 0,
+  "source": "Approximate reference values; raw skinless breast proxy. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 342,
+  "proteinG": 6.1,
+  "fatG": 0.9,
+  "carbohydrateG": 77.6,
+  "source": "MEXT Japan Standard Tables of Food Composition 2023, 01083, dry polished short-grain rice (example). https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01083_7&MODE=0&TYPE=print&WEIGHT=100"
+}

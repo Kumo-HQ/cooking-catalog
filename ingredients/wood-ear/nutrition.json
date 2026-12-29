@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 184,
+  "proteinG": 6.9,
+  "fatG": 0.7,
+  "carbohydrateG": 77,
+  "source": "Japan MEXT Standard Tables, dried tree ear/cloud ear fungus (08004), before rehydration. Carbohydrate is the table's total, not available carbohydrate. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08004_7&MODE=0"
+}

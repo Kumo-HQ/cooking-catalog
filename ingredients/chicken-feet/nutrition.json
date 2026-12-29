@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 215,
+  "proteinG": 19.4,
+  "fatG": 14.6,
+  "carbohydrateG": 0.2,
+  "source": "USDA FoodData Central, SR Legacy 171119; boiled chicken feet, edible portion. Not a value for bone-in purchase weight or strained broth. https://fdc.nal.usda.gov/food-details/171119/nutrients"
+}

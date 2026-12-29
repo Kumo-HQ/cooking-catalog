@@ -1,0 +1,10 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 107,
+  "proteinG": 0.4,
+  "carbohydrateG": 4.9,
+  "source": "MEXT Japan 16001: regular sake. Fat reported as trace, not zero. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16001_7"
+}

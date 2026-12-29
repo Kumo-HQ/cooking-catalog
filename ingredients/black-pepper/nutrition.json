@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 251,
+  "proteinG": 10.39,
+  "fatG": 3.26,
+  "carbohydrateG": 63.95,
+  "source": "USDA FoodData Central, SR Legacy 170931; black pepper spice, dry. https://fdc.nal.usda.gov/food-details/170931/nutrients"
+}
