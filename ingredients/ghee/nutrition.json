@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 876,
+  "proteinG": 0.28,
+  "fatG": 99.48,
+  "carbohydrateG": 0,
+  "source": "Approximate reference values; anhydrous butter oil proxy. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

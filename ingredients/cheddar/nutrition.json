@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 403,
+  "proteinG": 22.87,
+  "fatG": 33.31,
+  "carbohydrateG": 3.37,
+  "source": "USDA FoodData Central, SR Legacy 173414; cheddar cheese. https://fdc.nal.usda.gov/food-details/173414/nutrients"
+}

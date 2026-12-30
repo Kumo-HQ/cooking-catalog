@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 86,
+  "proteinG": 14.67,
+  "fatG": 0.96,
+  "carbohydrateG": 3.57,
+  "source": "USDA FoodData Central, SR Legacy 174214; raw mixed-species clam, edible meat only, not shell-on weight. https://fdc.nal.usda.gov/food-details/174214/nutrients"
+}

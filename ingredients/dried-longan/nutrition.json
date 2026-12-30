@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 310,
+  "proteinG": 5.1,
+  "fatG": 0.4,
+  "carbohydrateG": 72.9,
+  "source": "Japan MEXT Standard Tables, 2023 supplement, 07147; dried longan fruit, edible portion only. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07147_7"
+}

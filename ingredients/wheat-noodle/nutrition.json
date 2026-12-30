@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 371,
+  "proteinG": 13.04,
+  "fatG": 1.51,
+  "carbohydrateG": 74.67,
+  "source": "Approximate reference values; dry wheat pasta proxy. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

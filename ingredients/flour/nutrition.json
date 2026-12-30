@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 364,
+  "proteinG": 10.33,
+  "fatG": 0.98,
+  "carbohydrateG": 76.31,
+  "source": "Approximate reference values; all-purpose wheat. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

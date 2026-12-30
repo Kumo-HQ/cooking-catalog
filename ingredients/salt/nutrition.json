@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 0,
+  "proteinG": 0,
+  "fatG": 0,
+  "carbohydrateG": 0,
+  "source": "Japan MEXT Standard Tables of Food Composition, table salt. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17012_7"
+}

@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 176,
+  "proteinG": 18.99,
+  "fatG": 10.52,
+  "carbohydrateG": 0,
+  "source": "USDA FoodData Central, SR Legacy 172134; raw beef chuck shoulder clod top blade steak, separable lean and fat, trimmed to 0-inch exterior fat, all grades. Cut/trim example; actual values vary. https://fdc.nal.usda.gov/food-details/172134/nutrients"
+}

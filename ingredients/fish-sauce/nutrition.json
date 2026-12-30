@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 47,
+  "proteinG": 9.1,
+  "fatG": 0.1,
+  "carbohydrateG": 2.7,
+  "source": "MEXT Japan Standard Tables of Food Composition 2023, 17107, nam pla fish sauce, as sold; recipes vary. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17107_7"
+}

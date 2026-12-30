@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 333,
+  "proteinG": 8.5,
+  "fatG": 1.1,
+  "carbohydrateG": 71.9,
+  "source": "Japan MEXT Standard Tables of Food Composition, dry udon, unprepared. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01041_7"
+}

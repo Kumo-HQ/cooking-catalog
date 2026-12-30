@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 52,
+  "proteinG": 0.26,
+  "fatG": 0.17,
+  "carbohydrateG": 13.81,
+  "source": "USDA FoodData Central, SR Legacy 171688; apples, raw, with skin, edible portion. https://fdc.nal.usda.gov/food-details/171688/nutrients"
+}

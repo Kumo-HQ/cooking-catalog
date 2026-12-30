@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 364,
+  "proteinG": 5.95,
+  "fatG": 0.56,
+  "carbohydrateG": 80.18,
+  "source": "Approximate reference values; dry rice noodle proxy. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

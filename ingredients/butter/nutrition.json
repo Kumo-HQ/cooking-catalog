@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 720,
+  "proteinG": 0.5,
+  "fatG": 83,
+  "carbohydrateG": 0.2,
+  "source": "MEXT Japan Standard Tables of Food Composition 2023, 14018, unsalted butter; example for unsalted butter, edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=14_14018_7&MODE=0"
+}

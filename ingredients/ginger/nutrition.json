@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 28,
+  "proteinG": 0.9,
+  "fatG": 0.3,
+  "carbohydrateG": 6.6,
+  "source": "Japan MEXT Standard Tables of Food Composition, ginger, peeled, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06103_7"
+}

@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 884,
+  "proteinG": 0,
+  "fatG": 100,
+  "carbohydrateG": 0,
+  "source": "USDA FoodData Central, SR Legacy 171413; olive oil for salad or cooking. https://fdc.nal.usda.gov/food-details/171413/nutrients"
+}

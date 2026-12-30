@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 85,
+  "proteinG": 20.1,
+  "fatG": 0.51,
+  "carbohydrateG": 0,
+  "source": "USDA FoodData Central, SR Legacy 175179; raw shrimp meat. Do not apply to head-on, shell-on purchase weight or broth extracted from shells. https://fdc.nal.usda.gov/food-details/175179/nutrients"
+}

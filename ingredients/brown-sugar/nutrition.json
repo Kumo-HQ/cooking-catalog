@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 380,
+  "proteinG": 0.12,
+  "fatG": 0,
+  "carbohydrateG": 98.09,
+  "source": "USDA FoodData Central, SR Legacy 168833; brown sugar. https://fdc.nal.usda.gov/food-details/168833/nutrients"
+}

@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 363,
+  "proteinG": 0.1,
+  "fatG": 0.7,
+  "carbohydrateG": 86.3,
+  "source": "Japan MEXT Standard Tables of Food Composition, cornstarch, dry. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02035_7"
+}

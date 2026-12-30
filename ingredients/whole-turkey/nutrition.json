@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 99,
+  "proteinG": 23.5,
+  "fatG": 0.7,
+  "carbohydrateG": 0.1,
+  "source": "MEXT 11210 raw skinless turkey meat, edible portion only; proxy for whole turkey, excludes bone and skin, not whole-bird weight. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11210_7"
+}

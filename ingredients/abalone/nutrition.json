@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 105,
+  "proteinG": 17.1,
+  "fatG": 0.76,
+  "carbohydrateG": 6,
+  "source": "USDA FoodData Central, SR Legacy 174212; mixed-species raw abalone, edible portion. https://fdc.nal.usda.gov/food-details/174212/nutrients"
+}

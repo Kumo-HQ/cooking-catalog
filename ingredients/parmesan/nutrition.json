@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 392,
+  "proteinG": 35.75,
+  "fatG": 25.83,
+  "carbohydrateG": 3.22,
+  "source": "Approximate reference values; hard cheese. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

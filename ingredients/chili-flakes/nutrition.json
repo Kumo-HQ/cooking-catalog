@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 318,
+  "proteinG": 12,
+  "fatG": 17.3,
+  "carbohydrateG": 56.6,
+  "source": "USDA FoodData Central, SR Legacy 170932; red or cayenne pepper spice, used as a proxy for plain dried red chili flakes. Pepper varieties and blends vary. https://fdc.nal.usda.gov/food-details/170932/nutrients"
+}

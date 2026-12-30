@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 394,
+  "proteinG": 0,
+  "fatG": 0,
+  "carbohydrateG": 100,
+  "source": "Japan MEXT Standard Tables of Food Composition 2023, 03005; granulated sugar, as sold. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=03_03005_7"
+}

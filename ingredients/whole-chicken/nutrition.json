@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 215,
+  "proteinG": 18.6,
+  "fatG": 15.06,
+  "carbohydrateG": 0,
+  "source": "Approximate reference values; raw meat and skin. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+}

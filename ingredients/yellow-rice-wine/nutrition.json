@@ -1,0 +1,10 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 126,
+  "proteinG": 1.7,
+  "carbohydrateG": 5.1,
+  "source": "Japan MEXT Standard Tables, food 16013; Shaoxing wine as sold, not salted cooking wine. Fat is listed as trace and is omitted here. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16013_8&MODE=0"
+}

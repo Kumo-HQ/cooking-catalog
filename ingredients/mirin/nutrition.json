@@ -1,0 +1,10 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 241,
+  "proteinG": 0.3,
+  "carbohydrateG": 43.2,
+  "source": "MEXT Japan 16025: hon-mirin (true mirin). Fat reported as trace, not zero; not mirin-style seasoning. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16025_6"
+}

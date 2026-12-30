@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 15,
+  "proteinG": 1.8,
+  "fatG": 0.1,
+  "carbohydrateG": 2.4,
+  "source": "Japan MEXT Standard Tables of Food Composition, mung bean sprouts, raw. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06291_7"
+}
