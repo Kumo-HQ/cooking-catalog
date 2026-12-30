@@ -732,6 +732,17 @@
     "carbohydrateG": 4.9,
     "source": "Japan MEXT Standard Tables of Food Composition, cultured oyster, raw edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10292_7"
   },
+  "oyster-sauce": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 105,
+    "proteinG": 7.7,
+    "fatG": 0.3,
+    "carbohydrateG": 18.3,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 17031, oyster sauce, as sold. Formulations differ. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17031_7"
+  },
   "parmesan": {
     "basis": {
       "amount": 100,
@@ -990,6 +1001,17 @@
     "fatG": 0,
     "carbohydrateG": 100,
     "source": "Japan MEXT Standard Tables of Food Composition 2023, 03005; granulated sugar, as sold. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=03_03005_7"
+  },
+  "thin-sliced-beef": {
+    "basis": {
+      "amount": 100,
+      "unit": "g"
+    },
+    "energyKcal": 338,
+    "proteinG": 14.4,
+    "fatG": 32.9,
+    "carbohydrateG": 0.2,
+    "source": "MEXT Japan Standard Tables of Food Composition 2023, 11074, imported beef flank or short plate, lean and fat, raw, edible portion. Example of fatty sliced beef; other cuts and trim differ. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11074_7"
   },
   "thyme": {
     "basis": {
