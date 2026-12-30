@@ -1,0 +1,19 @@
+{
+  "id": "thin-sliced-beef",
+  "name": "Thinly sliced beef",
+  "category": "meat",
+  "aliases": [
+    "beef slices",
+    "hotpot beef",
+    "shabu shabu beef"
+  ],
+  "translations": {
+    "zh-Hant": "薄切牛肉",
+    "zh-Hans": "薄切牛肉"
+  },
+  "metadataVersion": "1.0",
+  "description": "Raw beef sliced thinly for quick cooking; cut and fat content vary.",
+  "images": {
+    "cute-cel": "ingredients/thin-sliced-beef/images/cute-cel.webp"
+  }
+}
