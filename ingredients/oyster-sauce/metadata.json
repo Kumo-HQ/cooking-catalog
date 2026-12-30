@@ -1,0 +1,17 @@
+{
+  "id": "oyster-sauce",
+  "name": "Oyster sauce",
+  "category": "condiment",
+  "aliases": [
+    "oyster-flavoured sauce"
+  ],
+  "translations": {
+    "zh-Hant": "蠔油",
+    "zh-Hans": "蚝油"
+  },
+  "metadataVersion": "1.0",
+  "description": "Thick savoury oyster-based condiment; ingredients vary by brand.",
+  "images": {
+    "cute-cel": "ingredients/oyster-sauce/images/cute-cel.webp"
+  }
+}

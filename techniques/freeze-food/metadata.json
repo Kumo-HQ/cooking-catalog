@@ -1,0 +1,23 @@
+{
+  "id": "freeze-food",
+  "name": "Freeze food",
+  "category": "prep",
+  "translations": {
+    "zh-Hant": "密封冷凍",
+    "zh-Hans": "密封冷冻"
+  },
+  "description": "Portion food into food-safe freezer bags or containers, seal, label and freeze promptly at −18°C or colder. Leave headspace for expanding liquids; keep raw foods separate. Freezing does not cook food. Thaw safely before cooking when needed.",
+  "media": [
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=QfaozCMAIZw",
+      "title": "Freezer Tips",
+      "creator": "CES Warren (Warren County Cooperative Extension Service)"
+    }
+  ],
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "techniques/freeze-food/images/cute-cel.webp"
+  }
+}

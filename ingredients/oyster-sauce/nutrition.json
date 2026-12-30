@@ -1,0 +1,11 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "energyKcal": 105,
+  "proteinG": 7.7,
+  "fatG": 0.3,
+  "carbohydrateG": 18.3,
+  "source": "MEXT Japan Standard Tables of Food Composition 2023, 17031, oyster sauce, as sold. Formulations differ. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17031_7"
+}
