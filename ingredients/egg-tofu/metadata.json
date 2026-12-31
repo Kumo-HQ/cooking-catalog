@@ -13,5 +13,7 @@
   },
   "description": "Soft, usually tube-shaped tofu made with eggs and soy extract; commonly sliced for steaming and pan-frying.",
   "metadataVersion": "1.0",
-  "images": {}
+  "images": {
+    "cute-cel": "ingredients/egg-tofu/images/cute-cel.webp"
+  }
 }

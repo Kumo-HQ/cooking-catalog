@@ -14,5 +14,7 @@
   },
   "description": "Concentrated liquid chicken-flavored cooking seasoning for marinades, stir-frying and broth bases; distinct from ready-to-use stock and powdered bouillon.",
   "metadataVersion": "1.0",
-  "images": {}
+  "images": {
+    "cute-cel": "ingredients/concentrated-chicken-bouillon/images/cute-cel.webp"
+  }
 }
