@@ -524,6 +524,26 @@
       }
     },
     {
+      "id": "concentrated-chicken-bouillon",
+      "name": "Concentrated liquid chicken bouillon",
+      "category": "seasoning",
+      "aliases": [
+        "liquid chicken seasoning",
+        "concentrated chicken broth",
+        "鮮雞汁",
+        "特鮮雞汁"
+      ],
+      "translations": {
+        "zh-Hant": "鮮雞汁",
+        "zh-Hans": "鲜鸡汁"
+      },
+      "description": "Concentrated liquid chicken-flavored cooking seasoning for marinades, stir-frying and broth bases; distinct from ready-to-use stock and powdered bouillon.",
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/concentrated-chicken-bouillon/images/cute-cel.webp"
+      }
+    },
+    {
       "id": "cordyceps-flower",
       "name": "Cordyceps flowers",
       "category": "fungi",
@@ -710,6 +730,25 @@
       "translations": {
         "zh-Hant": "蛋麵",
         "zh-Hans": "鸡蛋面"
+      }
+    },
+    {
+      "id": "egg-tofu",
+      "name": "Egg tofu",
+      "category": "soy-products",
+      "aliases": [
+        "Japanese egg tofu",
+        "egg tube tofu",
+        "玉子豆腐"
+      ],
+      "translations": {
+        "zh-Hant": "玉子豆腐",
+        "zh-Hans": "玉子豆腐"
+      },
+      "description": "Soft, usually tube-shaped tofu made with eggs and soy extract; commonly sliced for steaming and pan-frying.",
+      "metadataVersion": "1.0",
+      "images": {
+        "cute-cel": "ingredients/egg-tofu/images/cute-cel.webp"
       }
     },
     {
