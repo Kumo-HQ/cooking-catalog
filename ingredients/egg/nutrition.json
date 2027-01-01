@@ -3,9 +3,9 @@
     "amount": 100,
     "unit": "g"
   },
-  "energyKcal": 143,
-  "proteinG": 12.56,
-  "fatG": 9.51,
-  "carbohydrateG": 0.72,
-  "source": "Approximate reference values; raw whole. Not independently verified against a food record. USDA FoodData Central reference: https://fdc.nal.usda.gov/"
+  "energyKcal": 142,
+  "proteinG": 12.2,
+  "fatG": 10.2,
+  "carbohydrateG": 0.4,
+  "source": "Japan MEXT Standard Tables of Food Composition 2023, 12004 whole hen egg, raw, edible portion. https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=12_12004_7&MODE=0&TYPE=print&WEIGHT=100"
 }

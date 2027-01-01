@@ -1,0 +1,19 @@
+{
+  "id": "egg-tofu",
+  "name": "Egg tofu",
+  "category": "soy-products",
+  "aliases": [
+    "Japanese egg tofu",
+    "egg tube tofu",
+    "玉子豆腐"
+  ],
+  "translations": {
+    "zh-Hant": "玉子豆腐",
+    "zh-Hans": "玉子豆腐"
+  },
+  "description": "Soft, usually tube-shaped tofu made with eggs and soy extract; commonly sliced for steaming and pan-frying.",
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/egg-tofu/images/cute-cel.webp"
+  }
+}

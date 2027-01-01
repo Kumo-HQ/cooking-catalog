@@ -1,0 +1,20 @@
+{
+  "id": "concentrated-chicken-bouillon",
+  "name": "Concentrated liquid chicken bouillon",
+  "category": "seasoning",
+  "aliases": [
+    "liquid chicken seasoning",
+    "concentrated chicken broth",
+    "鮮雞汁",
+    "特鮮雞汁"
+  ],
+  "translations": {
+    "zh-Hant": "鮮雞汁",
+    "zh-Hans": "鲜鸡汁"
+  },
+  "description": "Concentrated liquid chicken-flavored cooking seasoning for marinades, stir-frying and broth bases; distinct from ready-to-use stock and powdered bouillon.",
+  "metadataVersion": "1.0",
+  "images": {
+    "cute-cel": "ingredients/concentrated-chicken-bouillon/images/cute-cel.webp"
+  }
+}
